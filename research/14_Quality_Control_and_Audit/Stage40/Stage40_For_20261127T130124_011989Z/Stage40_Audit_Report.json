@@ -1,0 +1,102 @@
+{
+  "age_summary": {
+    "capacity_rows": 64,
+    "descriptive_contrasts": 48,
+    "gain_pp_range": [
+      2.0513462183765983,
+      6.213661540140802
+    ],
+    "inference_rows": 28,
+    "n_F4_total": 18821,
+    "positive_descriptive_contrasts": 48,
+    "reference_rows": 4,
+    "top20_holm_significant": 4,
+    "top20_nominal_significant": 11,
+    "top20_positive": 12
+  },
+  "base_sources": 37,
+  "code_inventory_rows": 105,
+  "code_inventory_status": "STATIC_CHECK_PASS_WITH_LIMITATIONS",
+  "code_review_required": [],
+  "design": {
+    "KR2024": {
+      "F4_n": 4369,
+      "df": 165,
+      "full_positive_n": 6997
+    },
+    "US2015_2016": {
+      "F4_n": 3993,
+      "df": 15,
+      "full_positive_n": 9971
+    },
+    "US2017_Mar2020": {
+      "F4_n": 5887,
+      "df": 25,
+      "full_positive_n": 15560
+    },
+    "US2021_2023": {
+      "F4_n": 4572,
+      "df": 15,
+      "full_positive_n": 6750
+    }
+  },
+  "figure_panel_qc": "PENDING",
+  "full_cross_machine_reproduction": "NOT_PERFORMED_BY_STAGE40",
+  "limitations": [
+    "Integrity audit of frozen evidence; not a new model fit, independent statistical implementation or cross-machine reproduction.",
+    "Primary confirmatory gate remains CLOSED; no equivalence/noninferiority inference.",
+    "S7-S10 Top20 post hoc supportive nominal CI/P; latest US corrected frame; not part of the original 1810 Stage38 rows.",
+    "Stage36/37 same-function descriptive replay; inherited Stage34 inference not reapproved; Sensitivity_Forest checked locally, not exported.",
+    "Age rank post hoc; common F4 only; nominal CIs; Holm family of 12 Top20 contrasts; 48 descriptive gains not 48 tests; no age-only probability Brier/DCA.",
+    "Phenotype, education-only ablation, true fallback and full-population scoreability remain not estimable.",
+    "Code inventory and syntax are not dynamic dependency completeness; prior helper not scientifically pinned remains a limitation.",
+    "22 historical figure projects / 42 panels require actual route and rendered figure QC; new age figures also require QC.",
+    "Final manuscript, references, figure/table numeric verification and authorized publication release remain pending.",
+    "Aggregate review packet is not a full reproduction package; no participant-level records or models included."
+  ],
+  "pending": [
+    "Resolve any code inventory issues and record unpinned helper limitation",
+    "Bind figure/table generators to final reporting entry and verify 22 historical figure projects / 42 panels plus new figures",
+    "Update experiment ledgers and manuscript; check every reported numeric claim",
+    "Authorized publication release after manuscript/figure QC"
+  ],
+  "primary": {
+    "contrast": "S5_MINUS_S10_BRIER",
+    "estimate": -0.000694124354990598,
+    "lower95": -0.00205945050582093,
+    "p_value": 0.316946101527228,
+    "target": "KR2024",
+    "upper95": 0.000671201795839732
+  },
+  "primary_gate": "CLOSED",
+  "publication_release": "NOT_APPROVED",
+  "reporting_entry": {
+    "path": "07_Statistical_Results/Stage39/Final_Reporting_Entry.json",
+    "sha256": "7e2bc64d4450bfeacfcd1efbbf3a25fcf644a2879c053567c5d30bd53861450d"
+  },
+  "source_run_id": "20261127T130124_011989Z",
+  "stage": "Stage40",
+  "stage08_inventory": [
+    {
+      "expected_sha256": "84b120d621fb4916cbaad7e4244a5ae9209265b87419b2d7ab4d0d8434f4492b",
+      "is_symlink": true,
+      "observed_sha256": "84b120d621fb4916cbaad7e4244a5ae9209265b87419b2d7ab4d0d8434f4492b",
+      "path": "13_Code_and_Environment/11_Pipeline_Execution/stages/Stage 08_Measurement_Equivalence_and_I9_Ablation.py",
+      "role": "ACTIVE_REGISTRY",
+      "status": "PASS",
+      "syntax": "PASS"
+    },
+    {
+      "expected_sha256": "2b5306c59546419caa7fd2675f7d9b0354e865eb6baab8b2de7492db50409e36",
+      "is_symlink": false,
+      "observed_sha256": "2b5306c59546419caa7fd2675f7d9b0354e865eb6baab8b2de7492db50409e36",
+      "path": "13_Code_and_Environment/11_Pipeline_Execution/stages/Stage 08_Supplementary_Medical_Evidence_AutoAudit.py",
+      "role": "ACTIVE_REGISTRY",
+      "status": "PASS",
+      "syntax": "PASS"
+    }
+  ],
+  "status": "EVIDENCE_AUDIT_PASS_WITH_LIMITATIONS",
+  "supplemental_files": 21,
+  "verified_input_files": 275
+}

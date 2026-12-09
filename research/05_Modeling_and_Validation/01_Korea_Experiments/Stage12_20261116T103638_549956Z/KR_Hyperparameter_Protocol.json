@@ -1,0 +1,96 @@
+{
+  "M01_M03_M25": {
+    "C_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "family": "linear logistic",
+    "fit_on_training_psu_folds_only": true,
+    "penalty": [
+      "none",
+      "l2",
+      "elasticnet",
+      "l1"
+    ]
+  },
+  "M04": {
+    "C_grid": [
+      0.1,
+      1,
+      10
+    ],
+    "basis": "training_only_quantile_knots_5_35_65_95",
+    "family": "RCS_LR"
+  },
+  "M14": {
+    "family": "LightGBM",
+    "learning_rate": 0.05,
+    "min_child_samples": [
+      20,
+      50
+    ],
+    "n_estimators": [
+      200,
+      400
+    ],
+    "num_leaves": [
+      7,
+      15,
+      31
+    ],
+    "outer_early_stopping": false
+  },
+  "M25": {
+    "C_grid": [
+      0.01,
+      0.1,
+      1.0,
+      10.0
+    ],
+    "max_iter": 3000,
+    "penalty": "l1",
+    "probability": "predict_proba",
+    "solver": "liblinear",
+    "synthetic_test_C": 0.1
+  },
+  "M26": {
+    "categorical_inputs": "training_only_education_one_hot_and_binary_indicators",
+    "probability": "predict_proba",
+    "var_smoothing_grid": [
+      1e-12,
+      1e-09,
+      1e-06
+    ],
+    "variance_model": "weighted_class_mean_and_variance"
+  },
+  "M27": {
+    "covariance": "(1-shrinkage)*weighted_cov+shrinkage*diag(diag(weighted_cov))+ridge*scale*I",
+    "independent_reference": "Rscript_base_R_weighted_covariance_and_probabilities",
+    "probability": "stable_Cholesky_Gaussian_log_density_and_weighted_class_priors",
+    "ridge_grid": [
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "ridge_scale": "max(trace(unshrunk_cov)/n_features,1e-12)",
+    "shrinkage_grid": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "weight_covariance_denominator": "sum_w - sum_w2/sum_w"
+  },
+  "budget": {
+    "Tier_1": "predefined_core_reference_runs",
+    "Tier_2": "bounded_inner_CV_search",
+    "Tier_3": "bounded_resources_and_failure_logging_required",
+    "hardware": "log_CPU_GPU_RAM_warmup_latency_and_peak_RSS",
+    "latency_protocol_only": true
+  },
+  "other_algorithms": "SEARCH_SPACE_DEPENDENCY_AND_LICENSE_REVIEW_BEFORE_STAGE13; NEVER_INVENT_COMPLETED_FIT",
+  "protocol_stage": "SPECIFICATION_ONLY"
+}

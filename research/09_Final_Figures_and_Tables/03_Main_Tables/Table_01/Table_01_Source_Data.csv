@@ -1,0 +1,85 @@
+cohort,population,characteristic,label,type,source_column,category,denominator_n,unweighted_n,weighted_percent,weighted_mean,weighted_sd,missing_n,weight_column,status
+KR_DEV,Korea 2022–2023,n,"Participants, n",count,,,8243,8243,,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,8243,2058,21.389625203740856,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,age,"Age, years",continuous,I5_age_years,,8243,,,47.47295647119905,16.16242071148919,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,female,"Female sex, n (%)",binary,I5_female,1,8243,4746,50.73798738701576,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,8243,,,24.095174497748822,3.836278387039098,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,waist,"Waist circumference, cm",continuous,I5_waist_cm,,8243,,,83.35942729108267,11.029155368576928,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,8243,1245,17.304008063577143,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,education_below,Below high school,binary,I7_education_3level,1,8243,1853,15.924498834232157,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,education_high,High school,binary,I7_education_3level,2,8243,2773,34.783065053342014,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,education_post,Post-secondary group,binary,I7_education_3level,3,8243,3617,49.29243611242583,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,8243,1846,18.192875076458172,,,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,8243,,,117.55326497761037,14.924001761802929,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,8243,,,74.05646756103155,9.700556411966716,0,development_weight,computed_from_frozen_membership
+KR_DEV,Korea 2022–2023,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,8243,,,531.6604002760832,203.35988061576072,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,n,"Participants, n",count,,,8202,8202,,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,8202,2593,25.313046334654494,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,age,"Age, years",continuous,I5_age_years,,8202,,,46.04226137366506,16.52533768731871,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,female,"Female sex, n (%)",binary,I5_female,1,8202,4130,50.5943154256008,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,8202,,,28.44029197305197,6.455778686051061,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,waist,"Waist circumference, cm",continuous,I5_waist_cm,,8202,,,97.86376112072162,15.70800870890313,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,8202,1700,19.88277217426664,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,education_below,Below high school,binary,I7_education_3level,1,8202,1650,14.533758567563954,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,education_high,High school,binary,I7_education_3level,2,8202,1759,20.25331508539303,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,education_post,Post-secondary group,binary,I7_education_3level,3,8202,4793,65.21292634704304,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,8202,2601,29.06126432218441,,,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,8202,,,120.84715580630343,16.25822255189278,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,8202,,,70.87069087114249,11.637287942997506,0,development_weight,computed_from_frozen_membership
+US_DEV,United States 2011–2014,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,8202,,,398.77769720865206,198.26055346663668,0,development_weight,computed_from_frozen_membership
+KR2024,Korea 2024,n,"Participants, n",count,,,4369,4369,,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,4369,1211,23.892078804104003,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,age,"Age, years",continuous,I5_age_years,,4369,,,47.630566986668654,16.306154309347907,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,female,"Female sex, n (%)",binary,I5_female,1,4369,2519,50.05084378204614,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,4369,,,24.152723130978828,3.938303703340058,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,waist,"Waist circumference, cm",continuous,I5_waist_cm,,4369,,,83.1718714253621,11.3323200156183,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,4369,605,16.296504232904795,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,education_below,Below high school,binary,I7_education_3level,1,4369,970,15.847161834429771,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,education_high,High school,binary,I7_education_3level,2,4369,1455,34.144770780038144,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,education_post,Post-secondary group,binary,I7_education_3level,3,4369,1944,50.008067385532094,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,4369,991,18.41396540077201,,,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,4369,,,118.40877367952766,14.750963746195719,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,4369,,,75.56177820104318,9.64329838514832,0,w_eval,computed_from_frozen_membership
+KR2024,Korea 2024,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,4369,,,554.4464236464314,187.74664245288974,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,n,"Participants, n",count,,,3993,3993,,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,3993,1353,27.09668783287783,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,age,"Age, years",continuous,I5_age_years,,3993,,,46.79763473769975,16.6870537838684,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,female,"Female sex, n (%)",binary,I5_female,1,3993,2068,51.56503734053648,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,3993,,,28.971973813222277,6.7128305780923645,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,waist,"Waist circumference, cm",continuous,I5_waist_cm,,3993,,,99.23558425791657,16.11117288326685,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,3993,785,18.926561469479108,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,education_below,Below high school,binary,I7_education_3level,1,3993,852,12.779729487179075,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,education_high,High school,binary,I7_education_3level,2,3993,873,20.810244695646563,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,education_post,Post-secondary group,binary,I7_education_3level,3,3993,2268,66.41002581717437,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,3993,1232,28.421979204866375,,,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,3993,,,122.80618507275325,16.499086192789925,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,3993,,,70.56215103160656,11.351515904253953,0,w_eval,computed_from_frozen_membership
+US2015_2016,United States 2015–2016,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,3993,,,388.25360876805235,195.8362291502963,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,n,"Participants, n",count,,,5887,5887,,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,5887,2125,27.774973563528366,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,age,"Age, years",continuous,I5_age_years,,5887,,,46.97620923598846,16.910039690329615,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,female,"Female sex, n (%)",binary,I5_female,1,5887,3003,51.30370905798971,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,5887,,,29.323654605428604,7.028121473124179,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,waist,"Waist circumference, cm",continuous,I5_waist_cm,,5887,,,99.41287419849513,16.65541905388342,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,5887,1103,17.180434573715527,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,education_below,Below high school,binary,I7_education_3level,1,5887,942,9.355186548292163,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,education_high,High school,binary,I7_education_3level,2,5887,1425,26.693565381734274,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,education_post,Post-secondary group,binary,I7_education_3level,3,5887,3520,63.95124806997357,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,5887,1951,28.017655360119072,,,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,5887,,,121.1466737598997,16.794615029666346,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,5887,,,73.93637042062535,10.709597339536108,0,w_eval,computed_from_frozen_membership
+US2017_Mar2020,United States 2017–March 2020,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,5887,,,353.8080890209332,203.11119787470497,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,n,"Participants, n",count,,,4572,4572,,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,events,"HbA1c ≥5.7%, n (%)",binary,Y_HbA1c_ge_5p7_candidate,1,4572,1431,27.182816698150287,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,age,"Age, years",continuous,I5_age_years,,4572,,,47.5012252284011,17.190556970653528,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,female,"Female sex, n (%)",binary,I5_female,1,4572,2515,50.733611696543676,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,bmi,"Body mass index, kg/m²",continuous,I5_bmi_kg_m2,,4572,,,29.1369974630876,6.755400147228199,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,waist,"Waist circumference, cm",continuous,I5_waist_cm,,4572,,,99.0358615227504,16.335093436225304,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,smoking,"Current cigarette smoking, n (%)",binary,I5_current_smoker,1,4572,650,14.18769373518242,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,education_below,Below high school,binary,I7_education_3level,1,4572,479,8.915577330467523,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,education_high,High school,binary,I7_education_3level,2,4572,911,25.3762586460066,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,education_post,Post-secondary group,binary,I7_education_3level,3,4572,3182,65.70816402352587,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,hypertension,"History of hypertension, n (%)",binary,I7_hypertension_history,1,4572,1478,26.698115098261926,,,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,sbp,"Systolic blood pressure, mmHg",continuous,I10_sbp_mmHg,,4572,,,120.40958617939813,16.634988290347337,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,dbp,"Diastolic blood pressure, mmHg",continuous,I10_dbp_mmHg,,4572,,,74.82134580771219,10.652601620608689,0,w_eval,computed_from_frozen_membership
+US2021_2023,United States 2021–2023,sedentary,"Sedentary time, min/day",continuous,I10_sedentary_min_day,,4572,,,362.23080977813197,206.08705719603435,0,w_eval,computed_from_frozen_membership

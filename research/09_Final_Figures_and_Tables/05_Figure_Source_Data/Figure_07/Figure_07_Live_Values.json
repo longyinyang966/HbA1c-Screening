@@ -1,0 +1,85 @@
+{
+  "us": {
+    "model": "S5_US",
+    "inputs": {
+      "I5_age_years": 33,
+      "I5_female": 0,
+      "I5_bmi_kg_m2": 26.5,
+      "I5_waist_cm": 117.4,
+      "I5_current_smoker": 0
+    },
+    "display": "11.18%",
+    "raw": 0.11179117439150241,
+    "band": "Lower relative risk",
+    "reference": "NHANES 2011–2014",
+    "p60": 0.2654681600661129,
+    "p80": 0.41030365443773986
+  },
+  "kr": {
+    "model": "S5_KR",
+    "inputs": {
+      "I5_age_years": 30,
+      "I5_female": 0,
+      "I5_bmi_kg_m2": 22,
+      "I5_waist_cm": 77,
+      "I5_current_smoker": 0
+    },
+    "display": "1.76%",
+    "raw": 0.017590127885341644,
+    "band": "Lower relative risk",
+    "reference": "KNHANES 2022–2023",
+    "p60": 0.2659257650375366,
+    "p80": 0.40471315383911133
+  },
+  "recal": {
+    "target": "KR2024",
+    "strategy": "I5",
+    "source": 0.3,
+    "display": [
+      "30.00%",
+      "32.52%",
+      "34.24%"
+    ],
+    "raw": [
+      0.3,
+      0.3251687002356807,
+      0.3424061458217183
+    ],
+    "validation": [
+      [
+        "M0",
+        "0.154027",
+        "0.779930"
+      ],
+      [
+        "M1",
+        "0.152306",
+        "0.779930"
+      ],
+      [
+        "M2",
+        "0.151942",
+        "0.779930"
+      ]
+    ]
+  },
+  "capacity": {
+    "target": "KR2024",
+    "strategy": "S5_LOCAL",
+    "fraction": 0.2,
+    "n": 4369,
+    "display": [
+      "43.15%",
+      "51.54%",
+      "103.08",
+      "1.94"
+    ],
+    "raw": [
+      0.43145543178306606,
+      0.5154183588309872,
+      103.08367176619733,
+      1.9401714798597498
+    ],
+    "random": "Random expected capture: 20.00%; difference: 23.15 percentage points."
+  }
+}

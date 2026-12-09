@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "mode": "local_frozen_sources",
+  "reporting_correction": "Historical Stage38 audit 20261209T091731_490693Z; author-approved reporting overlay; historical freezes retained",
+  "source_hashes": {
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Author_Reporting_Approval.json": "101673c38fa8b85f0479bb60e47fcbebcfd3598d97275849cdf7e4d4d898c3f5",
+    "07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/R_Design_Metrics.csv": "78bf7337b9c385f7ce2f0b17931546f0eafd0220d0d2cf5098a22191fe8e7074",
+    "07_Statistical_Results/Stage26/Stage26_20261119T043231_137829Z/R_Design_Metrics.csv": "6a2f2d4394ac65233cdd68ccb1cdcdc728b703436fff9d9b0b6fceeb165fbba0",
+    "07_Statistical_Results/Stage27/Stage27_20261119T070147_720747Z/R_Design_Metrics.csv": "1b785d14623ee0b84e6feeb5a1c70152ab6181cd70f3337f2a25caed1d85f9ac",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage28_Corrected_R_Design_Metrics.csv": "73877e53637a88c199b3488f10e227af24326975f1121f2300dc4dd4bf4b3e20",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage38G_Paired_Contrasts.csv": "078d30909f84b685b6f61f9c5721d40bb046dd0475c2628cd7626b980c499d8f",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage38G_Joint_Rebound.csv": "a7d7cd140e7f8249997107f34953c22422834cf5be197be18a0d7ca9d7ab08f8",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage38G_Cell_Estimates_CI.csv": "0bb8180cd430bb0d8f3ce985c190e1d79a119feb374b44b7d873370230f7f0de",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/S7_S10_Corrected.csv": "e6b76f8595437c3dde687c214ff9ccf10305cbe439a2c2b611c7372795e8550a"
+  },
+  "row_counts": {
+    "Chronology": 6,
+    "Original_Contrasts": 12,
+    "Multiplicity_Families": 24,
+    "All_Paired_Contrasts": 1800,
+    "Joint_Tests": 72,
+    "Age_Top20_Contrasts": 12,
+    "S7_S10_Top20": 4
+  },
+  "scope": "12 original strategy comparisons; 24 exploratory families of 1800 five-level paired contrasts; 72 separate intersection\u2013union tests; 12 age comparisons and four S7\u2013S10 supplementary tests. Full paired and joint estimates and original evidence grades in CSV. Internal chronology retained for audit; not displayed in the publication table.",
+  "publication_release": "author review required",
+  "table_title_legend": "not generated"
+}

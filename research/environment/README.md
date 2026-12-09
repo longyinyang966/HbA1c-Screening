@@ -1,0 +1,2 @@
+# Environment
+The Python and R snapshots were supplied earlier (November 21), not captured from the final December 7 runtime. Root requirements.txt covers Stage 01 only; requirements-stage18.txt and requirements-tested.txt are historical scoped requirements. Full analysis uses additional model backends and survey packages; do not treat these files as a validated cross-platform lock. Install in a separate environment. The independently runnable Figure 7 layout uses the dependencies listed in its source folder.

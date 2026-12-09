@@ -1,0 +1,6 @@
+# Python 3.11 or 3.12 recommended; 3.13 supported by compatible pandas releases.
+# Stage01 raw SAS XPT/SAS7BDAT reading; later models require separately frozen deps.
+pandas>=2.1,<3
+numpy>=1.26,<3
+
+pyreadstat>=1.2,<2

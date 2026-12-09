@@ -1,0 +1,3 @@
+predictor,NHANES_field,KNHANES_field,codes,NHANES_rule,KNHANES_rule,clinical_note
+I7_education_3level,DMDEDUC2,edu,1=below high school; 2=high school; 3=post-secondary group,"1,2->1; 3->2; 4,5->3; 7,9,missing->NA","1,2->1; 3->2; 4->3; other/missing->NA","US=4 includes some college or AA, Korea=4 means college graduated; imperfect equivalence; scientific review required"
+I7_hypertension_history,BPQ020,DI1_dg,"0=no, 1=yes; unknown=NA",1->1;2->0;7/9/missing->NA,1->1;0->0;8/9/missing->NA,"US doctor/health professional told; KR physician diagnosis; self-report, not measured BP"

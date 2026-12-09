@@ -1,0 +1,9 @@
+country,period,role,evaluation_weight,stratum_field,psu_field,positive_full_n,full_strata,full_psus,df,common_n,excluded_invalid_historical_weights
+KNHANES,2022,Development,wt_itvex,kstrata,psu,6265,27,192,165,3874,0
+KNHANES,2023,Development,wt_itvex,kstrata,psu,6929,27,192,165,4369,0
+KNHANES,2024,Evaluation,wt_itvex,kstrata,psu,6997,27,192,165,4369,0
+NHANES,2011_2012,Development,WTMEC2YR,SDMVSTRA,SDMVPSU,9338,14,31,17,3942,418
+NHANES,2013_2014,Development,WTMEC2YR,SDMVSTRA,SDMVPSU,9813,15,30,15,4260,362
+NHANES,2015_2016,Evaluation,WTMEC2YR,SDMVSTRA,SDMVPSU,9544,15,30,15,3993,427
+NHANES,2017_March2020,Evaluation,WTMECPRP,SDMVSTRA,SDMVPSU,14300,24,49,25,5887,1260
+NHANES,2021_2023,Evaluation,WTPH2YR,SDMVSTRA,SDMVPSU,6750,15,30,15,4572,449

@@ -1,0 +1,1 @@
+Stage41F-3 CSP recovery. Only HTML meta connect-src none -> self; no model or data changes. New candidate HbA1c_Web_US_KR_CSP. Prior failed runs and files preserved. 77 KR checks including 2 CSP/transport checks. Run via zipapp. To serve after PASS: run installed recover.py --project-root ROOT --serve --verified-run RUN_ID. Research only.

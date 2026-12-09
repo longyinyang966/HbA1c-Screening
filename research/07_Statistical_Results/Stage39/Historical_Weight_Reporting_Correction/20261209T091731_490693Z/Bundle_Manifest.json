@@ -1,0 +1,43 @@
+{
+  "audit_report_sha256": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+  "audit_zip_sha256": "31c274ede1d5e048299e72199892ec3bf40d76963e56a7f5321f00aa71d7fc9f",
+  "evidence_relative_path": "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z",
+  "files": {
+    "Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "Development_Weight_Provenance.csv": "c0fd8e98dc31b9ae32bc59ab940830e1d42d940a47e9d3e6862196d6afb8aa72",
+    "Raw_Weight_Provenance.csv": "eba865b3d06a61309d43f866926228755e56c544e01ff0ca4b4b22cf0645e46b",
+    "S7_S10_Baseline.csv": "0277ef160a849ff9b8f89038d8f087c06595a00de0b0a272d1d870efc83706ba",
+    "S7_S10_Corrected.csv": "e6b76f8595437c3dde687c214ff9ccf10305cbe439a2c2b611c7372795e8550a",
+    "S7_S10_Differences.csv": "9f051f86d3f1ed83efdb588163d40ed90260e2ed1c7927aa864c303193992cbb",
+    "Stage38G_Joint_Rebound.csv": "10e894d0d5ac8e5208353e82f473a8f011ef722fa1427b8a25e01aecd22eba31",
+    "Stage38G_Paired_Contrasts.csv": "61b8bf6e72e2379b38fc25fcd91de6e565390700379c689b3c6c1ff9ccee69da",
+    "Stage38H_Baseline.csv": "6bef83ad8952eda0b723b9815e1f2af34eb81a31ddc92c848cccc438033fe97c",
+    "Stage38H_Capacity.csv": "42745f168b786fe09f9cd483f1f57fdb2b016d6591aa32a665025eb0780beac8",
+    "Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c",
+    "Stage38H_Differences.csv": "a982d4ac9a9647e2c74c7b4d2cfd9c8dc4da73bcf6422d7c2595a4f04e9879f1",
+    "Stage38_Baseline.csv": "270843afcb9b2699d6c2970d5e49ec82e9741df2c1e7b099593ca09412a9cd3a",
+    "Stage38_Corrected.csv": "9def69a82f5e338e71a00777ed096c9616198a6d52d721c4c9da359e1f8f23c0",
+    "Stage38_Differences.csv": "781add1191a6b27a608d33b7b3b5fab7b3d7770b3c6a43611e430170f762e989",
+    "Stage38_Frame_Audit.csv": "c41201b3ea41e0d747ca0eef2027ce08344613e5844df197811e1d1ae41dfd62",
+    "Stage38_Survey_Design_QC.csv": "bc4a1ff58476c1f432d7eb5ecdd6d1dcec05904b7e0bbda646c1f814cb1bd216"
+  },
+  "programs": {
+    "Figure_06_Capacity_Constrained_Screening.py": {
+      "directory": "02_Main_Figure_Code",
+      "sha256": "8f903eeeaeae45a21828aaf8948ceffbe90b96fefa4ed50ab276347b6ff24faf"
+    },
+    "Table_02_Predictive_Performance_and_Screening_Efficiency.py": {
+      "directory": "04_Main_Table_Code",
+      "sha256": "fe84f5441f91472eccb9006f2123bbf739574e6fb5e585861560ea4d560a8c28"
+    },
+    "Table_S05_Statistical_Contrasts_and_Testing_Framework.py": {
+      "directory": "05_Supplementary_Table_Code",
+      "sha256": "3f94ec7545ebbf8502606eb13faa39b362c8c6c3d8d94ab28b18512f897e9b16"
+    },
+    "Table_S07_Capacity_Constrained_Screening_Performance.py": {
+      "directory": "05_Supplementary_Table_Code",
+      "sha256": "aecf5b02a5be9f81d13ea826e14b48d138836b12e0a0cd839bc70fbc3b91e5b7"
+    }
+  },
+  "scope": "Only reporting overlay and four figure/table generators; no historical freeze replacement."
+}

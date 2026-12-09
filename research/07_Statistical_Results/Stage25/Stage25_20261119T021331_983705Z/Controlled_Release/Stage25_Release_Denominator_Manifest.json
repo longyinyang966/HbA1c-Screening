@@ -1,0 +1,31 @@
+{
+  "clinical_n": 5164,
+  "definition": "F4=Stage03_eligible&Stage07_I10_scoreable&Stage02_valid_HbA1c&Stage09_positive_wt_itvex",
+  "evaluation_set_contains_only_F4_label_values": true,
+  "f4_n": 4369,
+  "f4_unweighted_cases": 1211,
+  "f4_weight_sum": 33310190.330419183,
+  "full_design_includes_nonclinical": true,
+  "full_survey_frame_n": 6997,
+  "hbA1c_threshold": 5.7,
+  "lab_qc_counts_on_clinical": {
+    "EXTREME_VALUE_REVIEW": 0,
+    "MISSING_SOURCE": 179,
+    "NONNUMERIC_REVIEW": 0,
+    "NONPOSITIVE_REVIEW": 0,
+    "VALID_CANDIDATE": 4985
+  },
+  "raw_hba1c_values_persisted": false,
+  "review_band": [
+    2.0,
+    20.0
+  ],
+  "sas_member_metadata": {
+    "crc32": 4227505989,
+    "member": "hn24_all.sas7bdat",
+    "uncompressed_bytes": 78962688
+  },
+  "stage": "Stage25",
+  "target_period": "KNHANES_2024",
+  "valid_lab_clinical_n": 4985
+}

@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "mode": "local_frozen_sources",
+  "source_hashes": {
+    "04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Stage10_Manifest.json": "e9f393b174eafeb7034a53d311ede7297b6dd47b1586003275949a66fa9fcd99",
+    "03_Joint_Data_Harmonization/02_Cohort_Eligibility/Stage03_20261112T052205_138610Z/Cohort_Flow.csv": "57ba9f458c2d74233d9cdfcbf654939da3cc62d7223001da54e2e58f39cea0f4",
+    "03_Joint_Data_Harmonization/02_Cohort_Eligibility/Stage03_20261112T052205_138610Z/Screening_Cascade_by_Period.csv": "dedf7805a2270cd278a1a4ff6df6c308861dff98192c5d355335b8b8f95fa12c",
+    "03_Joint_Data_Harmonization/05_Missingness_and_Scoreability/Stage07_20261113T071947_811990Z/Stage07_Scoreability_and_Fallback_Coverage.csv": "1146a58b551ce31bd476bfc4f459bf4891b988cb1963d9a1c2842c4da67bd1d2",
+    "04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Seven_Period_Freeze_Cascade.csv": "04a791855a0cdbadb2c5528ef9e3ac0452719a6ac514583638fa96fb9ad3f07d",
+    "03_Joint_Data_Harmonization/07_Survey_Design/Stage09_20261116T080947_596931Z/Seven_Period_Design_QC.csv": "ab3ae06db9b7091862a4b39d3632d37b3f1834f73e5a68c79ddbe5f4d534dd64",
+    "03_Joint_Data_Harmonization/07_Survey_Design/Stage09_20261116T080947_596931Z/Eight_Period_Survey_Contract.csv": "5302d0c73dd86c49d63fc7ed2a7ee2e8ad34a7d500279f8eee8e7b720d413b7c",
+    "03_Joint_Data_Harmonization/07_Survey_Design/Stage09_20261116T080947_596931Z/R_survey_reference_checks.csv": "a26dbc60112e552868506bb6827c46e0e846f5620c9c579ed0f7d0899132bada",
+    "07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/Python_Independent_Point_Estimates.json": "b2cce8cd6e5827b5b6b65ce89ba0b9685209d949e3a3865bf8872a13ed46ae43",
+    "07_Statistical_Results/Stage26/Stage26_20261119T043231_137829Z/Stage26_Cohort_Denominator.json": "df95d76024ba3e1e0b7326f3fad14a0a32c300cf98a4c3733403cbc86bcddf1c",
+    "07_Statistical_Results/Stage27/Stage27_20261119T070147_720747Z/Stage27_Cohort_Denominator.json": "d504daccc653a3851e2f2c61a7f45df1485eee2a6ca75e41044e5371397d9df9",
+    "07_Statistical_Results/Stage28/Stage28_20261119T081933_755689Z/Stage28_Cohort_Denominator.json": "9079e973bc34fd081d7632990c72c8fa4a8674822920d0c1884dd9090bced1aa",
+    "07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/Controlled_Release/Stage25_Release_Denominator_Manifest.json": "34cab522b19fb61d334ed50742c74c69a5d6f2645ce0c271a09f4779d6a7859a",
+    "14_Quality_Control_and_Audit/Stage40/Stage40_For_20261127T130124_011989Z/Stage40_Audit_Report.json": "d365d571b61f03c49a50cc74f5c70348b972a4d9fd32905a14a49bb4a265b552",
+    "04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Development/KNHANES_DEVELOPMENT_I10_COMMON.parquet": "b9c291f56d75112c8f64208fab4d7156db5e8f53960bbdaada14dba7645c6955",
+    "04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Development/NHANES_DEVELOPMENT_I10_COMMON.parquet": "648bbf03f33454a4f4c8f6b448e59e80368c40841a00166032e028df0c2094db",
+    "02_Raw_Data_READ_ONLY/NHANES/2011_2012/DEMO_G.xpt": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d",
+    "02_Raw_Data_READ_ONLY/NHANES/2013_2014/DEMO_H.XPT": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "02_Raw_Data_READ_ONLY/NHANES/2015_2016/DEMO_I.XPT": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d",
+    "02_Raw_Data_READ_ONLY/NHANES/2017_March2020/P_DEMO.XPT": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913"
+  },
+  "row_counts": {
+    "Cohort_Flow": 88,
+    "Historical_Scoreability": 7,
+    "Survey_Design": 8,
+    "Final_Populations": 6
+  },
+  "scope": "Eight-cycle clinical screening cascade and survey design; seven-cycle historical preprocessing coverage; six final analytic populations. Historical NHANES positive-weight denominators verified against pinned raw demographic files. Preprocessing coverage is not an operational or final F3 evaluation.",
+  "publication_release": "author review required",
+  "table_title_legend": "not generated",
+  "historical_weight_reporting": {
+    "2011_2012": {
+      "raw_n": 9756,
+      "positive_n": 9338,
+      "zero_n": 418,
+      "strata": 14,
+      "psus": 31,
+      "df": 17,
+      "weight": "WTMEC2YR",
+      "sha256": "eaf0525d1952626885af3e935415a1f66ad62c18698080e7354789c125af252d"
+    },
+    "2013_2014": {
+      "raw_n": 10175,
+      "positive_n": 9813,
+      "zero_n": 362,
+      "strata": 15,
+      "psus": 30,
+      "df": 15,
+      "weight": "WTMEC2YR",
+      "sha256": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7"
+    },
+    "2015_2016": {
+      "raw_n": 9971,
+      "positive_n": 9544,
+      "zero_n": 427,
+      "strata": 15,
+      "psus": 30,
+      "df": 15,
+      "weight": "WTMEC2YR",
+      "sha256": "c9297c6c37ae8f78f29be9568fa2a03cf3b112616a39afee04030fc775a66a0d"
+    },
+    "2017_March2020": {
+      "raw_n": 15560,
+      "positive_n": 14300,
+      "zero_n": 1260,
+      "strata": 24,
+      "psus": 49,
+      "df": 25,
+      "weight": "WTMECPRP",
+      "sha256": "2e46c6c26bf77cd8989f64011ace12cbf42c0f3e03414eb59acc5328c8f87913"
+    }
+  },
+  "historical_weight_scope": "Raw weight counts and occupied design groups verified; reporting correction only. Does not certify Stage38 bootstrap, other stages, actual development weights or global Holm decisions."
+}

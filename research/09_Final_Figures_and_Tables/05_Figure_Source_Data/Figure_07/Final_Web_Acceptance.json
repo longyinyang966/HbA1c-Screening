@@ -1,0 +1,96 @@
+{
+  "run_id": "Stage41_Final_Visual_20261206T154838_305888Z",
+  "status": "PASS_PENDING_AUTHOR_REVIEW",
+  "scope": "New final visual release software acceptance; historical tests are separate; no statistical experiments or clinical validation",
+  "historical_software_checks": 374,
+  "historical_local_smoke_checks": 8,
+  "original_archive_manifest_sha256": "442783a51feddbc5b424cd79189d7830540c47181a07060f180c4035f250fadc",
+  "served_final_html_sha256": "7fdd738bf4bcc9f97da58f0ec1ac7eb050ec2a7b04788b31280bcd96e2af1886",
+  "package_sha256": {
+    "Design_Offline_QC.json": "2c00b6511ba874abee1c35118dda361664077e3d84f451d3ccb07016daecb67d",
+    "Preparation_Offline_QC/Research_Offline_Regression.json": "be81c3537319fe49a7c501c94f41acb2f4f0d44cc1e4b41988e9f585b22f5221",
+    "Preparation_Offline_QC/US_Regression.json": "d09ef83230f6ea2155b11a12f0775835107a47e77e1a3a9ae96f9360079e1231",
+    "Preparation_Offline_QC/Visual_Regression.json": "7b9cb7ba3fc994e3f7014c8a7fac17c605fb099f50911deef805bcf91becd1b2",
+    "README.txt": "3e4a6ac32e5c44715a83205c9eaeea3050735d7c09e854ae6ffa0a8f950758e0",
+    "english_presentation.js": "5a3c37e3ec74077ce67dd8e9eb63e51bfa28fa669578dfeceea98355f8f44f4a",
+    "final_web.py": "292c14b778d6915ef9df18ca238b4058e5f52c34bfeac60033f3fc046b8d559d",
+    "paper.css": "c8a7ca6a0028917f4f58ba8fa017b3063089864b345d93e42d29615e55b29854",
+    "serve_visual.py": "c35953f29e6a3ce9e33afa7027630ead4977be06ff84ba5d6170321d7859af02",
+    "tests/final_live.py": "5761f118bbcefddcae7e871a5ca035d4dd8890ec40f78637378f5586e4d95a64",
+    "tests/korean_regression.py": "05d26d3c7b93971b8d03d80c9e91d5da989eade45182c2cbcb4ad01adfadb11d",
+    "tests/layout_regression.py": "71f77ba56b7b79e6738e760e0900184103ba5cc43810d8b4c0a1c9c57f1f84e4",
+    "tests/research_regression.py": "31789ca13b7e6830b2fdfa9f05725bda2dc312f74ad01e341da4bb2ee7acdf22",
+    "tests/us_regression.py": "af668cefd514171117488479e5b01ba7a15d3eee1d9fa6baf0b0aa4fa287393a",
+    "visual.css": "75dfad9db04920c654f966f316dc4af80b5c39f46289fb7ed9c4054a67debfd5",
+    "visual.js": "4584399ac72762a29f8295cf83192eff060f7778b0badd49641782ec81e78186"
+  },
+  "suites": [
+    {
+      "name": "US regression (updated reference scope)",
+      "checks": 78,
+      "passed": 78,
+      "pass": true,
+      "report": "US_Regression.json"
+    },
+    {
+      "name": "Research aggregate regression",
+      "checks": 166,
+      "passed": 166,
+      "pass": true,
+      "report": "Research_Offline_Regression.json"
+    },
+    {
+      "name": "Desktop and mobile offline layout",
+      "checks": 26,
+      "passed": 26,
+      "pass": true,
+      "report": "Layout_Regression/Visual_Regression.json"
+    },
+    {
+      "name": "Korean real model and API regression",
+      "checks": 77,
+      "passed": 77,
+      "pass": true,
+      "report": "Korean_Browser_Regression.json"
+    },
+    {
+      "name": "Real Korean source transfer and recalibration",
+      "checks": 13,
+      "passed": 13,
+      "pass": true,
+      "report": "Research_Live_Regression.json"
+    },
+    {
+      "name": "Final live presentation",
+      "checks": 49,
+      "passed": 49,
+      "pass": true,
+      "report": "Live_Presentation/Figure_07_Presentation_QC.json"
+    }
+  ],
+  "public_release": false,
+  "figure7_frozen": false,
+  "stage41_freeze": false,
+  "clinical_validation": false,
+  "screenshot_sha256": "c02eb3409eab1428cf5e802c3bfe75da7c84933810658e397c23213b93accfd0",
+  "new_checks_total": 409,
+  "new_checks_passed": 409,
+  "outputs_sha256": {
+    "Browser_Environment.txt": "4b07de96cda3d676ce1e5034e324377ce124a7622d1b136d8e6ed3c64062ec64",
+    "Korean_Browser_Regression.json": "935cbbae5fa300ada7cbd4f740fafc0f2708c3260544ac788e7d039ece3ad288",
+    "Layout_Regression/Capacity_UI.png": "42479f1255c3c3d98888e5eedfaaa687d974ab7e785b4e2ff53afa770bad5f88",
+    "Layout_Regression/Recalibration_UI.png": "cbbf7560e49d74a1c0cbe97d97e60a4660a04c9e637603d9aa0026ee6d44f285",
+    "Layout_Regression/Visual_Regression.json": "016a388aad4d4c10d05872bfb2f0bb73d873cd4a032fea3cabb9d12835198719",
+    "Layout_Regression/Website_Desktop.png": "08787d98e97e7e7d2feca980610793522286b635038d63f8a7f8b70bcfbf6ac9",
+    "Layout_Regression/Website_Mobile.png": "8c4b6d7666253b01a7b43bbb8e80a52472fafcd04530fb045931a936a3dcabee",
+    "Layout_Regression/Workflow_UI.png": "6240edf1a39d9f65594a0bce95efda369d7b912618a1f8b41149365bbfeb92ea",
+    "Live_Presentation/Figure_07_Live_Presentation.png": "c02eb3409eab1428cf5e802c3bfe75da7c84933810658e397c23213b93accfd0",
+    "Live_Presentation/Figure_07_Live_Values.json": "933e9cab0919467669ab8a43e4a9ce115b4ec4f9174aa8b35c4068cc0fb159e4",
+    "Live_Presentation/Figure_07_Presentation_QC.json": "53534f819aa6810c312a797d88062d0b98e68c0eb3c1c6f573bb68177ed55d07",
+    "Live_Presentation/KR_Live_Calculator.png": "807df064be3cbe91ae8427e429269d6fe3c1db76a1589d797a64d079e859450f",
+    "Live_Presentation/US_Live_Calculator.png": "0170d47c2ae8958e9523d68f66efa0b34acdc2e34f4140d61dfc94630ce70729",
+    "Research_Live_Regression.json": "116ee3e909f44683ab40431d3a6508fa5b88b80803b1a96230d2d5fdf974f6ad",
+    "Research_Offline_Regression.json": "5c0ccf6f9118c093f2ceee65627536ec31481a7491582e3aaa8d7482047ac8b1",
+    "US_Regression.json": "dbe7f7ad153936911e407f0955bacf1484f275f9397860347f0ec5a669fc7d3d"
+  }
+}

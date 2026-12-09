@@ -1,0 +1,70 @@
+{
+  "status": "PASS_KR_PRIVATE_INFERENCE_CANDIDATE",
+  "scope": "Private technical inference replay; no training, new statistical analysis, clinical validation or publication",
+  "source_count": 70,
+  "excluded_cache_count": 28,
+  "retained_count": 42,
+  "cache_paths_excluded": [
+    "S10_KR/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl",
+    "S10_KR/autogluon/utils/data/X.pkl",
+    "S10_KR/autogluon/utils/data/X_val.pkl",
+    "S10_KR/autogluon/utils/data/y.pkl",
+    "S10_KR/autogluon/utils/data/y_val.pkl",
+    "S5_KR/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl",
+    "S5_KR/autogluon/utils/data/X.pkl",
+    "S5_KR/autogluon/utils/data/X_val.pkl",
+    "S5_KR/autogluon/utils/data/y.pkl",
+    "S5_KR/autogluon/utils/data/y_val.pkl"
+  ],
+  "models": [
+    {
+      "model": "S5_KR",
+      "n": 8243,
+      "expected_probability_sha256": "2ee66da6bfb67360284e8264b4a8693f16ea1f45d9a4951fb1551e935b0bfa1b",
+      "actual_probability_sha256": "2ee66da6bfb67360284e8264b4a8693f16ea1f45d9a4951fb1551e935b0bfa1b",
+      "synthetic_count": 6,
+      "max_singleton_batch_abs_error": 5.960464477539063e-08,
+      "passed": true
+    },
+    {
+      "model": "S7_KR",
+      "n": 8243,
+      "expected_probability_sha256": "bc6e42c76b6390579abcefd7a5713c57d3cb7051ef47bf8e503b695859a42d58",
+      "actual_probability_sha256": "bc6e42c76b6390579abcefd7a5713c57d3cb7051ef47bf8e503b695859a42d58",
+      "synthetic_count": 6,
+      "max_singleton_batch_abs_error": 5.960464477539063e-08,
+      "passed": true
+    },
+    {
+      "model": "S10_KR",
+      "n": 8243,
+      "expected_probability_sha256": "9cb2b84d2fbdf22f3a90340dd9f09a5dd57b2da47a4500b8780ef1bfb260f2dd",
+      "actual_probability_sha256": "9cb2b84d2fbdf22f3a90340dd9f09a5dd57b2da47a4500b8780ef1bfb260f2dd",
+      "synthetic_count": 6,
+      "max_singleton_batch_abs_error": 1.6763806343078613e-08,
+      "passed": true
+    }
+  ],
+  "public_release": false,
+  "retained_bytes": 685654089,
+  "excluded_bytes": 1345168,
+  "max_file_bytes": 107064451
+}

@@ -1,0 +1,327 @@
+{
+  "calibration_rule": "FIT_ONLY_INSIDE_INNER_TRAINING_SPLITS; NO_OUTER_VALIDATION_LABELS_FOR_CALIBRATOR",
+  "categorical_imputation": "TRAINING_MODE",
+  "continuous_imputation": "TRAINING_MEDIAN",
+  "continuous_standardization": "TRAINING_MEAN_AND_STANDARD_DEVIATION",
+  "country": "NHANES",
+  "development_periods": [
+    "2011_2012",
+    "2013_2014"
+  ],
+  "education_encoding": "THREE_FIXED_LEVELS_1_2_3",
+  "evaluation_weight_rule": "FROZEN_LEGAL_EVALUATION_DESIGN_WEIGHT_NOT_TRAINING_NORMALIZED_WEIGHT",
+  "fit_only_within_relevant_training_psu_folds": true,
+  "float64_scoring": true,
+  "frozen_development_population": "NHANES_2011_2014_I10_COMMON_8202",
+  "frozen_n": 8202,
+  "group_key": "period::survey_stratum_key::survey_psu_key",
+  "information_sets": {
+    "I10": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker",
+      "I7_education_3level",
+      "I7_hypertension_history",
+      "I10_sbp_mmHg",
+      "I10_dbp_mmHg",
+      "I10_sedentary_min_day"
+    ],
+    "I5": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker"
+    ],
+    "I7": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker",
+      "I7_education_3level",
+      "I7_hypertension_history"
+    ]
+  },
+  "inner_folds": 3,
+  "kr12_computing_budget_latency_protocol": {
+    "batch_1000": {
+      "repetitions": 20,
+      "report": [
+        "total_ms",
+        "throughput"
+      ],
+      "warmup": 3
+    },
+    "not_used_for_hindsight_champion_selection": true,
+    "report": [
+      "CPU",
+      "GPU",
+      "RAM",
+      "python",
+      "package_versions",
+      "model_bytes",
+      "peak_RSS_MB",
+      "model_load_ms",
+      "failure_reason",
+      "train_weight_supported",
+      "seed"
+    ],
+    "single_record": {
+      "repetitions": 100,
+      "report": [
+        "p50_ms",
+        "p95_ms"
+      ],
+      "warmup": 10
+    },
+    "status": "PROTOCOL_ONLY_NOT_MEASURED"
+  },
+  "kr12_hyperparameter_protocol": {
+    "M01_M03_M25": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "family": "linear logistic",
+      "fit_on_training_psu_folds_only": true,
+      "penalty": [
+        "none",
+        "l2",
+        "elasticnet",
+        "l1"
+      ]
+    },
+    "M04": {
+      "C_grid": [
+        0.1,
+        1,
+        10
+      ],
+      "basis": "training_only_quantile_knots_5_35_65_95",
+      "family": "RCS_LR"
+    },
+    "M14": {
+      "family": "LightGBM",
+      "learning_rate": 0.05,
+      "min_child_samples": [
+        20,
+        50
+      ],
+      "n_estimators": [
+        200,
+        400
+      ],
+      "num_leaves": [
+        7,
+        15,
+        31
+      ],
+      "outer_early_stopping": false
+    },
+    "M25": {
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "max_iter": 3000,
+      "penalty": "l1",
+      "probability": "predict_proba",
+      "solver": "liblinear",
+      "synthetic_test_C": 0.1
+    },
+    "M26": {
+      "categorical_inputs": "training_only_education_one_hot_and_binary_indicators",
+      "probability": "predict_proba",
+      "var_smoothing_grid": [
+        1e-12,
+        1e-09,
+        1e-06
+      ],
+      "variance_model": "weighted_class_mean_and_variance"
+    },
+    "M27": {
+      "covariance": "(1-shrinkage)*weighted_cov+shrinkage*diag(diag(weighted_cov))+ridge*scale*I",
+      "independent_reference": "Rscript_base_R_weighted_covariance_and_probabilities",
+      "probability": "stable_Cholesky_Gaussian_log_density_and_weighted_class_priors",
+      "ridge_grid": [
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "ridge_scale": "max(trace(unshrunk_cov)/n_features,1e-12)",
+      "shrinkage_grid": [
+        0.0,
+        0.25,
+        0.5,
+        0.75,
+        1.0
+      ],
+      "weight_covariance_denominator": "sum_w - sum_w2/sum_w"
+    },
+    "budget": {
+      "Tier_1": "predefined_core_reference_runs",
+      "Tier_2": "bounded_inner_CV_search",
+      "Tier_3": "bounded_resources_and_failure_logging_required",
+      "hardware": "log_CPU_GPU_RAM_warmup_latency_and_peak_RSS",
+      "latency_protocol_only": true
+    },
+    "other_algorithms": "SEARCH_SPACE_DEPENDENCY_AND_LICENSE_REVIEW_BEFORE_STAGE13; NEVER_INVENT_COMPLETED_FIT",
+    "protocol_stage": "SPECIFICATION_ONLY"
+  },
+  "kr12_preprocessing_contract": {
+    "continuous": "TRAINING_MEAN_AND_STANDARD_DEVIATION",
+    "education": "TRAINING_VALIDATED_1_2_3_THEN_FIXED_THREE_LEVEL_DUMMIES",
+    "fit_scope": "ONLY_RELEVANT_TRAINING_PSU_GROUPS",
+    "indicator": "MISSINGNESS_INDICATORS_FOR_IMPUTED_MODES",
+    "information_sets": {
+      "I10": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "I5": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "I7": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ]
+    },
+    "methods": [
+      "linear",
+      "rcs",
+      "native_nan"
+    ],
+    "missing_imputation": "CONTINUOUS_TRAINING_MEDIAN_CATEGORICAL_TRAINING_MODE",
+    "native_nan": "ONLY_FOR_ESTIMATORS_WITH_DOCUMENTED_NATIVE_MISSING_SUPPORT",
+    "never_impute_using_validation_or_holdout": true,
+    "rcs_knots": "TRAINING_ONLY_QUANTILES_0.05_0.35_0.65_0.95",
+    "training_weight_mean_one_inside_fold": true
+  },
+  "kr12_selection_calibration_contract": {
+    "calibration": "FIT_ONLY_INSIDE_INNER_TRAINING_SPLITS; NO_OUTER_VALIDATION_LABELS_FOR_CALIBRATOR",
+    "eligibility_policy": "CHECK_DEPENDENCY_LICENSE_TRAINING_WEIGHT_PATH_AND_PROBABILITY_BEFORE_STAGE13",
+    "fallback_for_no_training_weights": "UNWEIGHTED_TRAINING_EXPLICITLY_LOGGED; WEIGHTED_OOF_RANKING_UNCHANGED",
+    "i9_role": "SENSITIVITY_ONLY_AFTER_I10_CHAMPION_FREEZE_STAGE17",
+    "information_sets": [
+      "I5",
+      "I7",
+      "I10"
+    ],
+    "kr2024_outcome_access": false,
+    "model_failure_policy": "RECORD_ERROR_NO_POSTHOC_REMOVAL_OR_REPLACEMENT",
+    "model_ids": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M11",
+      "M12",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M17",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M22",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M29",
+      "M30"
+    ],
+    "oof_requirement": "ALL_ELIGIBLE_OUTER_FOLD_PREDICTIONS_EXACTLY_ONCE_PER_PERSON",
+    "planned_candidates": 90,
+    "probability_requirement": "FINITE_IN_0_1_WITH_INNER_FOLD_CALIBRATION_IF_REQUIRED",
+    "protocol_date": "2026-11-16",
+    "psu_inner_folds": 3,
+    "psu_outer_folds": 5,
+    "sample": "KR2022_2023_I10_COMMON_8243",
+    "score": "SUM(EVALUATION_DESIGN_WEIGHT*(Y-P)^2)/SUM(EVALUATION_DESIGN_WEIGHT)",
+    "scoring_precision": "FULL_FLOAT64_NO_PRE_ROUNDING",
+    "scoring_weight": "FROZEN_LEGAL_EVALUATION_DESIGN_WEIGHT_NOT_TRAINING_NORMALIZED_WEIGHT",
+    "selection": "INDEPENDENT_S5_S7_S10_WITHIN_COUNTRY_AND_INFORMATION_SET",
+    "stage12_models_fit_on_real_data": 0,
+    "strata_psu_role": "PSU_FOR_GROUPING_AND_SURVEY_INFERENCE; NOT_NATIVE_SAMPLE_WEIGHT_API",
+    "tie_absolute_brier_tolerance": 1e-12,
+    "tie_rule": "NUMERICAL_EQUIVALENCE_TOLERANCE_1E-12_THEN_SMALLER_ABSOLUTE_CALIBRATION_IN_THE_LARGE_THEN_MODEL_ID",
+    "training_weight": "DEVELOPMENT_WEIGHT_NORMALIZED_TO_MEAN_ONE_INSIDE_FIT_FOLD_ONLY"
+  },
+  "limitations": [
+    "Stage19 freezes US 2011-2014 preprocessing and registration PROTOCOL, not actual candidate fits or OOF predictions",
+    "Stage18 8202-person I10 common cohort and PSU nested folds are fixed; no further filtering, resampling, or refolding is allowed",
+    "All learned medians, modes, means, standard deviations and RCS knots are fitted only using the relevant training PSU folds",
+    "Training weights must be normalized to mean one inside the fitting fold and must not replace legal evaluation design weights",
+    "Methods without weight API may be trained unweighted only if explicitly logged, never claimed to be weighted fits",
+    "All 30 registered methods remain in the planned matrix; missing optional dependencies and runtime failures are reported without posthoc substitution",
+    "Probability calibration and hyperparameter selection cannot access outer validation labels or external evaluation labels",
+    "Stage12 Korean numeric fixture and independent R check are provenance checked; Stage19 smoke tests do not establish backend-specific or cross-language numerical equivalence",
+    "Pretraining per-method dependencies, licenses, actual weight consumption, native missingness support, group-isolated tuning and probability API need live checks in Stage20-22",
+    "Stage19 science signoff is a reviewer declaration, not a cryptographic identity signature; Stage20 must revalidate this entire hash chain"
+  ],
+  "missing_indicators": "MISSINGNESS_INDICATORS_FOR_IMPUTED_MODES",
+  "model_fits_completed_at_stage19": 0,
+  "native_nan_only_for_documented_supported_estimators": true,
+  "oof_rule": "ALL_ELIGIBLE_OUTER_FOLD_PREDICTIONS_EXACTLY_ONCE_PER_PERSON",
+  "outer_folds": 5,
+  "planned_method_information_set_tasks": 90,
+  "probability_rule": "FINITE_IN_0_1_WITH_INNER_FOLD_CALIBRATION_IF_REQUIRED",
+  "rcs_knots_training_quantiles": [
+    0.05,
+    0.35,
+    0.65,
+    0.95
+  ],
+  "same_cohort_and_outer_psu_folds_for_i5_i7_i10": true,
+  "seed": 20261116,
+  "selection_rule": "INDEPENDENT_S5_S7_S10_WITHIN_COUNTRY_AND_INFORMATION_SET",
+  "special_numeric_test_limit": "SMOKE_ONLY; Korean Stage12 R reference checked as signed evidence, not rerun here",
+  "stage": "Stage19",
+  "stage18_approved_run": "US2011_2014_FORMAL_CANDIDATE_20261117_214018",
+  "stage20_22_actual_training_and_backend_weight_eligibility_pending": true,
+  "stage20_allowed": false,
+  "status": "TECHNICAL_CANDIDATE__SCIENTIFIC_APPROVAL_PENDING",
+  "tie_absolute_brier_tolerance": 1e-12,
+  "tie_rule": "NUMERICAL_EQUIVALENCE_TOLERANCE_1E-12_THEN_SMALLER_ABSOLUTE_CALIBRATION_IN_THE_LARGE_THEN_MODEL_ID",
+  "training_algorithm_count": 30,
+  "training_weight_fallback": "UNWEIGHTED_TRAINING_EXPLICITLY_LOGGED; WEIGHTED_OOF_RANKING_UNCHANGED",
+  "training_weight_mean_one_inside_fit_fold_only": true,
+  "training_weight_rule": "DEVELOPMENT_WEIGHT_NORMALIZED_TO_MEAN_ONE_INSIDE_FIT_FOLD_ONLY",
+  "unavailable_dependency_or_failure_policy": "RECORD_ERROR_NO_POSTHOC_REMOVAL_OR_REPLACEMENT",
+  "weighted_oof_brier_rule": "SUM(EVALUATION_DESIGN_WEIGHT*(Y-P)^2)/SUM(EVALUATION_DESIGN_WEIGHT)"
+}

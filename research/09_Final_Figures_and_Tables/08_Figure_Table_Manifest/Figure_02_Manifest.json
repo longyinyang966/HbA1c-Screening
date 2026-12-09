@@ -1,0 +1,40 @@
+{
+  "figure": "Figure_02",
+  "sources": {
+    "07_Statistical_Results/Stage39/Current/Approved/Stage38_Independent_Replication.csv": "1dba3c5d976900308a1b51d759387e64a910661a8a9462dc7ddac3a38c77a155",
+    "07_Statistical_Results/Stage39/Current/Reporting/Stage39_Key_Results.csv": "f6aa17fba829841d7ed126186a378ace1cfdd49c0e01cd34a4d2249d4d9111d7",
+    "07_Statistical_Results/Stage39/Current/Reporting/Stage39_Local_Strategy_Performance.csv": "16aec1366a0c6b2be8d6709092459e098cc59fab26ddc85cc62a00d85a884d4e"
+  },
+  "script_sha256": "29d67ad0448378a3a9b5083671cfa1d612292de83a9cd1f65bf0909f74f2dc76",
+  "files": [
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_02/Figure_02.svg",
+      "sha256": "50571f7392af85a5fdc01fcd1d9bfd59e565a678759eddf0c6d019cfaede890d"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_02/Figure_02.pdf",
+      "sha256": "c8e1256f8c2a326bc9b1baebc3e4ec1be5e2fe4237ed8757337e0b05d0a60026"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_02/Figure_02.png",
+      "sha256": "6afb33b44c527246d3bf235074691aa2816693a3454063024e99d1a58cf87039"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_02/Figure_02.tiff",
+      "sha256": "4f1d3867f9a839790389e7bc2f6f3cee98482ba34fbe3d3075f4f676ef9273a9"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_02/Figure_02_Source_Data.csv",
+      "sha256": "cd8caf87de9618aecda2d84c3e03c1ff825f2a48d1f8a5e9a084cbd9ac6d07ad"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/06_Figure_Legends/Figure_02_Caption.txt",
+      "sha256": "4c0809ab3de465a881b4472b2e9e1f6264ebd81e9269d64c28ff6b1b79d19f64"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/07_Figure_Quality_Reports/Figure_02_QC_Report.json",
+      "sha256": "fea009f65725848d9165a60ef22da57f45b3fa351e8b69e473ea2affa5ecd572"
+    }
+  ],
+  "script_path": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_02_Incremental_Predictive_Performance.py"
+}

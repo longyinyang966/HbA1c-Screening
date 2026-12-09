@@ -1,0 +1,295 @@
+{
+  "status": "PASS_PENDING_AUTHOR_REVIEW",
+  "scope": "Live final visual application; local software and screenshot verification only",
+  "original_html_sha256": "be20ce7b15905c42cd9440654cfce3f3ce1480e4672a50302050dc92d8271221",
+  "source_archive_sha256": "442783a51feddbc5b424cd79189d7830540c47181a07060f180c4035f250fadc",
+  "research_data_sha256": "f77ec46d80313e1e56f33917ac07e24f1b62c0587bcb66c002162b3d79c64cf3",
+  "kr_evidence_sha256": "1ab4832739443732e27994f1cb9f55a835b164514b37110bc2797b1980dd2554",
+  "overlay_sha256": "7fdd738bf4bcc9f97da58f0ec1ac7eb050ec2a7b04788b31280bcd96e2af1886",
+  "overlay_assets": {
+    "paper.css": "c8a7ca6a0028917f4f58ba8fa017b3063089864b345d93e42d29615e55b29854",
+    "visual.css": "75dfad9db04920c654f966f316dc4af80b5c39f46289fb7ed9c4054a67debfd5",
+    "english_presentation.js": "5a3c37e3ec74077ce67dd8e9eb63e51bfa28fa669578dfeceea98355f8f44f4a",
+    "visual.js": "4584399ac72762a29f8295cf83192eff060f7778b0badd49641782ec81e78186",
+    "serve_visual.py": "c35953f29e6a3ce9e33afa7027630ead4977be06ff84ba5d6170321d7859af02",
+    "final_live.py": "5761f118bbcefddcae7e871a5ca035d4dd8890ec40f78637378f5586e4d95a64"
+  },
+  "no_model_refit": true,
+  "no_new_statistical_inference": true,
+  "public_release": false,
+  "figure7_frozen": false,
+  "clinical_validation": false,
+  "checks": [
+    {
+      "name": "Verified final HTML and original same-origin service",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Original US synthetic prediction self-test",
+      "pass": true,
+      "detail": {
+        "version": "0.1",
+        "count": 396,
+        "max_abs_error": 2.220446049250313e-16,
+        "tolerance": 1e-12,
+        "invalid_rejected": 4,
+        "tie_pass": true,
+        "passed": true
+      }
+    },
+    {
+      "name": "S5_KR original live hypothetical prediction",
+      "pass": true,
+      "detail": {
+        "absolute_error": 0.0
+      }
+    },
+    {
+      "name": "S7_KR original live hypothetical prediction",
+      "pass": true,
+      "detail": {
+        "absolute_error": 0.0
+      }
+    },
+    {
+      "name": "S10_KR original live hypothetical prediction",
+      "pass": true,
+      "detail": {
+        "absolute_error": 0.0
+      }
+    },
+    {
+      "name": "Updated provenance and withheld external reference-stratum table",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: individual",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: korea",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: researchResults",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: capacity",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: workflow",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "English display: evidence",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px individual layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px korea layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px researchResults layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px capacity layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px workflow layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 1440px evidence layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px individual layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px korea layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px researchResults layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px capacity layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px workflow layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live 390px evidence layout",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US S5 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US S7 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US S7 S5 scale hidden",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US S10 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US S10 S5 scale hidden",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US probability ring updated",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "US urgent context clears prediction and probability ring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR S5 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR S7 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR S7 S5 scale hidden",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR S10 dynamic icons",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR S10 S5 scale hidden",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR probability ring updated",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "KR urgent context clears prediction and probability ring",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Figure native US example",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Figure native Korean example",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Native reference percentiles",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Recalibration results agree with archived coefficients",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Displayed target performance rows match archived research data",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Capacity results agree with archived evaluation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Live Korean requests and no browser errors",
+      "pass": true,
+      "detail": {
+        "models": [
+          "S5_KR",
+          "S7_KR",
+          "S10_KR",
+          "S5_KR",
+          "S5_KR"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "name": "Four English research panels visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Desktop display fits viewport",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Mobile display fits viewport",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "Original served HTML remains unchanged",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "browser_version": "159.0.8154.6",
+  "screenshot_sha256": "c02eb3409eab1428cf5e802c3bfe75da7c84933810658e397c23213b93accfd0",
+  "run_id": "Presentation_20261206T154852_651169Z"
+}

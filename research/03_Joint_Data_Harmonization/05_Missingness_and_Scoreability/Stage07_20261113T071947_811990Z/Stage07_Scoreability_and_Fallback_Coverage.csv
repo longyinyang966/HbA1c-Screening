@@ -1,0 +1,8 @@
+country,period,clinical_candidate_n,hba1c_lab_observed_n,clinical_I5_scoreable_n,clinical_I7_scoreable_n,clinical_I9_scoreable_n,clinical_I10_scoreable_n,measured_I5_scoreable_n,measured_I7_scoreable_n,measured_I10_scoreable_n,clinical_best_I10_n,clinical_best_I7_n,clinical_best_I5_n,clinical_unscoreable_n,measured_best_I10_n,measured_best_I7_n,measured_best_I5_n,measured_unscoreable_n,coverage_is_weighted,inclusion_is_model_sample_freeze
+NHANES,2011_2012,4712,4296,4263,4257,4121,4104,4083,4078,3942,4104,153,6,449,3942,136,5,213,False,False
+NHANES,2013_2014,4891,4614,4518,4516,4398,4378,4392,4390,4260,4378,138,2,373,4260,130,2,222,False,False
+NHANES,2015_2016,4716,4327,4287,4282,4200,4163,4106,4101,3993,4163,119,5,429,3993,108,5,221,False,False
+NHANES,2017_March2020,7550,6713,6720,6707,6178,6141,6422,6409,5887,6141,566,13,830,5887,522,13,291,False,False
+NHANES,2021_2023,6309,4890,4895,4890,4807,4775,4683,4678,4572,4775,115,5,1414,4572,106,5,207,False,False
+KNHANES,2022,4614,4473,4320,4208,4168,3963,4210,4104,3874,3963,245,112,294,3874,230,106,263,False,False
+KNHANES,2023,5118,4947,4833,4827,4787,4456,4706,4701,4369,4456,371,6,285,4369,332,5,241,False,False

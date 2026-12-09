@@ -1,0 +1,267 @@
+{
+  "does_not_certify_same_variable_meaning_across_countries": true,
+  "information_set_joint_marginal_support": {
+    "KR2024": {
+      "I10": {
+        "all_features_in_marginal_shared_support_n": 3638,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.8326848249027238,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.8344453726971978
+      },
+      "I5": {
+        "all_features_in_marginal_shared_support_n": 3784,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.8661020828564889,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.865995426125834
+      },
+      "I7": {
+        "all_features_in_marginal_shared_support_n": 3784,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.8661020828564889,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.865995426125834
+      },
+      "I9": {
+        "all_features_in_marginal_shared_support_n": 3678,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.8418402380407416,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.8441893904365438
+      },
+      "n": 4369,
+      "sum_design_weight": 33310190.330419183
+    },
+    "US2021_2023": {
+      "I10": {
+        "all_features_in_marginal_shared_support_n": 2703,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.5912073490813649,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.5922963502262656
+      },
+      "I5": {
+        "all_features_in_marginal_shared_support_n": 3459,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.7565616797900262,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.7516511144862192
+      },
+      "I7": {
+        "all_features_in_marginal_shared_support_n": 3459,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.7565616797900262,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.7516511144862192
+      },
+      "I9": {
+        "all_features_in_marginal_shared_support_n": 3220,
+        "all_features_in_marginal_shared_support_unweighted_fraction": 0.7042869641294838,
+        "all_features_in_marginal_shared_support_weighted_fraction": 0.7032830030253898
+      },
+      "n": 4572,
+      "sum_design_weight": 199570855.3877519
+    }
+  },
+  "kind": "DESCRIPTIVE_MARGINAL_COMMON_SUPPORT",
+  "not_a_joint_covariate_density_or_causal_positivity_test": true,
+  "quantile_rule": "Weighted percentile [0.01,0.99] intersection; category exact observed-code overlap",
+  "run_id": "Stage29_20261119T124845_152538Z",
+  "stage": "Stage29",
+  "unweighted_and_weighted_statistics_descriptive_only": true,
+  "variable_summary": [
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        21.0,
+        48.0,
+        80.0
+      ],
+      "KR_weighted_in_intersect_fraction": 0.9909820023743268,
+      "US2021_2023_weighted_q01_q50_q99": [
+        20.0,
+        46.0,
+        80.0
+      ],
+      "US_weighted_in_intersect_fraction": 0.9796106560615914,
+      "feature": "I5_age_years",
+      "intersect_q01_q99": [
+        21.0,
+        80.0
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    },
+    {
+      "KR2024_categories": [
+        "0",
+        "1"
+      ],
+      "KR_weighted_shared_category_fraction": 1.0,
+      "US2021_2023_categories": [
+        "0",
+        "1"
+      ],
+      "US_weighted_shared_category_fraction": 1.0,
+      "feature": "I5_female",
+      "kind": "categorical",
+      "measurement_definition_equivalence": "UNPROVEN",
+      "shared_categories": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        16.949998711639058,
+        23.715974908999335,
+        35.48883467817602
+      ],
+      "KR_weighted_in_intersect_fraction": 0.9511839861803573,
+      "US2021_2023_weighted_q01_q50_q99": [
+        18.1,
+        27.8,
+        50.0
+      ],
+      "US_weighted_in_intersect_fraction": 0.834244034508759,
+      "feature": "I5_bmi_kg_m2",
+      "intersect_q01_q99": [
+        18.1,
+        35.48883467817602
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    },
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        61.3,
+        82.6,
+        112.4
+      ],
+      "KR_weighted_in_intersect_fraction": 0.8797980951227031,
+      "US2021_2023_weighted_q01_q50_q99": [
+        69.3,
+        97.5,
+        143.6
+      ],
+      "US_weighted_in_intersect_fraction": 0.7991268553377019,
+      "feature": "I5_waist_cm",
+      "intersect_q01_q99": [
+        69.3,
+        112.4
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    },
+    {
+      "KR2024_categories": [
+        "0",
+        "1"
+      ],
+      "KR_weighted_shared_category_fraction": 1.0,
+      "US2021_2023_categories": [
+        "0",
+        "1"
+      ],
+      "US_weighted_shared_category_fraction": 1.0,
+      "feature": "I5_current_smoker",
+      "kind": "categorical",
+      "measurement_definition_equivalence": "UNPROVEN",
+      "shared_categories": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "KR2024_categories": [
+        "1",
+        "2",
+        "3"
+      ],
+      "KR_weighted_shared_category_fraction": 1.0,
+      "US2021_2023_categories": [
+        "1",
+        "2",
+        "3"
+      ],
+      "US_weighted_shared_category_fraction": 1.0,
+      "feature": "I7_education_3level",
+      "kind": "categorical",
+      "measurement_definition_equivalence": "UNPROVEN",
+      "shared_categories": [
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    {
+      "KR2024_categories": [
+        "0",
+        "1"
+      ],
+      "KR_weighted_shared_category_fraction": 1.0,
+      "US2021_2023_categories": [
+        "0",
+        "1"
+      ],
+      "US_weighted_shared_category_fraction": 1.0,
+      "feature": "I7_hypertension_history",
+      "kind": "categorical",
+      "measurement_definition_equivalence": "UNPROVEN",
+      "shared_categories": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        91.0,
+        117.0,
+        165.0
+      ],
+      "KR_weighted_in_intersect_fraction": 0.9808770394719664,
+      "US2021_2023_weighted_q01_q50_q99": [
+        88.0,
+        118.33333333333333,
+        171.66666666666666
+      ],
+      "US_weighted_in_intersect_fraction": 0.9669575359358723,
+      "feature": "I10_sbp_mmHg",
+      "intersect_q01_q99": [
+        91.0,
+        165.0
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    },
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        57.5,
+        74.5,
+        102.5
+      ],
+      "KR_weighted_in_intersect_fraction": 0.9821201783569301,
+      "US2021_2023_weighted_q01_q50_q99": [
+        52.333333333333336,
+        74.33333333333333,
+        102.66666666666667
+      ],
+      "US_weighted_in_intersect_fraction": 0.955006354210674,
+      "feature": "I10_dbp_mmHg",
+      "intersect_q01_q99": [
+        57.5,
+        102.5
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    },
+    {
+      "KR2024_weighted_q01_q50_q99": [
+        180.0,
+        570.0,
+        960.0
+      ],
+      "KR_weighted_in_intersect_fraction": 0.9881861838451267,
+      "US2021_2023_weighted_q01_q50_q99": [
+        30.0,
+        300.0,
+        960.0
+      ],
+      "US_weighted_in_intersect_fraction": 0.8558221153720166,
+      "feature": "I10_sedentary_min_day",
+      "intersect_q01_q99": [
+        180.0,
+        960.0
+      ],
+      "kind": "continuous",
+      "measurement_definition_equivalence": "UNPROVEN"
+    }
+  ],
+  "weights_normalized_within_each_country": true
+}

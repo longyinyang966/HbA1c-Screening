@@ -1,0 +1,25 @@
+metric,family,n,nominal_significant,holm_significant,variance_method,adjustment
+brier,adjacent,96,53,27,Taylor linearisation,Holm within metric and contrast type
+brier,cross_minus_local,60,43,34,Taylor linearisation,Holm within metric and contrast type
+brier,cross_minus_local_gain,48,36,18,Taylor linearisation,Holm within metric and contrast type
+brier,algorithm_gain_interaction,96,61,27,Taylor linearisation,Holm within metric and contrast type
+auroc,adjacent,96,21,2,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+auroc,cross_minus_local,60,37,4,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+auroc,cross_minus_local_gain,48,9,4,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+auroc,algorithm_gain_interaction,96,19,3,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_10,adjacent,96,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_10,cross_minus_local,60,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_10,cross_minus_local_gain,48,0,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_10,algorithm_gain_interaction,96,4,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_20,adjacent,96,2,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_20,cross_minus_local,60,4,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_20,cross_minus_local_gain,48,2,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_20,algorithm_gain_interaction,96,0,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_30,adjacent,96,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_30,cross_minus_local,60,8,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_30,cross_minus_local_gain,48,0,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_30,algorithm_gain_interaction,96,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_40,adjacent,96,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_40,cross_minus_local,60,9,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_40,cross_minus_local_gain,48,0,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type
+capture_40,algorithm_gain_interaction,96,1,0,Stratified delete-one-PSU jackknife (JKn),Holm within metric and contrast type

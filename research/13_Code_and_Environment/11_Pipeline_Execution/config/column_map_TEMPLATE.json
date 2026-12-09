@@ -1,0 +1,11 @@
+{
+  "period": "period",
+  "participant_id": "SEQN",
+  "country": "country",
+  "role": "role",
+  "Y": "Y_HBA1C_GE_5_7",
+  "strata": "SDMVSTRA",
+  "psu": "SDMVPSU",
+  "eval_weight": "WTMEC4YR",
+  "common_I10_eligible": "common_I10_eligible"
+}

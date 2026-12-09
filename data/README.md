@@ -1,0 +1,5 @@
+# Data acquisition and provenance
+
+Use the official NHANES and KNHANES portals and their access conditions. See [original access instructions](../research/docs/DATA_ACCESS.md). Place the 40 XPT and three annual SAS ZIP files under `research/02_Raw_Data_READ_ONLY/` using `RAW_FILE_MANIFEST.tsv` relative paths. The manifest is computed from the source archives supplied by the author, not a newly downloaded official copy or a verified hash of the author's Mac files. `python release.py raw-check` checks the local bytes against this manifest; it does not process participant rows. Different official file revisions require provenance review, not silent substitution.
+
+Variable definitions and harmonization rules are available in [Table S2 and its aggregate source files](../research/09_Final_Figures_and_Tables/04_Supplementary_Tables/Table_S02/) and original stages 02–10. The 2021–2023 US evaluation weight is WTPH2YR in the corrected reporting results. Consult the original statistical and weight-provenance code rather than substituting a common weight. No raw data, participant-level outputs or model binaries are distributed here.

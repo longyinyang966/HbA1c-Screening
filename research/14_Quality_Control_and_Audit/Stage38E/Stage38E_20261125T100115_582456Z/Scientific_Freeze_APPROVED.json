@@ -1,0 +1,9 @@
+{
+  "audit_sha256": "8083883eda18291df929e6b6a90d4374be8881b6c05af9a2c972705633151f6e",
+  "decision": "yes",
+  "grade": "POST_HOC_EXPLORATORY_DESCRIPTIVE_NO_CI_P",
+  "result_manifest_sha256": "a700514e7a9b8a5173ef93c5ef9e8769b776cdd5a8531dd68fec0cdcd480080b",
+  "run_id": "Stage38E_20261125T100115_582456Z",
+  "status": "STAGE38E_SCIENTIFIC_FREEZE_WITH_LIMITS",
+  "time_utc": "2026-11-25T10:23:40.053814+00:00"
+}

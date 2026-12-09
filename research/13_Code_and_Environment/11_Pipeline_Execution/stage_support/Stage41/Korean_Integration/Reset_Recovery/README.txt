@@ -1,0 +1,1 @@
+Stage 41F-3 reset recovery. Same 77 Korean and 92 US tests; only input/change event bindings patched. Preserves original candidates and failures; no training, no statistical inference, no release. Serve using recover.py --project-root ROOT --serve --verified-run PASSED_RUN_ID.

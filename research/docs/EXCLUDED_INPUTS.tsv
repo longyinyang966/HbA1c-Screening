@@ -1,0 +1,7 @@
+path	reason
+00_Project_Management/03_Stage_Registry/40Stage_Registry.csv	Internal execution register; not an analysis input distributed as final state
+00_Project_Management/03_Stage_Registry/Stage_Groups.csv	Internal execution register; not an analysis input distributed as final state
+09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_07/Figure_07_Freeze.json	Internal freeze verifies private original asset set; public bundle is not identical
+PORTABLE_PATHS_跨电脑复现说明.md	Earlier launcher/version document; incomplete or stale for stages 41 and corrected reporting
+PROJECT_CURRENT_VERSION.json	Earlier launcher/version document; incomplete or stale for stages 41 and corrected reporting
+run_experiment.py	Earlier launcher/version document; incomplete or stale for stages 41 and corrected reporting

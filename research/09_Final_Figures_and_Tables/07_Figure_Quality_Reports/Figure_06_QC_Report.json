@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "source_hashes": {
+    "07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv": "42745f168b786fe09f9cd483f1f57fdb2b016d6591aa32a665025eb0780beac8",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/S7_S10_Corrected.csv": "e6b76f8595437c3dde687c214ff9ccf10305cbe439a2c2b611c7372795e8550a",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Author_Reporting_Approval.json": "101673c38fa8b85f0479bb60e47fcbebcfd3598d97275849cdf7e4d4d898c3f5"
+  },
+  "capacity_estimates": 64,
+  "positive_age_gains": 48,
+  "top20_inference_records": 28,
+  "age_contrasts": 12,
+  "holm_significant_age_contrasts": 4,
+  "direct_contrasts": 4,
+  "nominal_significant_direct_contrasts": 0,
+  "font": "Arial",
+  "figure_mm": [
+    180,
+    150
+  ],
+  "panels": 2,
+  "displayed_capacities_panel_A": [
+    0.1,
+    0.2,
+    0.3,
+    0.4
+  ],
+  "displayed_capacity_panel_B": 0.2,
+  "panel_A_layout": "3 strategies by 4 evaluation populations; age-only and random references repeated",
+  "panel_A_marker_offsets_percentage_points": {
+    "S5": 0,
+    "S7": 0,
+    "S10": 0,
+    "AGE_ONLY": 0
+  },
+  "panel_A_lines_at_exact_capacities": true,
+  "panel_A_subplots": 12,
+  "panel_B_subplots": 4,
+  "panel_B_direct_contrast_marker": "grey cross",
+  "visual_review": "author approval required",
+  "limitations": "Supportive analyses; nominal confidence intervals; direct contrasts use bootstrap with rethresholding; no variance re-estimation."
+}

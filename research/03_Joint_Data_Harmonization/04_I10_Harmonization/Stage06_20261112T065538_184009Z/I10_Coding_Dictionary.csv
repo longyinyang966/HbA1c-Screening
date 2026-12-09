@@ -1,0 +1,4 @@
+predictor,NHANES_fields,KNHANES_fields,units,mapping,cross_period_note
+I10_sbp_mmHg,"BPXSY1-4 (2011-16) or BPXOSY1-3 (2017-20, 2021-23)",HE_sbp,mmHg,NHANES mean available nonmissing paired BP readings; KDCA published 2nd/3rd mean,US auscultatory -> oscillometric transition; paired reading definition and KDCA protocol require Stage06 scientific review
+I10_dbp_mmHg,BPXDI1-4 or BPXODI1-3,HE_dbp,mmHg,Same reading policy as SBP; preserve all NHANES raw readings separately,Not assumed method-identical across countries or US periods
+I10_sedentary_min_day,PAD680,"BE8_1,BE8_2",minutes/day,"US PAD680 0..1440; 7777 refused, 9999 unknown => NA; KR hours*60+minutes, 88/99 => NA",Typical day sitting vs Korean usual sitting/lying excluding sleep; semantic equivalence review required

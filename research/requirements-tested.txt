@@ -1,0 +1,5 @@
+# Version snapshot of the environment used for technical Stage01 path / data checks.
+# Install with: python -m pip install -r requirements-tested.txt
+# Tested under Python 3.13.5; Windows/macOS/Linux may use platform wheels.
+pandas==2.2.3
+numpy==2.3.5

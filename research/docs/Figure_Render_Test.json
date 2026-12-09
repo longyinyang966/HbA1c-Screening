@@ -1,0 +1,104 @@
+[
+  {
+    "figure": "02",
+    "status": "PASS_RENDER",
+    "scope": "original_pinned_inputs",
+    "outputs": [
+      "Figure_02.pdf",
+      "Figure_02.png",
+      "Figure_02.svg",
+      "Figure_02.tiff"
+    ]
+  },
+  {
+    "figure": "03",
+    "status": "PASS_RENDER",
+    "scope": "original_pinned_inputs",
+    "outputs": [
+      "Figure_03_Layout.png"
+    ]
+  },
+  {
+    "figure": "04",
+    "status": "PASS_RENDER",
+    "scope": "original_pinned_inputs",
+    "outputs": [
+      "Figure_04_Layout.png"
+    ]
+  },
+  {
+    "figure": "05",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_05_Layout.png"
+    ]
+  },
+  {
+    "figure": "06",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_06_Layout.png"
+    ]
+  },
+  {
+    "figure": "07",
+    "status": "PASS_RENDER",
+    "scope": "screenshot_layout",
+    "outputs": [
+      "Figure7_live.pdf",
+      "Figure7_live.png",
+      "Figure7_live.tiff",
+      "crop_manifest.json"
+    ]
+  },
+  {
+    "figure": "S01",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S01_Layout.png"
+    ]
+  },
+  {
+    "figure": "S02",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S02_Layout.png"
+    ]
+  },
+  {
+    "figure": "S03",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S03_Layout.png"
+    ]
+  },
+  {
+    "figure": "S04",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S04_Layout.png"
+    ]
+  },
+  {
+    "figure": "S05",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S05_Layout.png"
+    ]
+  },
+  {
+    "figure": "S06",
+    "status": "PASS_RENDER",
+    "scope": "exported_aggregate_layout",
+    "outputs": [
+      "Figure_S06_Layout.png"
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+Stage41F-3 reset + manifest serialization repair. Historical CSP JSON ends with literal backslash-n, not LF. The original is preserved. Strictly verify historic file hashes and exact old serialization before constructing a new candidate. Original 77 Korean and 92 US checks unchanged. No re-training or new statistical inference. No public release.

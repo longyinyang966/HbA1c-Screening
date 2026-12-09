@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "mode": "local_frozen_sources",
+  "reporting_correction": "Historical Stage38 audit 20261209T091731_490693Z; author-approved reporting overlay; historical freezes retained",
+  "source_hashes": {
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Author_Reporting_Approval.json": "101673c38fa8b85f0479bb60e47fcbebcfd3598d97275849cdf7e4d4d898c3f5",
+    "07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv": "42745f168b786fe09f9cd483f1f57fdb2b016d6591aa32a665025eb0780beac8",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/S7_S10_Corrected.csv": "e6b76f8595437c3dde687c214ff9ccf10305cbe439a2c2b611c7372795e8550a",
+    "07_Statistical_Results/Stage35/Stage35_20261120T065427_246053Z/DCA_Data.csv": "8557b223be075a4cda3e75564b2d6ab94cf911b5b1373b3f151b0a5d015c8d9b",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage35_Corrected_US_DCA_Data.csv": "280f10439eb20ae37e4bedb9958507e4527545e1f4a0f1b36829e246e1fdb499"
+  },
+  "row_counts": {
+    "Capacity_Benchmark": 64,
+    "Age_Gains_All_Capacities": 48,
+    "Top20_Inference": 28,
+    "Age_Top20_Contrasts": 12,
+    "S7_S10_Top20": 4,
+    "Decision_Curves": 480,
+    "Native_Decision_Curve_Comparisons": 64
+  },
+  "scope": "Fixed-capacity screening on common F4 populations; 64 capacity estimates, 48 descriptive age gains, 12 Holm-adjusted age comparisons and four nominal direct comparisons. Decision net benefit uses absolute probability thresholds, not testing capacity.",
+  "publication_release": "author review required",
+  "table_title_legend": "title not generated; table notes included"
+}

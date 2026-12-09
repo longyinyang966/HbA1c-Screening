@@ -1,0 +1,10 @@
+{
+  "status": "DRAFT_NOT_REVIEWED",
+  "reference_origin": "NOT_REVIEWED",
+  "algorithm": "StratifiedGroupKFold_by_survey_cycle",
+  "group_key": "period+strata+psu",
+  "outer_folds": 5,
+  "inner_folds": 4,
+  "random_seed": 20261117,
+  "note": "以上为预检示例值。只有审阅韩国Stage11/12真实合同并审批后才可确定正式方案。"
+}

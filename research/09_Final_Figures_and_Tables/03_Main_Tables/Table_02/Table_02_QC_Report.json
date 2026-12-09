@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "mode": "local_frozen_sources",
+  "reporting_correction": "Historical Stage38 audit 20261209T091731_490693Z; author-approved reporting overlay; historical freezes retained",
+  "rows": 12,
+  "populations": {
+    "KR2024": 4369,
+    "US2015_2016": 3993,
+    "US2017_Mar2020": 5887,
+    "US2021_2023": 4572
+  },
+  "source_hashes": {
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Author_Reporting_Approval.json": "101673c38fa8b85f0479bb60e47fcbebcfd3598d97275849cdf7e4d4d898c3f5",
+    "07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/R_Design_Metrics.csv": "78bf7337b9c385f7ce2f0b17931546f0eafd0220d0d2cf5098a22191fe8e7074",
+    "07_Statistical_Results/Stage26/Stage26_20261119T043231_137829Z/R_Design_Metrics.csv": "6a2f2d4394ac65233cdd68ccb1cdcdc728b703436fff9d9b0b6fceeb165fbba0",
+    "07_Statistical_Results/Stage27/Stage27_20261119T070147_720747Z/R_Design_Metrics.csv": "1b785d14623ee0b84e6feeb5a1c70152ab6181cd70f3337f2a25caed1d85f9ac",
+    "07_Statistical_Results/Stage39/Current/Approved/Stage28_Corrected_R_Design_Metrics.csv": "73877e53637a88c199b3488f10e227af24326975f1121f2300dc4dd4bf4b3e20",
+    "07_Statistical_Results/Stage39/Current/Reporting/Stage39_Local_Strategy_Performance.csv": "16aec1366a0c6b2be8d6709092459e098cc59fab26ddc85cc62a00d85a884d4e",
+    "07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv": "42745f168b786fe09f9cd483f1f57fdb2b016d6591aa32a665025eb0780beac8",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38_Corrected.csv": "9def69a82f5e338e71a00777ed096c9616198a6d52d721c4c9da359e1f8f23c0",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c"
+  },
+  "model_selection": "Frozen S1 identities",
+  "checks": [
+    "Brier and intervals match Stage39",
+    "capture, PPV, NNS match Stage39",
+    "capacity and capture CI sample/point agreement",
+    "NNS and cases/1000 identities"
+  ],
+  "display": "Brier, AUROC, calibration intercept and slope: 3 decimals; capture, PPV, NNS and cases/1000: 1 decimal; nominal 95% intervals for all except cases/1000",
+  "screening_interval_source": "Corrected Stage38 independent stratified PSU bootstrap with rethresholding; PPV and NNS estimates verified against capacity records",
+  "publication_release": "author review required"
+}

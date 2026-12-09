@@ -1,0 +1,46 @@
+{
+  "continuous": "TRAINING_MEAN_AND_STANDARD_DEVIATION",
+  "education": "TRAINING_VALIDATED_1_2_3_THEN_FIXED_THREE_LEVEL_DUMMIES",
+  "fit_scope": "ONLY_RELEVANT_TRAINING_PSU_GROUPS",
+  "indicator": "MISSINGNESS_INDICATORS_FOR_IMPUTED_MODES",
+  "information_sets": {
+    "I10": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker",
+      "I7_education_3level",
+      "I7_hypertension_history",
+      "I10_sbp_mmHg",
+      "I10_dbp_mmHg",
+      "I10_sedentary_min_day"
+    ],
+    "I5": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker"
+    ],
+    "I7": [
+      "I5_age_years",
+      "I5_female",
+      "I5_bmi_kg_m2",
+      "I5_waist_cm",
+      "I5_current_smoker",
+      "I7_education_3level",
+      "I7_hypertension_history"
+    ]
+  },
+  "methods": [
+    "linear",
+    "rcs",
+    "native_nan"
+  ],
+  "missing_imputation": "CONTINUOUS_TRAINING_MEDIAN_CATEGORICAL_TRAINING_MODE",
+  "native_nan": "ONLY_FOR_ESTIMATORS_WITH_DOCUMENTED_NATIVE_MISSING_SUPPORT",
+  "never_impute_using_validation_or_holdout": true,
+  "rcs_knots": "TRAINING_ONLY_QUANTILES_0.05_0.35_0.65_0.95",
+  "training_weight_mean_one_inside_fold": true
+}

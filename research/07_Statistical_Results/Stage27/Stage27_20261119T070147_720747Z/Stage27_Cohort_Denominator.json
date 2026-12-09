@@ -1,0 +1,8 @@
+{
+  "clinical_n": 7550,
+  "cohort_definition": "clinical & signed_I10_scoreable & valid_concurrent_HbA1c_Y & positive_Stage09_evaluation_weight",
+  "i10_common_valid_label_legal_weight_n": 5887,
+  "i10_n": 6141,
+  "source_full_rows": 7550,
+  "y_positive_n": 2125
+}

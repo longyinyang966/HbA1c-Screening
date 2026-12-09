@@ -1,0 +1,174 @@
+{
+  "status": "PASS_PENDING_REVIEW",
+  "checks": [
+    {
+      "name": "1200 individual visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 individual page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 korea visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 korea page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 researchResults visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 researchResults page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 capacity visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 capacity page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 workflow visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 workflow page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 evidence visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "1200 evidence page width",
+      "pass": true,
+      "detail": {
+        "viewport": 1200,
+        "content": 1200
+      }
+    },
+    {
+      "name": "1200 example and capacity values",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 individual visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 individual page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 korea visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 korea page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 researchResults visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 researchResults page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 capacity visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 capacity page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 workflow visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 workflow page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 evidence visible",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "390 evidence page width",
+      "pass": true,
+      "detail": {
+        "viewport": 390,
+        "content": 390
+      }
+    },
+    {
+      "name": "390 example and capacity values",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "page_errors": [],
+  "external_requests": [],
+  "browser_version": "159.0.8154.6"
+}

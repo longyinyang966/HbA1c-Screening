@@ -1,0 +1,73 @@
+{
+  "figure_mm": [
+    170,
+    106
+  ],
+  "source_crops": [
+    {
+      "file": "US_Live_Calculator.webp",
+      "crop_xyxy": [
+        785,
+        542,
+        1448,
+        1158
+      ],
+      "placement_mm": [
+        29,
+        6.5,
+        54,
+        50.171945701357465
+      ],
+      "effective_ppi": 311.9
+    },
+    {
+      "file": "KR_Live_Calculator.webp",
+      "crop_xyxy": [
+        885,
+        684,
+        1635,
+        1275
+      ],
+      "placement_mm": [
+        114,
+        6.5,
+        54,
+        42.552
+      ],
+      "effective_ppi": 352.8
+    },
+    {
+      "file": "Figure_07_Live_Presentation.webp",
+      "crop_xyxy": [
+        39,
+        751,
+        1002,
+        1213
+      ],
+      "placement_mm": [
+        2,
+        64.5,
+        81,
+        38.85981308411215
+      ],
+      "effective_ppi": 302.0
+    },
+    {
+      "file": "Figure_07_Live_Presentation.webp",
+      "crop_xyxy": [
+        1045,
+        751,
+        2006,
+        1192
+      ],
+      "placement_mm": [
+        87,
+        64.5,
+        81,
+        37.170655567117585
+      ],
+      "effective_ppi": 301.4
+    }
+  ],
+  "note": "Cropped browser screenshots; all non-image labels typeset separately. Export resolution does not increase native screenshot detail."
+}

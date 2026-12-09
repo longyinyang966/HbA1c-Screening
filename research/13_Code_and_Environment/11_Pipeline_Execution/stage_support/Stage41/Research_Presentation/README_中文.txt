@@ -1,0 +1,2 @@
+Stage 41G 研究展示收尾（无新增统计实验）
+使用项目原 .venv 与独立 Playwright 环境。运行 ZIP --project-root 路径 --approve-f4 --browser-python 路径 --browser-executable 路径。历史版本保持不变。Stage41F4 正式审批独立归档；Stage41G 构建新候选网页、原348项软件回归、26项桌面和移动端布局检查，以及生成 Figure 7（PDF、SVG、600 DPI PNG）、实际截图、英文图注和论文段落。全部由本机执行和归档。Figure7 的 A 面板为矢量、B/C 为实际界面截图，截图仅使用假设概率和公开汇总结果。只有正式验收成功后才可用 --serve --verified-run 成功运行编号 --port 8765 查看本机演示（不对外发布）。审批仅限 F4，不代表 G/H 最终冻结或临床验证。出错保留证据，不覆盖历史文件。无需重新训练或统计分析。

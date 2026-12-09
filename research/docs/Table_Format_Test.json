@@ -1,0 +1,57 @@
+[
+  {
+    "table": "01",
+    "status": "PASS_FORMAT",
+    "file": "Table_01.docx"
+  },
+  {
+    "table": "02",
+    "status": "PASS_FORMAT",
+    "file": "Table_02.docx"
+  },
+  {
+    "table": "S01",
+    "status": "PASS_FORMAT",
+    "file": "Table_S01.docx"
+  },
+  {
+    "table": "S02",
+    "status": "PASS_FORMAT",
+    "file": "Table_S02.docx"
+  },
+  {
+    "table": "S03",
+    "status": "PASS_FORMAT",
+    "file": "Table_S03.docx"
+  },
+  {
+    "table": "S04",
+    "status": "PASS_FORMAT",
+    "file": "Table_S04.docx"
+  },
+  {
+    "table": "S05",
+    "status": "PASS_FORMAT",
+    "file": "Table_S05.docx"
+  },
+  {
+    "table": "S06",
+    "status": "PASS_FORMAT",
+    "file": "Table_S06.docx"
+  },
+  {
+    "table": "S07",
+    "status": "PASS_FORMAT",
+    "file": "Table_S07.docx"
+  },
+  {
+    "table": "S08",
+    "status": "PASS_FORMAT",
+    "file": "Table_S08.docx"
+  },
+  {
+    "table": "S09",
+    "status": "PASS_FORMAT",
+    "file": "Table_S09.docx"
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "figure": "Figure_06",
+  "sources": {
+    "07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv": "42745f168b786fe09f9cd483f1f57fdb2b016d6591aa32a665025eb0780beac8",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Stage38H_Corrected.csv": "4843f04382b299ecde606eb4c7b690b8631328b39834927926a5f8c20de4f43c",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/S7_S10_Corrected.csv": "e6b76f8595437c3dde687c214ff9ccf10305cbe439a2c2b611c7372795e8550a",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Audit_Report.json": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+    "07_Statistical_Results/Stage39/Historical_Weight_Reporting_Correction/20261209T091731_490693Z/Author_Reporting_Approval.json": "101673c38fa8b85f0479bb60e47fcbebcfd3598d97275849cdf7e4d4d898c3f5"
+  },
+  "script_sha256": "8f903eeeaeae45a21828aaf8948ceffbe90b96fefa4ed50ab276347b6ff24faf",
+  "files": [
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_06/Figure_06.svg",
+      "sha256": "b6dd416a108ab8fc81cf19f2f9ca5da8241a1126dc48903cb538184ef12d9621"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_06/Figure_06.pdf",
+      "sha256": "a8b3091e48da8ef8f1c22af880340e315e21a2f29da31dbc8098c2b3195065f2"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_06/Figure_06.png",
+      "sha256": "5024fa0ffa2e1e3c1325bd0ca1635433468741dbf449d4322c835724a4df093e"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/01_Main_Figures/Figure_06/Figure_06.tiff",
+      "sha256": "682b4820aee06836300cf166043736b8fa3cd17f9a24efe22e39aee315b10fec"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_06/Figure_06_Capacity_Benchmark.csv",
+      "sha256": "4cb1b91694ac29fb4e6ebbd39bec0ef2accef1bbb88fdace8fdb2d019fda347a"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_06/Figure_06_Top20_Inference.csv",
+      "sha256": "374b99adc71e824c8db2d4e8a79304f16301305a6658b8e4dd150e89feb9d99f"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_06/Figure_06_Seven_vs_Ten_Top20.csv",
+      "sha256": "66320558a25fe2092dce89a6cf2fb2485d3fccc79574a1f129c032b82215b43b"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/06_Figure_Legends/Figure_06_Caption.txt",
+      "sha256": "50baf2a147f7bd051f9c769151e55f1a604b2b7de2349331e5900c13f0d0c8e7"
+    },
+    {
+      "path": "09_Final_Figures_and_Tables/07_Figure_Quality_Reports/Figure_06_QC_Report.json",
+      "sha256": "9e02f8fe05c103b8451e1389f5753d1f300da76c2b614ddfb9c2e6dfa4433437"
+    }
+  ],
+  "script_path": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_06_Capacity_Constrained_Screening.py"
+}

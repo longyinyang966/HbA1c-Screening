@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "checks": [
+    "exact approved source keys and methods",
+    "12 paired and 12 Brier component rows",
+    "reporting hashes and values",
+    "paired difference identities",
+    "nominal confidence limits and two-sided t P values independently recomputed",
+    "nominal confidence interval and P-value agreement",
+    "F4 sizes and design df",
+    "evidence and gate status",
+    "rendered statistical heading separation and fixed numeric column alignment",
+    "raster dimensions and DPI"
+  ],
+  "sources": {
+    "07_Statistical_Results/Stage39/Current/Approved/Stage38_Independent_Replication.csv": "1dba3c5d976900308a1b51d759387e64a910661a8a9462dc7ddac3a38c77a155",
+    "07_Statistical_Results/Stage39/Current/Reporting/Stage39_Key_Results.csv": "f6aa17fba829841d7ed126186a378ace1cfdd49c0e01cd34a4d2249d4d9111d7",
+    "07_Statistical_Results/Stage39/Current/Reporting/Stage39_Local_Strategy_Performance.csv": "16aec1366a0c6b2be8d6709092459e098cc59fab26ddc85cc62a00d85a884d4e"
+  },
+  "font": "Arial",
+  "font_fallback": false,
+  "plotted_contrasts": 12,
+  "brier_display_multiplier": 1000.0,
+  "source_data_scale": "original Brier score units",
+  "difference_direction": "fewer predictors minus more predictors",
+  "displayed_difference_decimal_places": 2,
+  "displayed_nominal_p_values": 12,
+  "source_rows": 24,
+  "primary_rows": 1,
+  "supportive_rows": 3,
+  "descriptive_rows": 8,
+  "limitations": "Reads approved inference, does not refit or independently recompute survey variances. Author visual approval required."
+}

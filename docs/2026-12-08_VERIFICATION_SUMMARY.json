@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-08",
+  "scope": "Isolated copy of candidate plus 69 verified reference inputs; original --check only; authorized local Stage41 web assets used in separate browser test; no model training or statistical experiment",
+  "reference_inputs": 69,
+  "reference_inputs_screen": "CSV headers and common absolute user-path/email patterns screened; no flags; no distribution rights asserted",
+  "original_checks": [
+    {
+      "script": "16_Figure_and_Table_Code/04_Main_Table_Code/Table_01_Study_Populations_Evaluation_Eligibility_and_Participant_Characteristics.py",
+      "returncode": 1,
+      "scope": "read-only check",
+      "detail": "[STOP] Missing signed source: 14_Quality_Control_and_Audit/Stage38E/Stage38E_20261125T100115_582456Z/Evaluation_Contract.json\n"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/04_Main_Table_Code/Table_02_Predictive_Performance_and_Screening_Efficiency.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_02_Incremental_Predictive_Performance.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_05_Brier_Decomposition_and_Recalibration.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_06_Capacity_Constrained_Screening.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_04_Cross_Country_Gain_Reversal.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_03_Nonmonotonic_Information_Expansion.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S02_Model_Selection_Stability.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S06_Predictor_Contributions_and_Sensitivity_Analyses.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S01_Development_Performance_of_Candidate_Algorithms.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S04_Extended_Discrimination_and_Calibration_Trajectories.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S03_Calibration_Across_Temporal_Populations.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S05_Decision_Curves_Across_Validation_Populations.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S05_Statistical_Contrasts_and_Testing_Framework.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S07_Capacity_Constrained_Screening_Performance.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S04_Model_Selection_and_Development_Performance.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S08_Subgroup_and_Sensitivity_Analyses.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S02_Predictor_Definitions_and_Harmonisation.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S06_External_Performance_and_Model_Recalibration.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S03_Candidate_Algorithms_and_Model_Specifications.py",
+      "returncode": 0,
+      "scope": "read-only check",
+      "detail": "PASS"
+    },
+    {
+      "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S01_Study_Populations_and_Survey_Design.py",
+      "returncode": 1,
+      "scope": "read-only check",
+      "detail": "[STOP] Missing frozen source: 04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Development/KNHANES_DEVELOPMENT_I10_COMMON.parquet\n"
+    }
+  ],
+  "stage41": {
+    "html_sha256": "7fdd738bf4bcc9f97da58f0ec1ac7eb050ec2a7b04788b31280bcd96e2af1886",
+    "offline_browser_suites": {
+      "US_Regression.json": {
+        "sha256": "d09ef83230f6ea2155b11a12f0775835107a47e77e1a3a9ae96f9360079e1231",
+        "matches_historical": true,
+        "checks": 78
+      },
+      "Research_Offline_Regression.json": {
+        "sha256": "be81c3537319fe49a7c501c94f41acb2f4f0d44cc1e4b41988e9f585b22f5221",
+        "matches_historical": true,
+        "checks": 166
+      },
+      "Visual_Regression.json": {
+        "sha256": "7b9cb7ba3fc994e3f7014c8a7fac17c605fb099f50911deef805bcf91becd1b2",
+        "matches_historical": true,
+        "checks": 26
+      }
+    },
+    "total_passed": 270,
+    "historical_total": 409,
+    "live_tests_not_rerun": 139,
+    "private_assets_in_release": false,
+    "full_launcher_standalone": false,
+    "model_assets_inventory_entries": 70,
+    "model_assets_bytes": 686999257,
+    "model_assets_include_training_cache": true
+  }
+}

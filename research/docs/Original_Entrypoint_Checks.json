@@ -1,0 +1,107 @@
+[
+  {
+    "script": "16_Figure_and_Table_Code/04_Main_Table_Code/Table_01_Study_Populations_Evaluation_Eligibility_and_Participant_Characteristics.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing signed source: 07_Statistical_Results/Stage38E/Stage38E_20261125T100115_582456Z/Result_Manifest.json"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/04_Main_Table_Code/Table_02_Predictive_Performance_and_Screening_Efficiency.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/R_Design_Metrics.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_02_Incremental_Predictive_Performance.py",
+    "returncode": 0,
+    "detail": "[PASS] 12 paired Taylor contrasts, 12 component Brier estimates, six Stage39 key rows; source hashes agree.\nKR2024           d510  -0.000694124 [-0.002059451, +0.000671202] P=0.316946 primary\nUS2015_2016      d510  +0.001446437 [-0.000320132, +0.003213005] P=0.101396 supportive\nUS2017_Mar2020   d510  +0.001120854 [-0.000250694, +0.002492402] P=0.104806 supportive\nUS2021_2023      d510  +0.002230608 [+0.000448709, +0.004012507] P=0.017542 supportive\nKR2024           d57   -0.003628702 [-0.005590311, -0.001667092] P=0.00034849 gate_closed_descriptive\nUS2015_2016      d57   +0.001418622 [-0.000047315, +0.002884559] P=0.0569059 descriptive\nUS2017_Mar2020   d57   +0.000999173 [-0.000287641, +0.002285988] P=0.122346 descriptive\nUS2021_2023      d57   +0.001832494 [+0.000105596, +0.003559392] P=0.0389946 descriptive\nKR2024           d710  +0.002934577 [+0.001391289, +0.004477865] P=0.000240449 gate_closed_descriptive\nUS2015_2016      d710  +0.000027814 [-0.000591042, +0.000646671] P=0.924949 descriptive\nUS2017_Mar2020   d710  +0.000121681 [-0.000323979, +0.000567340] P=0.578901 descriptive\nUS2021_2023      d710  +0.000398114 [-0.000065493, +0.000861721] P=0.0871394 descriptive\n[PASS] Read-only audit; no output changed."
+  },
+  {
+    "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_05_Brier_Decomposition_and_Recalibration.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: <repository>/07_Statistical_Results/Stage39/Current/Exploratory/Stage38G_Brier_Decomposition_Calibration.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_06_Capacity_Constrained_Screening.py",
+    "returncode": 1,
+    "detail": "[STOP] [Errno 2] No such file or directory: '<repository>/07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv'"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_04_Cross_Country_Gain_Reversal.py",
+    "returncode": 0,
+    "detail": "[PASS] 120 Brier cells; 96 adjacent contrasts; 48 transported-minus-native contrasts; 18 Holm-significant; 72 joint tests; 4 Holm-significant.\n[PASS] Adjacent gains, T, W, R and Holm adjustments agree with approved source records.\n[PASS] All 48 nominal confidence intervals and two-sided P values agree with design-based t inference; Holm correction verified separately.\n[SOURCE] 07_Statistical_Results/Stage39/Current/Approved/Stage38G_Cell_Estimates_CI.csv 0bb8180cd430bb0d8f3ce985c190e1d79a119feb374b44b7d873370230f7f0de\n[SOURCE] 07_Statistical_Results/Stage39/Current/Approved/Stage38G_Paired_Contrasts.csv 078d30909f84b685b6f61f9c5721d40bb046dd0475c2628cd7626b980c499d8f\n[SOURCE] 07_Statistical_Results/Stage39/Current/Approved/Stage38G_Joint_Rebound.csv a7d7cd140e7f8249997107f34953c22422834cf5be197be18a0d7ca9d7ab08f8\n[PASS] Read-only check; no files changed."
+  },
+  {
+    "script": "16_Figure_and_Table_Code/02_Main_Figure_Code/Figure_03_Nonmonotonic_Information_Expansion.py",
+    "returncode": 0,
+    "detail": "[PASS] Approved source SHA256: 0bb8180cd430bb0d8f3ce985c190e1d79a119feb374b44b7d873370230f7f0de\n[PASS] 720 complete approved cell keys; 120 Brier estimates; design df, intervals, grade and status checked.\n[PASS] local: {'trajectories': 12, 'non_monotonic': 10, 'I3_to_I5_improved': 12}\n[PASS] cross: {'trajectories': 12, 'non_monotonic': 12, 'I3_to_I5_improved': 2}\n[PASS] Read-only audit; no output changed."
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S02_Model_Selection_Stability.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing audited source: 05_Modeling_and_Validation/01_Korea_Experiments/Stage12_20261116T103638_549956Z/KR_Model_Registry.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S06_Predictor_Contributions_and_Sensitivity_Analyses.py",
+    "returncode": 1,
+    "detail": "[STOP] [Errno 2] No such file or directory: '<repository>/07_Statistical_Results/Stage38A/Stage38A_20261121T004949_644299Z/SHAP_Global_Probability_Contribution.csv'"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S01_Development_Performance_of_Candidate_Algorithms.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing audited source: 05_Modeling_and_Validation/01_Korea_Experiments/Stage12_20261116T103638_549956Z/KR_Model_Registry.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S04_Extended_Discrimination_and_Calibration_Trajectories.py",
+    "returncode": 1,
+    "detail": "[SOURCE] 07_Statistical_Results/Stage39/Current/Approved/Stage38G_Cell_Estimates_CI.csv 0bb8180cd430bb0d8f3ce985c190e1d79a119feb374b44b7d873370230f7f0de\n\n[STOP] Missing source: <repository>/07_Statistical_Results/Stage39/Current/Exploratory/Stage38G_Brier_Decomposition_Calibration.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S03_Calibration_Across_Temporal_Populations.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing audited source: 07_Statistical_Results/Stage35/Stage35_20261120T065427_246053Z/Risk_Stratification.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/03_Supplementary_Figure_Code/Figure_S05_Decision_Curves_Across_Validation_Populations.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source 07_Statistical_Results/Stage35/Stage35_20261120T065427_246053Z/DCA_Data.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S05_Statistical_Contrasts_and_Testing_Framework.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 07_Statistical_Results/Stage25/Stage25_20261119T021331_983705Z/R_Design_Metrics.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S07_Capacity_Constrained_Screening_Performance.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Age_Benchmark/Capacity_Benchmark.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S04_Model_Selection_and_Development_Performance.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 05_Modeling_and_Validation/01_Korea_Experiments/Stage12_20261116T103638_549956Z/KR_Model_Registry.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S08_Subgroup_and_Sensitivity_Analyses.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 07_Statistical_Results/Stage39/Final_Reporting_Evidence/20261127T130124_011989Z/Stage36_37/Stage36_Health_Equity_Subgroup_Metrics.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S02_Predictor_Definitions_and_Harmonisation.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 03_Joint_Data_Harmonization/02_I5_Harmonization/Stage04_20261112T054546_218142Z/I5_Coding_Dictionary.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S06_External_Performance_and_Model_Recalibration.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 07_Statistical_Results/Stage32/Stage32_20261119T142131_210357Z/KR2024_R_Design_Contrasts.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S03_Candidate_Algorithms_and_Model_Specifications.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 05_Modeling_and_Validation/01_Korea_Experiments/Stage12_20261116T103638_549956Z/KR_Model_Registry.csv"
+  },
+  {
+    "script": "16_Figure_and_Table_Code/05_Supplementary_Table_Code/Table_S01_Study_Populations_and_Survey_Design.py",
+    "returncode": 1,
+    "detail": "[STOP] Missing frozen source: 04_Analysis_Ready_Data/Stage10_20261116T083038_296643Z/Stage10_Manifest.json"
+  }
+]

@@ -1,0 +1,6 @@
+predictor,US_fields,KR_fields,unit,code_rule
+I5_age_years,RIDAGEYR,age,years,Age as released; 80+ top-coded represented as 80; no age extrapolation
+I5_female,RIAGENDR,sex,binary,"1=male->0, 2=female->1"
+I5_bmi_kg_m2,BMXBMI,HE_BMI,kg/m2,Numeric observed value only; missing stays missing
+I5_waist_cm,BMXWAIST,HE_wc,cm,Numeric observed value only; missing stays missing
+I5_current_smoker,SMQ020+SMQ040,BS1_1+BS3_1,binary,1=100+ lifetime and daily/occasional current cigarette use; 0=<100/never/former; unanswered remains missing

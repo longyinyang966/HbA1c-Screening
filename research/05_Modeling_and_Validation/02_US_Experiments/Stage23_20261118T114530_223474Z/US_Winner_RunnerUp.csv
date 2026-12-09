@@ -1,0 +1,4 @@
+﻿information_set,strategy_id,winner_method_id,winner_weighted_oof_brier,runner_up_method_id,runner_up_weighted_oof_brier,runner_minus_winner_signed_brier_difference,winner_runner_up_absolute_brier_gap,numerical_tie_set_size,winner_abs_weighted_calibration_in_the_large,winner_training_weight_modes,winning_method_automl_weight_unverified,valid_development_candidate_count,external_evaluation_not_used
+I5,S5_US,M03,0.1583266767082124,M02,0.15833101325601942,4.3365478070156449e-06,4.3365478070156449e-06,1,0.00016666296934752359,WEIGHTED_FIT,False,30,True
+I7,S7_US,M03,0.15678870606708364,M02,0.1567998611848691,1.1155117785460744e-05,1.1155117785460744e-05,1,8.4294131439826135e-05,WEIGHTED_FIT,False,30,True
+I10,S10_US,M03,0.15667644002756095,M02,0.15671926752023504,4.282749267409125e-05,4.282749267409125e-05,1,3.3726643257663988e-05,WEIGHTED_FIT,False,30,True

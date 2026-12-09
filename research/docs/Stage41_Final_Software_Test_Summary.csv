@@ -1,0 +1,7 @@
+suite,checks,passed,scope
+US regression (updated reference scope),78,78,"Final visual software acceptance, 2026-12-06"
+Research aggregate regression,166,166,"Final visual software acceptance, 2026-12-06"
+Desktop and mobile offline layout,26,26,"Final visual software acceptance, 2026-12-06"
+Korean real model and API regression,77,77,"Final visual software acceptance, 2026-12-06"
+Real Korean source transfer and recalibration,13,13,"Final visual software acceptance, 2026-12-06"
+Final live presentation,49,49,"Final visual software acceptance, 2026-12-06"

@@ -1,0 +1,3 @@
+path	change
+09_Final_Figures_and_Tables/05_Figure_Source_Data/Figure_07/Final_Web_Acceptance.json	Removed two author-specific absolute paths; other fields preserved. Original SHA256 d5c703dfe238a15a64c1cedfc045130a42b5e2dc0ff7a1bc0180afd882e2eba4
+09_Final_Figures_and_Tables/06_Figure_Legends/Figure_07_Legend.txt	Replaced older legend with exact independently frozen caption

@@ -1,0 +1,33 @@
+code,description
+LEGACY_STAGE38A_SOURCE,24人旧Stage38A源码未找回；旧签署文件仍保留；新全F4版本仅为当前论文报告版本
+CONCURRENT_LABEL,结局为同期HbA1c≥5.7%；非糖尿病诊断/纵向发病/实际干预结局
+PRIMARY_NULL,韩国2024唯一主要ΔBrier检验未拒绝H0，不等于等效或证明变量无效
+GATE_CLOSED,韩国分段比较主检验门控未打开；名义P值不能作为确认性阳性证据
+C_SUPPORT,美国外部时序及跨国迁移按已签署证据等级解释，不能替代韩国A层确认性结论
+SURVEY,区分Taylor设计型CI、PSU Bootstrap和Monte Carlo置换波动
+MEASUREMENT,Stage08跨国跨期医学测量完全等价未获证明；保留C级构念风险
+SHAP,全F4加权概率SHAP为事后C层描述性归因，背景100人/国；无设计型CI、因果效应或数值收敛证明
+NOT_EVALUABLE_GUIDELINES,Stage35 ADA/USPSTF/韩国指南正式规则比较NOT_EVALUABLE
+NOT_EVALUABLE_PHENOTYPE,Stage36 HbA1c三分类表型没有有效签署连续HbA1c而NOT_ESTIMABLE
+NOT_EVALUABLE_FALLBACK,Stage37真实临床候选分母下动态退阶覆盖NOT_ESTIMABLE
+MODEL_WEIGHT,KR M29 AutoGluon内部训练权重消费未充分核验；KR M24明确未加权训练
+P_NAN,Stage38A继承Stage38参考表12个p_value为NaN；不以NaN推断显著性或不显著性
+NO_NEW_CONFIRMATORY,Stage39仅组织结果，不进行重新选冠、模型拟合、阈值调整或新的确认性检验
+L01,"A: 韩国2024 d510=-0.00069412435, P=0.316946; 主检验阴性，不证明等效或非劣效"
+L02,B: 原关键次要门禁关闭；名义显著P不能升格为确认性
+L03,Stage39历史38合同经审计/冻结，但未包括后来Stage38B/C
+L04,Stage38C A路径本地策略与B路径跨国固定算法不能拼成五级曲线
+L05,Stage38B/C为后增C层；I3只有I10完整F4评价，实际候选覆盖增益未估计
+L06,Stage35临床指南正式对照NOT_EVALUABLE；Stage37真实动态退阶覆盖NOT_ESTIMABLE
+L07,Stage35 DCA/TopK和Stage36亚组无新增调查设计型CI/P
+L08,Stage08测量等价性尚无全面证明；Stage40跨机复现未证实完成
+L09,图表原始源资格与逐图QC是两个不同门禁；来源哈希通过不等于图表发表许可
+CORRECTION_1,Post-outcome correction; original confirmatory gate remains closed.
+CORRECTION_2,Stage36/37 frame and weight verification only; no full descriptive replay.
+CORRECTION_3,Stage38 corrected 499-replicate bootstrap estimates supersede historical Stage38 estimates for manuscript use; no new independent population validation.
+CORRECTION_4,Stage38G correction applies only to the four checked aggregate inference tables. Historical design metadata must not be reported as positive-weight count.
+CORRECTION_5,One nominal DCA interval changes from negative to including zero (US2021_2023 S5_LOCAL threshold 0.70; p_value missing).
+CORRECTION_6,"Archive approval does not edit Stage28 source, Stage39 or Stage40. Later executable entry points must enforce this manifest; no historical freeze is replaced."
+CORRECTION_7,No attribution to a specific random-number mechanism beyond changed input frame/serialization.
+FIXED_ALGORITHM,"Stage38D-G post hoc; not independently selected S5/S7/S10. Same survey data; 18 reused assets, 12 refits; no new independent population validation."
+RELEASE,All 22 artifacts and 42 panels require manual QC; heterogeneous historical table schemas require corrected R sidecars for latest US inference. Stage40 pending.

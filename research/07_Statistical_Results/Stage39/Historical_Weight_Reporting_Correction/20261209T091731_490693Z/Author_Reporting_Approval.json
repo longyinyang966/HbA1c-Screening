@@ -1,0 +1,10 @@
+{
+  "decision": "APPROVE_REPORTING_CORRECTION",
+  "audit_report_sha256": "884d65db9908f96f5f47d6c89f40134276fedccc074d699c3a2b0c99aabf05d7",
+  "bundle_manifest_sha256": "67e1ed4eae3912bafb0d896392df7a23d4ad090bf41e9aa7a211e40e3622cd4b",
+  "approved_at_utc": "2026-12-09T09:43:32.305779+00:00",
+  "approval_method": "explicit local --approve argument",
+  "scope": "Only reporting overlay and four figure/table generators; no historical freeze replacement.",
+  "publication_release": "NOT_APPROVED_BY_THIS_INSTALLER",
+  "original_scientific_freezes": "UNCHANGED"
+}

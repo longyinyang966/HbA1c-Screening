@@ -1,0 +1,13 @@
+target,phenotype,status,n,reason
+KR2024,NORMAL_LT_5P7,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y cannot separate normal/prediabetes/diabetes phenotypes
+KR2024,PREDIABETES_5P7_TO_LT6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+KR2024,HBA1C_GE_6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2015_2016,NORMAL_LT_5P7,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y cannot separate normal/prediabetes/diabetes phenotypes
+US2015_2016,PREDIABETES_5P7_TO_LT6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2015_2016,HBA1C_GE_6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2017_Mar2020,NORMAL_LT_5P7,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y cannot separate normal/prediabetes/diabetes phenotypes
+US2017_Mar2020,PREDIABETES_5P7_TO_LT6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2017_Mar2020,HBA1C_GE_6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2021_2023,NORMAL_LT_5P7,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y cannot separate normal/prediabetes/diabetes phenotypes
+US2021_2023,PREDIABETES_5P7_TO_LT6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5
+US2021_2023,HBA1C_GE_6P5,NOT_ESTIMABLE_NO_SIGNED_CONTINUOUS_HBA1C,nan,Binary Y>=5.7 cannot distinguish 5.7-6.4 from >=6.5

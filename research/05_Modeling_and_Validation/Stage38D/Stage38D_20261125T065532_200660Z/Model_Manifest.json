@@ -1,0 +1,1123 @@
+{
+  "approval_sha256": "1b56b407dbcee6df46cb7cf127c8a7b34d9245103fde86cd8cd5c92b31d6d96b",
+  "entries": [
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "e14383b6074986064088a76171d7b3eb119f190edec17e44381ae38e9828c19f",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I3/Estimator.joblib": "79e97ed8864764933a2c2605689fc41760763b807ee16ac2497c1de9470166fc",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I3/Model_Descriptor.json": "e2e143526e464cb4572e648d212542617860b98df819885fac643b329ff4171b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I3/Preprocessor.joblib": "a6f2e886280fd03eea20a6d50cb81fbf88724930c6ead32f42859ebebf483160"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I3",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "KR_M03_I3"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "527518dd38b6f8f448fa9a6a08994f2350272686774755f61a5b8a2d49dc869a",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I5/Estimator.joblib": "b99b37bd2474ba229715ee076d683beee6c1e406d26873a817f101fd09455feb",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I5/Model_Descriptor.json": "175064dfbcc7a4491a33f1a32e234799c3674ff4dd36366e22c34db9dc8c32d6",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I5/Preprocessor.joblib": "d901237950fce294c131ebf35ac432edbef9effc48bdab74d419dfaed1586fa6"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I5",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "KR_M03_I5"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "a517079064c2a7ea24a2472f2c68f85d63d8664c9767c16dfca21dfcd453d8b9",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I7/Estimator.joblib": "81db3747e4c8715cbd7a3c1291e72d06a7912c03ecf882361492e13e20133892",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I7/Model_Descriptor.json": "9ff85301833ab7223f45d3d40418ba2a324e462c73d7c6db8c2bc965d1b748d8",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I7/Preprocessor.joblib": "6c6d2b25c11fd12231ea6591bbc81fe2f9a3dd67a5dad7264fc4f7c04d35aa9c"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I7",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "KR_M03_I7"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "4e0966256befd08a6bc00a4974a7cb46c66f7d191648ec3eb7dc620105090714",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I9/Estimator.joblib": "6411f61066b7dc9a10abd01d56a76a69533dce73e0fd3a269275652dc7f8a302",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I9/Model_Descriptor.json": "4956955fbe069cf3693d9d2af1b1749dda3d556c1a09a140a16a434ee91b9879",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I9/Preprocessor.joblib": "0a6971fc34e9d180f6e1da27035a39c03c0b14329afbfd71f69e57282b80f05f"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I9",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "KR_M03_I9"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "2018dd2cf98d2aff680146f87cb34f471f19f3823714ff38e6953118c414eac7",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I10/Estimator.joblib": "c274ff85b6ace4fe62128c1743d5b0f161b0a4a2504e83458f7ba610718aa438",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I10/Model_Descriptor.json": "8e0b5097c168d4e2f3cb22a5bf264fa28f4d8a5219ae7ec6407209e0b58ae345",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I10/Preprocessor.joblib": "b2f6e8f3a4b9b2c4da0c690817956ecb274500ab9cf35aca11dea5167042e03e"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/KR_M03_I10",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "KR_M03_I10"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "ffb89c9ca93b991a17c8547859ef2e8e4cc55674003a924815211f9430045089",
+      "family": "I3",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M24_FROM_S7/Fit_Meta.json": "a984be1d13497790219aac9f86dd1d5692858ddf2ba35794ea0bba64d429c79a",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M24_FROM_S7/Model_Descriptor.json": "a28c3a8eb38dee42ae9ded70b86948fa1a74cd6a137bc4c8734bfacc7449b457",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M24_FROM_S7/fitted_estimator.joblib": "bde18992fd8dd62554fa2893c00ccae8b1ac74dade36fd8c25d2bd05ca4480f0",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M24_FROM_S7/fitted_preprocessor.joblib": "3d96c0879ca55fbcb4f06501deaad0b509569debdcd1245dc30939b8b06f3a7b"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M24_FROM_S7",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M24_I3"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "6259b9a8d5ed7130c875e401d9a7afea713a1ead8ef556e05cb41fbee0c837ea",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I5/Fit_Complete.json": "530bc18597bfb6fe35b288029602e4d157bf5e4f72c9caf2eb1fb3bf51ed490b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I5/Model_Descriptor.json": "a28c3a8eb38dee42ae9ded70b86948fa1a74cd6a137bc4c8734bfacc7449b457",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I5/fitted_estimator.joblib": "3104cdd8cfb7df029b272a2ec00890cdd460d85c1c6a61424230a0bc85b0b62c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I5/fitted_preprocessor.joblib": "4018ff84595e3248323a3fab819eeda1489492721b24529ba803c3f5edd84c36"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I5",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M24_I5"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "bc6e42c76b6390579abcefd7a5713c57d3cb7051ef47bf8e503b695859a42d58",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S7_KR/Fit_Complete.json": "b7b70f3d49e0127d6b2138c3d55ab8230c74c7c5ff5f7f2b94f62946c112477d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S7_KR/Model_Descriptor.json": "a28c3a8eb38dee42ae9ded70b86948fa1a74cd6a137bc4c8734bfacc7449b457",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S7_KR/fitted_estimator.joblib": "86bf1fb64c33830d20985c02f64982355f1ce1ccd1e51be741cf9c73f07a8dfd",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S7_KR/fitted_preprocessor.joblib": "ce116dc91237ab75dd483ad0a2e1774e340d754406fc3de9550e7b6b04b4333c"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S7_KR",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M24_I7"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "ca4ae4074431444a84c4e7aebea282a3b9c584cc2d6b6a7685d03eba8e45ffdc",
+      "family": "I9",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M24/Estimator.joblib": "f52c40c245a3451490eff19e1dad30e7424513dd7009c6a4fa22c4b9a33fcecc",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M24/Model_Descriptor.json": "21bb40dcb1ab0ae30f9fc1dedaa2691212bdd39f07b5d9f002f6534ab2a55db2",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M24/Preprocessor.joblib": "1966d5624256540f438c060177f07125547cad948b7703be6085a222762c52e0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M24/Reload_Probe.csv": "f3663bb4b10aa0e1d015bb17cbf7711d7c995a825987abcea4c255e8cae21477"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M24",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M24_I9"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "c339ca00aa8817c262d7001e9602862569ac083739dcc403465ab8db87bdd568",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I10/Fit_Complete.json": "75a4fdd4d07b6b7390d0b41f4fc157da86397f86664b7308eca821c59d353c8c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I10/Model_Descriptor.json": "a28c3a8eb38dee42ae9ded70b86948fa1a74cd6a137bc4c8734bfacc7449b457",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I10/fitted_estimator.joblib": "8100eb723d3d0a05b7bf4c65ae12621d16d88a1152425004f895747f2a02168c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I10/fitted_preprocessor.joblib": "bd555dc8c556fcf04df5fbdb95dea98d5b32ae9e0c19fd48446fd6963c737c32"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M24_I10",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M24_I10"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "3c9513ac32538d422e116957591381b98df343787451e6e174dbcddb81ad884d",
+      "family": "I3",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/Fit_Meta.json": "1b448502d2f3aacf5a7695beb06c28a055dcee43fcbcea8f22196608c5bc3329",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/Model_Descriptor.json": "ed3fdaa0866c0f2a70937b40800fb86b527ce5f023059b10ceefd833dee55185",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/learner.pkl": "19a09fb5bfca037d2e91b1015287b801a9f5fceecf8771c752118754cbcb3da0",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/CatBoost/model.pkl": "209c8c485dd793e0eeee6744d47aafac3497c02dccaa15d8147cac7cec239284",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/ExtraTreesEntr/model.pkl": "5e987c1ee2cad7aed9c15df1ae6dcbcffe7d05c55d72b29f9f101399147fb4f1",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/ExtraTreesGini/model.pkl": "d7604adba363d95874afab063cff00c87c8d123a3cf3315899c22caad1c6944f",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/LightGBM/model.pkl": "dab1cdc0366d3005a1ccca482c2673575f23b1ad23b9cee766202394c7d66201",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/LightGBMLarge/model.pkl": "a8c36733d03b1ef17ae3e2ca9b47c0664cba3b16bcefe030726cf1faf793aa71",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/LightGBMXT/model.pkl": "aa378c7a2b79fe524e82ab3489de59610590df744403e7717e9e9efa0a5bb9ab",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/NeuralNetTorch/model.pkl": "e9b0a5320fdeeb3ea3efa1eeff5c5bdfa169e1400c04539392b1a02ab1a2c48c",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/RandomForestEntr/model.pkl": "757ef934c4a86e8a4c9177ec84acb7970393094269781a9733f6f3d76f1f3826",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/RandomForestGini/model.pkl": "a6e46065f6a3fb5585459f37ffe688a70bd43a7474f8a11eda030b76646287e7",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/XGBoost/model.pkl": "99a68e9b39375cecac9c7e495404a3675a7a9f0c28b351ee1b62ced098b44772",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/XGBoost/xgb.ubj": "2624349acda5cb13b06ffa2ce1020d32e7beee22b7a239eabffba20ef5eee0e8",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/models/trainer.pkl": "018f88445323dc37f1bc2ed71dac8b736dda64f574901fb84933c7d6a04c8489",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "40f00af6703c4e3e71094c28b2f47bf82ddc8ce17bca0585db53779386192d4d",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "0ae42b19c1f50edf397becc8e1b33f28106cc6dc3c873bcf5c6e22e75c0925f6",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "7c7537c14471a0a84234a011c7c29e5056c5ff816b64cd8537b270c148df4421",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "86d63c700b0cd0757dfc7eb446775104992b997c0280e275c15e2cdcec9aa765",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "262c2e053d27e1bea2653df9ae84a7cf14a0cc2fcba9abe313d8a59f2c65eb45",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "26c2d3bd8c06bd469d243b395d034a03dd10705e7e3413d0b2c6f09d39d0c92c",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "60823bd6511be0716bdd1e652494947c4919815706ea2242785e687183017db7",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "7307792dc3898c96e864a03b2758f4bfeee3e71c9ff0b29de936ce6cea9791c4",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "3d52eb5b7bc0205d64895e45e7f1be045fa3b8135a0efa0357b7cd88703b464a",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "43d0503126e6b32ab72cbc6b7370e5ccc963c07b1d0d7986ff9ae6624af2f3b9",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/data/X.pkl": "0ff1f83cdcb58d4bd725f64d03adacbab3872f2ff5982a5c635b5f404cb7436f",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/data/X_val.pkl": "afd4cff9a23862f5017960e7a265a98001afbe7b6c909e4f1e5c648cefe3ac0e",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/data/y.pkl": "37b371dd78fff06326df55b93aac34f31bca0a277af8866edcdc271a40882381",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/utils/data/y_val.pkl": "e0cc3ae89890236a309a850ee614214d7255023ab2b1ec4d2b03e4322db4720c",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5/fitted_preprocessor.joblib": "3d96c0879ca55fbcb4f06501deaad0b509569debdcd1245dc30939b8b06f3a7b"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/KR_I3_M29_FROM_S5",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M29_I3"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "2ee66da6bfb67360284e8264b4a8693f16ea1f45d9a4951fb1551e935b0bfa1b",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/Fit_Complete.json": "6ad504dafa38213dcc163edf1d994b5672401809beef1309b560145bc48c689a",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/Model_Descriptor.json": "ed3fdaa0866c0f2a70937b40800fb86b527ce5f023059b10ceefd833dee55185",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/learner.pkl": "6457367d8f54e2894e970db2546e1856e6ed077f99977804081304e453d8733b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/CatBoost/model.pkl": "aa2482988432f4d032788e27eadc693f848d18df5182a12eee958cd5f9d48c1f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/ExtraTreesEntr/model.pkl": "3d3a7c585ae7f40ca5a544dfe230737d3e920d38ac7e53e775cb1ff43cf914ed",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/ExtraTreesGini/model.pkl": "afe55948af847dea41a22a6c4becf9adf7bef09291b2f96d3780163a21a24c76",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/LightGBM/model.pkl": "d58218bd47900f24da26e25ed4498bc32b0961925af494d4d8a4c081e610525f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/LightGBMLarge/model.pkl": "bd81d385374c0306ce10dfe91654e885b574961a59dba9514d1f33eaf21cf93d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/LightGBMXT/model.pkl": "a2fdce504472151e9356a6dd117c0bdaaa978caf7ffc6a3ddd2e43ff898fb3c1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/NeuralNetTorch/model.pkl": "9751fc30dc00176c8f5a2062eab0cab249e1baf426051fc545c20c4b8941a14d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/RandomForestEntr/model.pkl": "d066fdc55d753372758658167e25cf99282a3884374afeeef33b6d4621710491",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/RandomForestGini/model.pkl": "45a4d571dad1083030b6b2a2d321307b3396d9b60d2609ab3da6c9748f3cd0fb",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/XGBoost/model.pkl": "d7e01351b3f6c06d4eaef9d8e77b2aa221dec68528ff0d02de6a61a9e21c1864",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/XGBoost/xgb.ubj": "6b989157214fbcb93a61c67762acb6385b637338643d474e10bd25bb52daaa18",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/models/trainer.pkl": "8fc4c5e0718d99500bdab7ec10006e5ca370ebc3416c1345809d3bcd9213ef7e",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "aedd91b76e461d5e417349034d6274b26846c3d06c6259420977e0930e16b1ca",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "9979512512e7446b8f7108fdcc73347cfb4cdcc6c2b1968632d717d4265caa9d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "5ea82b647700c0c6537b33a216944e90268cd89338f8ba66e5a9e33060703413",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "98933ea963c4cd78725199f6ff846f7b0b3ddd369320d3e270df66a935ca5e1a",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "8046faf17e33d1ff0c4fd4e636749fd3c8279a0bb784f4c8fa199baa1004df1b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "8e916689231f961d9bbce5715fc447e100a57c49ada1f2d36626e800e8efd683",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "13a9f44a919a5be39ad80acd0c0801f3cf869b62e87264c06931b9cef03ce8aa",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "8b20639c7419145f85ec4ebaa76c6cbab4c1cb7c2d819d7377e4bd75d481ddf1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "ebf93a755e234ceb0466b1cff33bd5e1ff616ae0421df39ef24b5301befcb4f2",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "cb7ea7f0e85a0b2e6cecbb27d46b3ea2e22910658b4b4955cce65ed9dafaf6d7",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/data/X.pkl": "7262c29a36f8b068e7e1c21d492658a54012b6237aefb462787c861eb2a6bc13",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/data/X_val.pkl": "dd98c18ec509bbd7f468650c9005726f36612040b0ded48065ab4e5d29b652ae",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/data/y.pkl": "37b371dd78fff06326df55b93aac34f31bca0a277af8866edcdc271a40882381",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/utils/data/y_val.pkl": "e0cc3ae89890236a309a850ee614214d7255023ab2b1ec4d2b03e4322db4720c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR/fitted_preprocessor.joblib": "4018ff84595e3248323a3fab819eeda1489492721b24529ba803c3f5edd84c36"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S5_KR",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M29_I5"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "83318149100af5ebe685aa6373d5608dabfa58ba5a8d7592d955343e1c83491c",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/Fit_Complete.json": "5bb43e25fa2e1fd41d85732e28a0862ff44ab76dce9ad376f71cca4375832613",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/Model_Descriptor.json": "ed3fdaa0866c0f2a70937b40800fb86b527ce5f023059b10ceefd833dee55185",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/learner.pkl": "ca03770334c59691cb81db391515756504db720a0533add98f203a2209009f6d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/CatBoost/model.pkl": "5015af6c54d255df2cfa8305eeaf4c5dcce7c23578a209806aa868b3515e2277",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/ExtraTreesEntr/model.pkl": "61f9a1bca6a2cb975a446b663ec5db2d8345b7ad5ab43f99f57ec75584468d87",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/ExtraTreesGini/model.pkl": "3d60150aed6daad8b7fa0331cd497ccae8ded1d63eaa7ecdd62125ef834bd38b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/LightGBM/model.pkl": "47f70b07421cc2ee4288d58b9da014f804ae22a86bb2bea33ddb42fe7605fecf",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/LightGBMLarge/model.pkl": "c2dd75b726dccd34672935bfc6695354f9083f8723df62078dcb0b4f24f84558",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/LightGBMXT/model.pkl": "38536bd7735b3dd73181a71e7316e1bcee9fa2263805c73a68d2e9581ff21974",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/NeuralNetTorch/model.pkl": "d7cc4334e595eeb656c7003070d0383b9beaca71522531c8ee35a15f195a3949",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/RandomForestEntr/model.pkl": "1e57eac28f777c779bc9685be9aa66a866aaf03a4925a30050ff9f4a8781d6d9",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/RandomForestGini/model.pkl": "f2813b8a6734150a436bf187923a337b3497001d6bb4793d9d419abaae75d9a6",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/XGBoost/model.pkl": "77b65fdc96d4972c27cd0571c831cc6bd1fc813134ef8610d3976c8c4959b8a0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/XGBoost/xgb.ubj": "c34dc5323af684c2c484b695163ad4b2cedf1f7390f9b9a7df890377e267f93f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/models/trainer.pkl": "064c608e36a59897f170d3cc7e3f53a1725119f9b434912a8ccc3d66930b025b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "eca8fa26ef4fbdcac6466826b4793d418b304c76e405f2c48f274184027e626c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "b967b36d280ad262a19ff061dee5a7f68a7c1c519356c3861dd5c14b5b376cdd",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "bf3fbf5e351a51fbf363efa6bbd69a7895193e0a637c8c9ade72fb56b7f3aa55",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "d913fbcc5c0a29d51bd8a592ae739bd0f0e678864f989952f238db70e8ab7d8c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "15fdb732503d888d923fd90d1abb1d338e3d46bab2becd719c48b64a183aee3f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "4d29bcb5c6bbd9a6bd83597e7ab1fc728aef74c3ccbffbe33000b0a3adbc2319",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "b9b29808d107357b06b19c7b2e5b2b3ceb449c3cddc8bd98bdbd50f171ee2ed2",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "db9dc153a92f7ee2299ae73cb936c68472cd43bee647340e1bdb652c86cb7d9d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "25491394cbd7df5644ae1e4abdd661058e4511e810851ffc46eb0e46f94b7e06",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "e45fd2162b1de19cecf4d62547fc9fb190a5de143557716b9e9f3967c9107053",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/data/X.pkl": "9dcbd7e9acdea6ec0ea0576e8811073c98eed845a9ea8680021217ac295ea9b1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/data/X_val.pkl": "9fd739b3d715af091d42f898509f608d1e8c7e855e995a21f0c23dd60d2e8937",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/data/y.pkl": "37b371dd78fff06326df55b93aac34f31bca0a277af8866edcdc271a40882381",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/utils/data/y_val.pkl": "e0cc3ae89890236a309a850ee614214d7255023ab2b1ec4d2b03e4322db4720c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7/fitted_preprocessor.joblib": "ce116dc91237ab75dd483ad0a2e1774e340d754406fc3de9550e7b6b04b4333c"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/BR_M29_I7",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M29_I7"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "9629b7eca9c2bec5986cfeef59602905ea63e312441ba2ec52329187fd57c25b",
+      "family": "I9",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/learner.pkl": "a4123e23b059034257571235c85f6e0f072eb36d7ebf37e2889dfb63b374d3d2",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "5254c384438e9dc3025895fca1372694ada143b44512161aae451c5d42a2f5e6",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "09fcfc42a4fc635f247036371d703a52722945baf615f603089315c37e8dd53f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "e683fc15ceead61fde758c1599d0723eb36eed0a1447595f39a04ecc80967e82",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "82fbd3a49c300629582b6f44ae24146941b54ed29cb343cc2230caa59723a018",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "716f643cc5eaf0a76ab7a2e948cdec424d6f570d15474f7002484b6c16215bb5",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "7bf11d304585f4ceb8dbc90ab61b79c7560ac16370b586f91ba234e728051785",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "a71de8c52b2777c2ff52fecee46d7d2718110a6be685693d991631e1ecea361e",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "6bc0b50a3188eb489cdc74a0e387c57b5170a484097db40df026c152bd0d1a34",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "5c5cebcb80761fa63c76aeb92bfe18af5f7b6048eb47ce911e236e8e81b20807",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "734c7ae487a5147312437b31fb6df7690a1b0b5aa2f49443446f9c34141980da",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "e52f70cb7044e8f361692988edd71dc4d8bdce89efcdddb8f7f2cbcaea84d838",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/models/trainer.pkl": "c99da74d27f7a74b6453cc9734ef681239a5a5cdb9f76f1dae9b2a37aa0a0785",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "253d75adfbcb0d46cb9a727ccda2ae8ec8713b6b0c7ec8145a16581a05363c9e",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "66c499dedf7986850d07342cfb26d6eb3a6d7a124943990654363af63da89af7",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "033c1bdf62c956a9ca5a97acdb202594766ffc673db61bcecfba2dfb35147168",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "50eb09a20f39b6a429ea6d176b6f9fe68b2bd6cac0a7e998182c0439311bb728",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "1c8ce7d2111c141ce2cadf4742219ae3f4df916e32170fc898b9b9edb7a6dacd",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "448f05c324d42abf590d1803c51076d94aa2de7b5ba0fbcb9ab6103665b9d27a",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "e56129b9e6ab06536cccce4d05afed55d71e3fbf9bac4a6b928e63e616a503e1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "a958383c83a7a8e380c6d0ba82bf18b2ee645deeaee3408938e35b08d59f3c99",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "21ad4752373a31454167b7c1c4c3c1aaac0a295cb7eed8cb2a15f119a6d235cb",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "05cc6ce5d49cf064b1bf7dfadd59464ca36c5faa58e8f0008497276348576516",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/data/X.pkl": "70ed67a8d838f447aa3948e8a50eb082cfaecabe8a6b988003608788f9d4b645",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/data/X_val.pkl": "03b19913d4d785c5490b0741ed439a50e0da22bbaa5badd38bfd95113e4318b1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/data/y.pkl": "37b371dd78fff06326df55b93aac34f31bca0a277af8866edcdc271a40882381",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/utils/data/y_val.pkl": "e0cc3ae89890236a309a850ee614214d7255023ab2b1ec4d2b03e4322db4720c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Model_Descriptor.json": "b60ad5b7f61be49667e774718f7dfc5602068e39f30ea8cf403cc87cc9932923",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Preprocessor.joblib": "1966d5624256540f438c060177f07125547cad948b7703be6085a222762c52e0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29/Reload_Probe.csv": "3b42b9c2536b23f650dae30fab8484471b7fe0140d8c666f8d6e471328c387f4"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage24A_20261118T133119_982876Z_KR/Models/M29",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M29_I9"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "9cb2b84d2fbdf22f3a90340dd9f09a5dd57b2da47a4500b8780ef1bfb260f2dd",
+      "family": "KR17",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/Fit_Complete.json": "d757c3ec5d821e481e92893e45493b532d7b0c6f868ea73c41e334d42cc45fdb",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/Model_Descriptor.json": "ed3fdaa0866c0f2a70937b40800fb86b527ce5f023059b10ceefd833dee55185",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/learner.pkl": "569c3875aaec7d8396053de0972bf660a7eb1a739abb4f2862823cd5cf93aac8",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/CatBoost/model.pkl": "ce60d391dc0ba6a8c2802c0d4a557bff0ed0c4ebff4e6f8c69f679b7a8f84347",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/ExtraTreesEntr/model.pkl": "7a678fa66f110558dcd9f902268b4aebd4f69a0c78eac29a26044d0537385c2b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/ExtraTreesGini/model.pkl": "dc74e416389aa6d8238a45497b8acd7ef92d3970ab02993e289be4fcf0853d69",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/LightGBM/model.pkl": "0c6e47d11334aa066b1d2a9d5ef51d7ac13d4805724acd392a8e31d2a7553c65",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/LightGBMLarge/model.pkl": "de32be73ab6e9a0e6985cab0a8bc664c1e866fa8aa4e065cfe9ea7e21051e50e",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/LightGBMXT/model.pkl": "efde04ebc3b35d75c4a31d0cda1d4866e0ecea12d4917d385be03d96d88e1bfc",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/NeuralNetTorch/model.pkl": "534079c209aa6ca0d95be07bafe2b45585273efc9972eda2d71c679edbd7eb79",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/RandomForestEntr/model.pkl": "fa519164565ab2d181f2d2e1a40e52de9dd6b731f77cfedc9b94dc59bc65fd91",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/RandomForestGini/model.pkl": "a54d51b1b1bac47b3e9f6095ac22e72b34ad9747bc01cba7b0a8dd5b004b89a8",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/XGBoost/model.pkl": "c7c2c707db761f9bcba284771be72bcc9c6f8392fb828c6328e7ae97c3964483",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/XGBoost/xgb.ubj": "07521101f38befadabcbe2ba0c5a86a5e6916a75460aafbbbeba6ee703da0a62",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/models/trainer.pkl": "21a12fa18d95a28861f202f4207b6e0702420ecd47153b2144560daea3a8b0b0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "22d41118f8848d5b54338e9da52dafaef6426f491e2e7f1d8a899b5ea7264350",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "8179a127b6fd01f8f904942af42449edbb0393f22ea0eff063bba34c9b8ca74d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "de771f5e4463ab9182b3a14db055a955d65e34342149ea801e1eeba55cd40215",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "988de93f623a8a8871daa6a3d31cd1141bc87deb1b5081b8637fc47c800a336b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "1a1becb4ac28e03b355d1c8a813198cf22d1fea62ca2d50c70ac186bbd3e479f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "fcb824f5a194ba9bf0f16c8da8937c8fb8ac6f088ea15a6fac4ebcdac366766f",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "b3d3207e6c5d7bca27fcfacc8702ec3025c9a8f232231b219ec19eaba4b4ed9b",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "9af23f089bc6005359e0be9f2869ab45d1d44b1f9907f2a115f7759cc4cec1e2",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "b611ae8ec5480638fa8ba12c256e24495e21f84f699ab869e8d3c91337a33511",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "9de79729512206dbf2d697e3cc93102f16fbf07709bd4dced8995fa99f35e67d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/data/X.pkl": "5170476fe82370a390992c7e14a06f30c6f2ca9a6e7348b0869dcc383b3fb32d",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/data/X_val.pkl": "0109357cb2369ceda503477fd58e26c1e55306bfe5ef2267515d04ff2ad65890",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/data/y.pkl": "37b371dd78fff06326df55b93aac34f31bca0a277af8866edcdc271a40882381",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/utils/data/y_val.pkl": "e0cc3ae89890236a309a850ee614214d7255023ab2b1ec4d2b03e4322db4720c",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR/fitted_preprocessor.joblib": "bd555dc8c556fcf04df5fbdb95dea98d5b32ae9e0c19fd48446fd6963c737c32"
+      },
+      "folder": "05_Modeling_and_Validation/01_Korea_Experiments/Stage17_20261117T114840580832Z/Models/S10_KR",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "KR_M29_I10"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "f1a909f7ffe32a13984bd6c6f6f1b80708eb27e2864383a4ef0f8a6190185cce",
+      "family": "I3",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/US_I3_M03_FROM_S5/Estimator.joblib": "dffaabbc2076191aa19c2a433b7c04f287afe0029c8fefebb5713c83fb8fe56f",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/US_I3_M03_FROM_S5/Fit_Meta.json": "29db1ccb9812adbdb63fecb8e1a714f9865cca1bcdda3f1ee669ffb73b03fca1",
+        "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/US_I3_M03_FROM_S5/Model_Spec.json": "4a35a668d2411cd4793ac4e574a80dc862f9a3cd119bb636dea08325f5253041"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38B/Stage38B_20261121T054621_547431Z/Models/US_I3_M03_FROM_S5",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "Stage38B M03 matched refit protocol",
+      "task": "US_M03_I3"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "52da963e2b154e336df6e8af5437a3037a0c4633cddba72ce8bc65bbd43ba362",
+      "family": "US24",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S5_US/Estimator.joblib": "05ae6c02452b0ec69efa6938b8c005c398e070d9eaeea553e6eeb333f7dec9a9",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S5_US/Fit_Meta.json": "eecaa7c9f754edbd1427c2670bb5b4f20b4374fb01a8e845f108921c360c5cf0",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S5_US/Model_Spec.json": "03f885c058471e142edc9f1a716b41026faa2e0fb40c068c593daa8868b60dc4",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S5_US/Reload_Probe.csv": "457609966707b51530cabfdba0976ee793716ebc01ea176f301212598b0bb491"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S5_US",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "Stage24 M03 native spec protocol",
+      "task": "US_M03_I5"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "fec256c931304b217bd24459c91caf8993c03cd0156ea4029dadb4a699c98bbd",
+      "family": "US24",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S7_US/Estimator.joblib": "f0a1abeb22120b347efefe3df1b4272d6b69d7bfb59fad98288571c1843198d8",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S7_US/Fit_Meta.json": "a3898ee47e262f801e06e19cbe9be700e0f42da5c7dbd365e8237d037b89191c",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S7_US/Model_Spec.json": "8363627767b1aad0c99aee75211490094f24733815264c79e74cb6ee95edd216",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S7_US/Reload_Probe.csv": "eb9589c249d8e422b2d2a6cafb21643d322dda71fc2886d873692aa9dabd98e5"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S7_US",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "Stage24 M03 native spec protocol",
+      "task": "US_M03_I7"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "b60c10440f559f5bbb6de93e4c03c20655ddd8f0156988ec71af598d8d85286c",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M03_I9/Estimator.joblib": "c624d93d9e6596b63af64b89c86ea17165310b3a14825b278f775e0c2b13dc1e",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M03_I9/Model_Descriptor.json": "de55e2b2472eb8c1f4013a7d4cabe0ab580e3774b82e979f398d15c92003141b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M03_I9/Preprocessor.joblib": "312ef74aef0b424b0d909a7d41c5e3764f601ab41cd4a0fc44cb61a152a933e6"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M03_I9",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M03_I9"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "7999b5b16dba287e43f70ba07d7b772c353739357c9be4be80755a7f546c8d07",
+      "family": "US24",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S10_US/Estimator.joblib": "8235bb912c0995285398fe1bb949b7e984b0e05afd8b85ef5072f40aa1694865",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S10_US/Fit_Meta.json": "e5a0260ba3f9ffb8fd86a2f42824d1d568ad0f07de9b8ca9b57b117ca07d6ef7",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S10_US/Model_Spec.json": "9904a43047bb039a811f8b4804394c283b4bb63ae2df202e7b6dfb0954ce02ad",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S10_US/Reload_Probe.csv": "b266fddfd2511707c7eae947ad603facc1bc2a757d377201abc8167cc88530ed"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24_20261118T121245_246704Z/Models/S10_US",
+      "params": {
+        "C": 0.1,
+        "l1_ratio": 0.5,
+        "penalty": "elasticnet",
+        "solver": "saga"
+      },
+      "reason": "Stage24 M03 native spec protocol",
+      "task": "US_M03_I10"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "e04cd86f585c6f4044b2b94bb699e293dc6f09fabfd32cbcb9abdb494f457194",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I3/Estimator.joblib": "8fefae143b6ab5c0f127011e4732fb11875cf73f1c2caf98c7da3690c07f80f3",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I3/Model_Descriptor.json": "52c49d7e88424aa9c4e5cced849dd62b17115662de8933a128f26b9672386fbd",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I3/Preprocessor.joblib": "cb2fdf6414daf4a5c69962942ea577a9b28538f7e04e63e92c152e2934c0c75e"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I3",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M24_I3"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "3e9ab1db8d6902333492b888f3eddccbe4714fabfc46be2d11a5a3ba5416f19d",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I5/Estimator.joblib": "3e95486b6ba4d5a506a55771986051164e4601eeb6f6541cc0d630b31fca564b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I5/Model_Descriptor.json": "7e79ee6c8dbb0d9257619eae23e953e5c8684d8039673e802e0fa00e98c120b9",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I5/Preprocessor.joblib": "4c896abc4b4e56c801cbea3ac0edf1a2b9152df9d50b9185a0e128933a92882e"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I5",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M24_I5"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "3f287067001a6fd14b2d375e2c312942f672d6d503f4371d052ff74234d9396e",
+      "family": "US24B",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I7/Estimator.joblib": "4aca1740f54bd4f82c25bda252da280974fcb1ae64c678f4412f8976933d35f0",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I7/Fit_Complete.json": "1ec9571bcd928e3e8da710875e9707ed1aa68784fa5444fd706e7b0516bbb671",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I7/Model_Descriptor.json": "5137ea309c8e3f80350ec07b1e4c443749b652d34c7a872ebacff4c446591958",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I7/Preprocessor.joblib": "b972b281174d8b44a9f7ea93c77dbeb47156155e886ed1187321b258878bb01d"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I7",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "US_M24_I7"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "380d934338a472fb449a90dd2ffca896657895cef298be06d4fc68b914e01b3b",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I9/Estimator.joblib": "901a9b7adecced332dd625dad114a8d2f6b7ce6b9641a8d07ded2a7942828a67",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I9/Model_Descriptor.json": "390172aa41ddc66c8c55cae1d1da67f538f67efaff17790110a98a42e14c6056",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I9/Preprocessor.joblib": "be33d0658dc86f9dcaa3f5c582a21ec4b4154ae3c50f540c815d79f5a1834912"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M24_I9",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M24_I9"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "a2604c516b4396bcd85824547a1ae410105af13ae4239832544c38ac75b63985",
+      "family": "US24B",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I10/Estimator.joblib": "3b71bfad7e76dc8c0db37239addbdb0c000daf747e08f4c2180209d9fbcfa682",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I10/Fit_Complete.json": "7f6960aa10dba282e9b2b8f167f361ad0e420d8890612327b3ec2df2ad09ee1e",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I10/Model_Descriptor.json": "1e32dee136703d8e43a13a59408acdcbcbeb78c29a8a0013cc1e2245102920c1",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I10/Preprocessor.joblib": "33e69812a096ebe5e8420afae08142efbc56269018eb7ba71905970e6f0932e1"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M24_I10",
+      "params": {
+        "n_epochs": 64
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "US_M24_I10"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "e6700070b0a6c10c7fd0d1883b59770cffef164fa51d1277b6e5791760ab49fb",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/learner.pkl": "91f3068aa99fc32416caab0788601c9e2cc679bde8274e7902e5050274583d21",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/metadata.json": "8bae3ee8c9d4599a73c8f7dd3447fb30594b8c59dced46ca28ce74e6639dc5fb",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "71ec9598508addc45f213b2c5aa9bd4c4d0be0636d1c6f4f58f5f4f1aeee86e4",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "6dd0f1840491fc4b5fc86eddd04b8d93477aae053a05d40c5e3d789789a0ea4c",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "5529ef4c2747914e6ce370b425325b427e783694f0954f32a4352cd1d51c7053",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "b55ceb452396e28fadaaabc61d8e440999267d1159f44c1fef4bc58ab71d1a9f",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "6404e7bf29f734cd467b5ec74f28a8739e264b6ebdfd79542eff34757fd2fa37",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "ecd017abd6a6f2c2f8a9295885d0b95590b6789223a4e08a5fab1b1dcd7e6b27",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "75b63aa478c7a918b304320c006fd1b73b7addcfd1a76e9fc4a4632401dae58a",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "a7ce2a3c57e75afac53cbffafa446d02e687d68397cf458434c298184de8222b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "e6617f0f4ae8aedca3ef6ab9767d1856c326d34bc518b8f7435563dfa5766a9f",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "e0349e10aa18d40b406234df086f0567a3957837e907410e7424ed7260507cba",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "17722d254ba8ee2f6e78231f37198b881ec57e669b9b879ee92c5a800f0baab1",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/models/trainer.pkl": "934359f0c50b70c5dd8011628eb28926e6a84d22219bdbe4ba28e2c4112aa84b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "b65d6a8c4b117c71a361a5d2969dd9d825ec05fbe7aaf4490b90a72bdd0c7d3a",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "3f4836a783af17676c3324b88270654568e21a926163e338debb7b1e18c3574b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "58a87f8231b0c23041902e9766558998b8ff32f5a54e1533e65cd93f6aef2180",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "f7fc1608527e6d4f54a251e401c0d446492aa122247b577842bfaf4050386d8e",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "2fe11c7ec916ef831ad1e61cee3ffab645564bccba8f0b31ea9270643f411abf",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "5a4603c8a41e23537391421c830e7bb6775cd20db3b575c086c9c5ed2622650d",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "13e1ced58fc849ca691cc9136aad90805006f9461adb8877a940aea00c3bcb07",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "c1883dce001e6be63c42770c9ceb4c9fc8e7ce509cfb8693469c29669e12d953",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "39d0d03cf5ec028d1a6adfe0a3c9323259ae421f4d52373502e1a493d3bbf939",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "e689e986b27a27be69d6aa06041549b6d6065a4dc68135c459996bcdefba55ba",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/data/X.pkl": "5d94fca3b3656453c01292c9d1c784c3bf338e3e496d7b40116675b8c135e16c",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/data/X_val.pkl": "5eb848a557686263760a2c9a6be0d147beeba7038d329b823ef6e795a4dad3b6",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/data/y.pkl": "35512f680a76d946a2c1570e579dfe685b9ac2d8e40b805ee5fbbef6a55539e7",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/utils/data/y_val.pkl": "a806cce91a9f062f7b6bfd4c9f55ddc4d8c31c978c94e6038900cfc921450113",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Model_Descriptor.json": "4dcb7ac6f5388878e8d242e4aec644f4cb82593291e8bb3f821d72daf67b83ae",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3/Preprocessor.joblib": "cb2fdf6414daf4a5c69962942ea577a9b28538f7e04e63e92c152e2934c0c75e"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I3",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M29_I3"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "fadffc2c30e9369b80c9be47fae99fa2525c5b839ae2aafbbbff4a2637a03568",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/learner.pkl": "3f783e3363db36542ef2ae341441058f3bd775bc9105284c5768e2e41d84fac0",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/metadata.json": "8bae3ee8c9d4599a73c8f7dd3447fb30594b8c59dced46ca28ce74e6639dc5fb",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "43638dd865cc6cdec5e92127f934d29c36c8ac6afbe5a6f205dd48fe1874bf8b",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "776745ed50bdedd86cb6296858654ef9b8829cb5517bc175b4a9d3313c66088f",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "e352884bed39e0c676760029bcfe121c0f70e11e468f8199dccf893226014a83",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "4507548150c558da7aaba21efa53852fd93b52d4935c81f236141870feef1c59",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "ffa34fa811f44d9cfbaa1b7b32af43d296475070616bab52d11d148bc56dc2a8",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "68efb3da7bd438b71865dd560e4f2870e1299a32d1f02352e69d3acfe46ec1e3",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "3f993716a09528148b3fc4c65d94bd46d0cb7800053897f93d1ccd6ccce83448",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "76ef7bb9e1e830401deb0d3f5fa84f2b4fa95f84831502fed7d4261fe26ad1ca",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "9abb029e54576877e2e81128f82f41fe9418dc7dfaabc576af9ddae30e66a228",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "6d25910ece4b2a6c6588bad02d83382d73f0fa882d0c771748d4f06e558c0a85",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "11542005a11489ba944fc0e28fcdcccd24f204d63fc1b2e59956eebfefca33b9",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/models/trainer.pkl": "977e7e370abcfdfa4f632a7c0ecda8d743ffc262f5280b37157a83f6273c8206",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "0ef99a1848d76712b558788cf1011109b5cbba026a1bb594c0d264e9febe5278",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "d76d7a89b848a6455a8bd7bd7def085e2b8bd70f883fe7684c97343527970c24",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "96d1d7bf1b942cb92318907648e542c38ae29b37c5a5bdfa7b0f40e0aa6fdd49",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "ea09f0314e18cdbb80fabe1faf80f1193d107cbe6a944a0ada1be63dbc776aab",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "d339bd61e8eda8bcca529a26b02dd06314b20829edff3d82b8da28abdee2eeb4",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "eff2ae4b1ad038c8dfe2539a965a21b0242ef9ca0b93ce2698389700ed52c74e",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "4ccae565ec3fd79046d98177a1e0122cbd37e12c5f8b7d2edf78cf6aca93684f",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "aa7979b4cbae7df65ac65938904038ca2bd844576d02357d5a2432f9034fd908",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "db79ed0b9967adfd2dd44ab92f3b053c70c44cfe33e908863b095c46bda4eb6a",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "7553937c8bd51a4350dfa4d222541a4697f77fe6321e9809d24cf7706176f452",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/data/X.pkl": "3e5e5efca79f80bfacf55d8b68e1e8e46ecc5d8a62ab46bad6f8a06127992879",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/data/X_val.pkl": "5d87f8f93cd9b73defbe4aa5a76f5f189903e93516cc37d7258380b2c226e963",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/data/y.pkl": "35512f680a76d946a2c1570e579dfe685b9ac2d8e40b805ee5fbbef6a55539e7",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/utils/data/y_val.pkl": "a806cce91a9f062f7b6bfd4c9f55ddc4d8c31c978c94e6038900cfc921450113",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Model_Descriptor.json": "294786f86857ba8caf8ac036afab91376f5df769f60b691a3eabf19008f4b50e",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5/Preprocessor.joblib": "4c896abc4b4e56c801cbea3ac0edf1a2b9152df9d50b9185a0e128933a92882e"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I5",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M29_I5"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "752d7a378e94c00d3c8bf0a84eff5edc0f27f426f0dad2d093398565d4c83f0b",
+      "family": "US24B",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Complete.json": "8a93b7cbf2e878a21c0e3d3ae0fe27062416df399747916974bd75f7c4da8a29",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/learner.pkl": "06f4ea221025fab6be5c926a276f7fe36570f99eb21f63c190487533427b1298",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "69f67a1cb9dee04201ed195c69b5025489b7ea847e13c737e8e76d8ecbd85214",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "e6d84a539fc5e802a333b4910f7890fa411761455f608cb5331c7688f77ae773",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "4c29bccff1b69fb5da39dfdfd9036ccda8d52cc460af2a8b18e96df434928277",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "1fdb4aba1491314efc7591840e7e90cbb20779818ed92db4a040c5d981672b23",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "76f9a9a22fe0724f53754a329b907bb794c73f0d8a9547bb27cd0ee693e0e403",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "650ac853b8a86fc98abf221e05c42afdb9a761af021c5157040d08a58cce220b",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "d4c007a719ada44509d2ab9690dd6b77676559cfc163bcd0a7c21d3d67e10f9b",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "15365b6875416c61508ddc0f0eb60173df2e597394b9481f3b0f0ff66bd34a2c",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "e2d5e3ed5f757dc4a237de2c9eea44d4b179cf0039cc6b6df9d0a0093cbbb7ad",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "0ad0c77d38d72552dccbbdb0af764fbdb7a0637c6a3eb7635e657572cb22ee38",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "56c7eee4202776adb77eddaaa732bf4918db1a2d6227485bbc5ed66f05b87eaf",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/models/trainer.pkl": "59e994c2f9da2d29172d21100b57096ac1208a5fa95e55d454d6740f33d991b6",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "bb9f620d910767b56fc46f73e22faa6e94b0bda7f84be572263b40971b6810a9",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "95066863ccb869b3acd3f36d8e305dbc0388135b63701949a7cf0e1966fbb215",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "1c2e19d9787556b840eb6fafb5b3b29998570a5cc7d754be4cf7e1db951c8a18",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "9f506fc863b7a363cf27fcffb79831cffd50f285e763aa9f38ebe0f3deb4a6c1",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "6f55468f6b12399a11ad6ae206bb04a763679f77ba39071548428e811f7767c9",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "dd808b6ed7f751f9561e27f785a4cfab49107e6651119471ba9215cce35c4771",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "97cc63424e657791d68560d592dff548a1945e376eab75e0864a125539842452",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "cce04014bf8e1531037b30d8a790f6c41b30ff49f42869cc5a34282d0eaaa52c",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "be143d4130892003785981ff7db627cb3081dbfe6130e78ada0768d74be6a620",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "e68217b52448891c0c2c6afbde2a2b3a9f0f5cd40894e439dd3e10ab3a07e320",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/data/X.pkl": "73528f840dace81cceee121d405fecfe1d3a6217504a3d02edb8a82e13b87543",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/data/X_val.pkl": "9a08558d9693dbfbdc8c095ad341854a0ab5bf49f5a02a3710ad31f650c7f78c",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/data/y.pkl": "35512f680a76d946a2c1570e579dfe685b9ac2d8e40b805ee5fbbef6a55539e7",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/utils/data/y_val.pkl": "a806cce91a9f062f7b6bfd4c9f55ddc4d8c31c978c94e6038900cfc921450113",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Model_Descriptor.json": "454f607ee02320d3d89c72d3cacde6fe66455395fd177d6146896da1a95551de",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7/Preprocessor.joblib": "b972b281174d8b44a9f7ea93c77dbeb47156155e886ed1187321b258878bb01d"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I7",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "US_M29_I7"
+    },
+    {
+      "action": "REFIT",
+      "development_probe_sha256": "a136613620022d44c7f01b73acea4d9b85a6b0ab9ecc3169aa69208608e256b2",
+      "family": "Stage38D",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/learner.pkl": "5ad99de946a2c3c0d8385fc5917b15fa774683d6a76a43d3a31f956229865288",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/metadata.json": "8bae3ee8c9d4599a73c8f7dd3447fb30594b8c59dced46ca28ce74e6639dc5fb",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "37832b04843608962bd125b4fc799fd700cb4209c60b96a5333f565ba925fc77",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "d966a80e2b5dcde0de550da105000eb2c247b5eed62dda3945d5077ab7ebd6e5",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "fd3148128c2fe6d0c85c0408601235153e094630e86ebeb9bc915ff32058687c",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "7a613bb1a9a95bf6e20ccd7ee920b9414580f17c56ac5b71d299a9dcadb8bfc6",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "db34adf4f14798fa606ecbc53a2d1b585bdfc59e2c1ccb0832bf5bc06e84c599",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "850b3944b3f4b3f1f1324635ecddcd9d06525708903a6e056536e050a2acc4c4",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "c083d31d1e36ecfcf30cbce767f19ce31d997b4fe3cde874761c9d17b936bb39",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "cfa447d4b98d43dbc02ebd06890714ec43677bd7e3e0cd8b4ea3b39123286213",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "7e0605eb09b7a1b17752de494f8e403061a14d888d8958284e321bb2a650b1d3",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "1f9f2d61a32a744224531597268ede55a3320f7a728945f3495fb50704d1952d",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "32e0b8ea6d654fbdd6f17b91fc8213fba310e6b83a8ab2b3b263274638c7d38d",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/models/trainer.pkl": "45fb2d3edefc8cbd10728395b49fbfe3dff6a455e6715d2e152f71373adb99fe",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "75ac192cbd1d84d36d0f391dffdda5ad8031cf9a9f69f0bfe7e89c3fd6b406e3",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "1e2cbab620c03f64b1daed53b696c5aaea9e78ebebfb84856159a5c83de9104f",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "eee0b3e91887c94e6d18115d315a54d0410832d5c97f82370b98c91df5df3d14",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "a2007fe4c067f0dfa6221f02c86a11f51f33054994cef89dcaf2751d920e8a59",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "f47d2c8962fe5d7dff3e2cc16000e14de8328ced9dbc2dc10a510c9986e5b3f7",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "9e5e043a797a82fc8e92a9f5c18ae135e456ca0f2098a54ad3682bb36330a702",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "461c50018543600c9a022ac90391ba0146cdf70d8acb45f9744b5dc2b1669116",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "7a17f311ea803b2ce710d5078cee44160fe274167e79b1ade65913d0cd2fc332",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "36525a52e133d3baca06e595dd27280779b8c13805cf4f2e462a95a3c387c9ea",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "bfd115f398a53342aaec4247b86940271a2bbbdb2d49b6fcc26fa625c75d5a90",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/data/X.pkl": "e4f57014ead1b86cdef8e654cf2717df1ff60a6138a9bc1ff2c8716ef98252ba",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/data/X_val.pkl": "9f429d89eb38c127920519c88ec167b939bd4d2395f54954f24447ac9e2d3538",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/data/y.pkl": "35512f680a76d946a2c1570e579dfe685b9ac2d8e40b805ee5fbbef6a55539e7",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/utils/data/y_val.pkl": "a806cce91a9f062f7b6bfd4c9f55ddc4d8c31c978c94e6038900cfc921450113",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Model_Descriptor.json": "b693bbf706e9d0535b149a74a1202e0709856773403017fafba59c9706783d15",
+        "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9/Preprocessor.joblib": "be33d0658dc86f9dcaa3f5c582a21ec4b4154ae3c50f540c815d79f5a1834912"
+      },
+      "folder": "05_Modeling_and_Validation/Stage38D/Stage38D_20261125T065532_200660Z/Models/US_M29_I9",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "no protocol-matched historical candidate",
+      "task": "US_M29_I9"
+    },
+    {
+      "action": "REUSED",
+      "development_probe_sha256": "8324fe25c2efae38e165e841b986c440a42695c41d51dff5bd7ab326b43c0569",
+      "family": "US24B",
+      "features": [
+        "I5_age_years",
+        "I5_female",
+        "I5_bmi_kg_m2",
+        "I5_waist_cm",
+        "I5_current_smoker",
+        "I7_education_3level",
+        "I7_hypertension_history",
+        "I10_sbp_mmHg",
+        "I10_dbp_mmHg",
+        "I10_sedentary_min_day"
+      ],
+      "files": {
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Complete.json": "4770cc632136e6d8f9ab45f5b29c24c2301a830db7e754b0456e511d419cbe4e",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/learner.pkl": "a6fa42c81e2521d76e89a9fe4967363a4e8f86385f8129d2b34f67dce4d6c3d3",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/metadata.json": "a6b1944563d9b973165359b3db1ee2bfe69bfebdf5dc28cfa87b5633273b8845",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/CatBoost/model.pkl": "9b464b092d459bede3ef8c24bb1e84c41503212289fc43a1ab8d743eed07db4d",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/ExtraTreesEntr/model.pkl": "d3f398db9348dcf6de00ade21ea184aa29f75f2191dda6280e964d0207f8a443",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/ExtraTreesGini/model.pkl": "95ec6f74f6cf586a7b1b5a49effa8cb7142c70c1d5444f45ca7dcfdcfeddc617",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/LightGBM/model.pkl": "f9dec713c0b4f16855f5914923c7072317038bb5bf56065d0c94cfacc19a9fd0",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/LightGBMLarge/model.pkl": "b0067ff37666ad5e5825c412af7b3454e54876e5cc34c47d92850eb96f47068b",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/LightGBMXT/model.pkl": "3d0c87b3550cbe7a9faa78c37246ccc12d59901de5a15d2778587d6dbe58a82a",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/NeuralNetTorch/model.pkl": "ecea61b403011f1eddeabe831e8dfc818796470922ec9d74665932e374fa933f",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/RandomForestEntr/model.pkl": "312fbd6d3ec0786a806253b648e2e9f794c7ae0776e135c2552c553c31dc1184",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/RandomForestGini/model.pkl": "432f9e7f72c81c26fcc5999e9147522af2943a8d8c00b36b240a37e9b9814d93",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/XGBoost/model.pkl": "447d8112fc751117f9d5baa6c5e463cfe24a74d397da90105ae20d7da0a0b350",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/XGBoost/xgb.ubj": "ea68d0d29860d3542197fe1303f9eb4f1bf455924ebe3f44174b5cf96e11c6d2",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/models/trainer.pkl": "86872282368dd4db0f6e234228df9aafcead30d79a69ad7cd76b8a3ace42e01b",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/predictor.pkl": "8033ea38ea77a6705316dcf88399c3ebe0d77b99030d7b15a64c3eba13e903a0",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/CatBoost/y_pred_proba_val.pkl": "095aaa88e9029bf0a45ee2eef24c7a40f9d1a50b0cef0f280e0e62b5e8d5e2e2",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/ExtraTreesEntr/y_pred_proba_val.pkl": "d3da51efff4611c86e31c782ec6ece2e7446fb88a7d8c1a073cf4ac399007e7f",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/ExtraTreesGini/y_pred_proba_val.pkl": "654558a605578c2e97c5add18eaee9926db9a849f7949e6dd64004537c0c92b4",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/LightGBM/y_pred_proba_val.pkl": "d0c32c9b065d574ae0348d8fc96103e1a0813128f582fc1570980ca41eece3e7",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/LightGBMLarge/y_pred_proba_val.pkl": "f89196e3cc56dd989662038d5f5c6ca3219f84514e17dc5652792a9a5d700f87",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/LightGBMXT/y_pred_proba_val.pkl": "6c573b35dcebd4b7fbbf20d83af83fe078034d30785226d6c767f04aa2f7ebdb",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/NeuralNetTorch/y_pred_proba_val.pkl": "257a280e1a5ec8d30be98bbe17f36ee0f247ccdc3dd2bd95dffdc98dfa86174d",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/RandomForestEntr/y_pred_proba_val.pkl": "6f34504c43b873451c09d99429a6799d32e4dc3e8e853ddf5d8ea2c9b266ec64",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/RandomForestGini/y_pred_proba_val.pkl": "0a1dcd85bb4c993685c29e82b757ea49aa161bc09ad378c1496435b09d370de2",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/attr/XGBoost/y_pred_proba_val.pkl": "c53d5935cbd20946733d42da3b6df69f553564f13e7e38314b5a0d862b66d79d",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/data/X.pkl": "4a963240eeb03cbecec24e5e7c5ae191ef410832ed29f0e788618e699875fc97",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/data/X_val.pkl": "def9fd1b26337343e76e993355f560abad32d55895f5fa9991e8852a534e0ea3",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/data/y.pkl": "35512f680a76d946a2c1570e579dfe685b9ac2d8e40b805ee5fbbef6a55539e7",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/utils/data/y_val.pkl": "a806cce91a9f062f7b6bfd4c9f55ddc4d8c31c978c94e6038900cfc921450113",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Fit_Workspace/autogluon/version.txt": "f267ab0a5247499879a39c4b98d7d2ac4c72119b3345699d39ccb168dfa154f1",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Model_Descriptor.json": "115b3d6cf417530eddd26b246a95bb30ec30b719ac681116628fee6d4efbc203",
+        "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10/Preprocessor.joblib": "33e69812a096ebe5e8420afae08142efbc56269018eb7ba71905970e6f0932e1"
+      },
+      "folder": "05_Modeling_and_Validation/02_US_Experiments/Stage24B_20261119T171207_601427Z_US/Models/M29_I10",
+      "params": {
+        "time_limit": 120
+      },
+      "reason": "feature, fixed parameters, n, exact PSU split fingerprints and weight policy",
+      "task": "US_M29_I10"
+    }
+  ],
+  "grade": "POST_HOC_EXPLORATORY_C_ONLY",
+  "plan_sha256": "8d09d632905e643e3104d045b506a67cacb549598059b3c9a8561b9a4118d255",
+  "registry_sha256": {
+    "KR_M03_I10": "323cf6ce30c7edd21e40c26addebe4fc578aab17a0089a41f240cda75a6be822",
+    "KR_M03_I3": "85fcbdd1868ac75cd9f1563394b495847707ac055350fc1cb6047b0fbcd0ecc0",
+    "KR_M03_I5": "971e767b2b2f93c69ec37a8de2fef742d54fa560b69bf0cad2e5ebfc25640c7d",
+    "KR_M03_I7": "75d92f85f7c663f44be4676e426506e2f886871f6d4c761c3b943a43804e941f",
+    "KR_M03_I9": "21d9f8f516be4a1f8b3961c75c840623bcc4b5ab62fd5010cd7253a176487452",
+    "KR_M24_I10": "50057b2072e8fa8a32b1ea94b4ce95f882cb432ec0aa9cd42b2b342638d0e368",
+    "KR_M24_I3": "6476d3178cfaabbc21afffa2b08247d2005e7e676f045f39c259dda7006d95ac",
+    "KR_M24_I5": "56ae2127f5f149a514cbe4850bc9ba4bb225f81ee8b901e4152b9b0844fd36e0",
+    "KR_M24_I7": "d1c05ebf82fb0e329ce684143fbcebeb512faf964816b0cd42245de5fa77d177",
+    "KR_M24_I9": "263b51745c85af037cc5cdfd7c9a57217a338b2fd00a3bf8656b63d15ee13419",
+    "KR_M29_I10": "1ec0c818cb2e9c021ab513df2a8347103e4f2382a4d2f45b58b6aba7fa510c1a",
+    "KR_M29_I3": "2d7048474be70774be2c693cd4060467d4cac8350387a55e6a11b33197aedce3",
+    "KR_M29_I5": "18dfc1154b9d9db232f7c04180668df9c0037f1c49cea0bbbc76fbf9b102deca",
+    "KR_M29_I7": "e7ec5098c1de076bb191b41b11fd88c194b985c310bdd7ab291aa7c550fccf54",
+    "KR_M29_I9": "6a3b60bfa077d2d3113f9f14646bdc17f9263d6c56c0027fd4552c812d3ed633",
+    "US_M03_I10": "189fe8f07751642b2a3203af23c84cefad64299e28d02a8f864c5e04123306e1",
+    "US_M03_I3": "7ac49d07ed2c4dea8d08b88b78e12f9582bb43091e0ca326cc0ff30f77d90d3f",
+    "US_M03_I5": "c8c873169fb00907910190fc40ff05c36932dbcdc6b50cb798de6e948b61c765",
+    "US_M03_I7": "7891bc0784fc12b97bdce3274834d9f9c7d19c83f90c35150f6a3044ac1c74f8",
+    "US_M03_I9": "49852891959d9afb9aa133450b706ffd60cfef60e182e63d6103007ca04f6257",
+    "US_M24_I10": "0998b8ffbb5cc4d94c96991402ed513903048ca5acd81864f5a769de336055d2",
+    "US_M24_I3": "4947f9a45ee635777d8dbd3d22643fe3d15a5886a0edcebf59447c9cd42264c8",
+    "US_M24_I5": "0ffe3667594c285d55c430b6a2f1093a5eaaf613b01c9a1e2a1839b43bf6e263",
+    "US_M24_I7": "e71f07cb958f4144e59acf1fcb2dcf71faa7a76b23f7c72a870f51adf634935e",
+    "US_M24_I9": "cb2502df37a5aa160cb8bd283c0491579f29702cab607e482e1a45316923efe3",
+    "US_M29_I10": "6cf6e33699b0d3b51be1f2b2ca77c348cb4db1b0d6ffa4a78b6b6d157f2eeb12",
+    "US_M29_I3": "5f140631eeb1d165b123a30cb7d3b404e37e8141119b383b0a32b7ee762b0ca9",
+    "US_M29_I5": "dd186462c62e2bee17f2d7f3348569e1a95aecf26d89e03558897615319cb6e0",
+    "US_M29_I7": "5988f5ef76ad0f17109255cbd1ed61368200f5ac41dc8f5632d2f991ff3c351f",
+    "US_M29_I9": "de6e776a14983dd31a3cdbe4d5a44be4a94c4434431133793b248ed25c731f40"
+  },
+  "run_id": "Stage38D_20261125T065532_200660Z",
+  "status": "COMPLETE_AWAIT_RELOAD_AUDIT",
+  "target_accessed": false
+}

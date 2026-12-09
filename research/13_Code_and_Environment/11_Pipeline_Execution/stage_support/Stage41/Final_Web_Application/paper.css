@@ -1,0 +1,33 @@
+/* Independent presentation overlay; no model, coefficient or inference changes. */
+#paperTools{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 18px;flex-wrap:wrap}
+#paperTools small{max-width:720px}
+#figure7view{display:none;background:#fff;color:#202c32;padding:24px;font:16px/1.4 Arial,sans-serif;max-width:1320px;margin:auto}
+body.figure7-active #figure7view{display:block}
+body.figure7-active main>section,body.figure7-active main>footer,body.figure7-active main>.g-overview,body.figure7-active main>.notice,body.figure7-active main>nav{display:none!important}
+#figure7view *{box-sizing:border-box}
+#figure7view .paper-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px 28px}
+#figure7view .paper-panel{min-width:0;border-top:2px solid #263840;padding-top:11px}
+#figure7view .paper-title{font-weight:700;font-size:22px;margin:0 0 12px;line-height:1.25;color:#182a32}
+#figure7view .paper-letter{font-size:27px;margin-right:12px;display:inline-block}
+#figure7view .paper-sub{font-size:15px;color:#42545e;margin:0 0 12px}
+#figure7view .paper-native{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+#figure7view .paper-input{margin:0;font-size:15px;border-top:1px solid #d8e1e4}
+#figure7view .paper-input div{display:grid;grid-template-columns:1fr auto;gap:8px;padding:7px 0;border-bottom:1px solid #d8e1e4}
+#figure7view dt,#figure7view dd{margin:0}#figure7view dd{font-weight:600}
+#figure7view .paper-result{background:#eaf4f4;border:1px solid #d2e5e7;border-radius:6px;padding:14px;min-width:0}
+#figure7view .paper-label{font-size:13px;color:#3c5660;line-height:1.3;min-height:17px}
+#figure7view .paper-number{font-weight:700;color:#176c78;font-size:37px;line-height:1.2;margin:6px 0;font-variant-numeric:tabular-nums;white-space:nowrap}
+#figure7view .paper-band{background:#eef3f7;border-left:3px solid #58748e;padding:10px;margin-top:10px;font-size:14px;color:#294552}
+#figure7view .paper-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+#figure7view .paper-metrics.capacity{grid-template-columns:repeat(2,1fr)}
+#figure7view .paper-metrics.capacity .paper-number{font-size:31px}
+#figure7view .paper-note{font-size:13px;color:#465861;margin:10px 0 0}
+#figure7view .paper-bottom{border-top:1px solid #adbbc1;margin-top:20px;padding-top:9px;font-size:13px;color:#394e58}
+#figure7view .paper-metrics .paper-result{padding:11px}
+#figure7view .paper-metrics .paper-label{min-height:34px}
+#figure7view .paper-metrics .paper-number{font-size:31px}
+#figure7view .paper-result .paper-note{margin:5px 0}
+@media(max-width:760px){#figure7view .paper-grid{grid-template-columns:1fr}#figure7view{padding:12px}#figure7view .paper-native{grid-template-columns:1fr 1fr}#figure7view .paper-title{font-size:19px}}
+#figure7view .paper-validation{margin-top:10px;width:100%;font-size:14px;border-collapse:collapse}
+#figure7view .paper-validation th,#figure7view .paper-validation td{padding:5px 6px;border-bottom:1px solid #d8e1e4;text-align:right;color:#273b45}
+#figure7view .paper-validation th:first-child,#figure7view .paper-validation td:first-child{text-align:left}
