@@ -1,0 +1,62 @@
+{
+  "scope": "Stage42 main-stage filename mapping",
+  "historical_code_manifest_sha256": "5cf48c04bd7271650a47e1bbdead90e97d9115aa0ad28268a24b7d877ecd470c",
+  "launchers": [
+    {
+      "main_stage": "stages/Stage 42B3_2_Release_Asset_Audit.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_2_Release_Asset_Audit.py",
+      "sha256": "d61aaa366aee6e66101e3a5bbe48a95b6d3e8f70b1646ec1ee3b743964ba8599",
+      "bytes": 6526
+    },
+    {
+      "main_stage": "stages/Stage 42B3_3_Build_Private_Deployment.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_3_Build_Private_Deployment.py",
+      "sha256": "f59f2c4ffebc2c5a6bfae7adb9fd997b2002dcd5400f542c6e6039486baf24df",
+      "bytes": 25462
+    },
+    {
+      "main_stage": "stages/Stage 42B3_3_Deployment_Contract_Export.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_3_Deployment_Contract_Export.py",
+      "sha256": "ab5a061aae3a4d8da86494592f57b9d35a04b1e4e4d6589d1c0f527686f123a1",
+      "bytes": 6366
+    },
+    {
+      "main_stage": "stages/Stage 42B3_4_Cached_Base_Recovery.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_4_Cached_Base_Recovery.py",
+      "sha256": "8ea8aa3c8df1a9a973592b670cafd21808747509462961d9b5bcd5f6f93bdc51",
+      "bytes": 8926
+    },
+    {
+      "main_stage": "stages/Stage 42B3_4_Linux_Runtime_Verification.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_4_Linux_Runtime_Verification.py",
+      "sha256": "776c481ddb18b37ddd81726dc4b10669fe910a0a7033a6727cb3e60591416f78",
+      "bytes": 8152
+    },
+    {
+      "main_stage": "stages/Stage 42B3_4_Skorch_Recovery.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_4_Skorch_Recovery.py",
+      "sha256": "bb270a7f4fdec0430bc811387cdecaab73512debb9d9961c8c880a1731f0df23",
+      "bytes": 11003
+    },
+    {
+      "main_stage": "stages/Stage 42B3_5_Final_Private_Release_Gate.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_5_Final_Private_Release_Gate.py",
+      "sha256": "6d4d4d2df7046a528553eaad01addae41772ea6719748b5c4d38563bbdb07be5",
+      "bytes": 13506
+    },
+    {
+      "main_stage": "stages/Stage 42B3_5_Private_Browser_Regression.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_5_Private_Browser_Regression.py",
+      "sha256": "20a847d060670b7c944e1801f300a2b52fbdaca6f64c3bc066a582b3ea6ce269",
+      "bytes": 10185
+    },
+    {
+      "main_stage": "stages/Stage 42B3_5_Public_Candidate_Preparation.py",
+      "historical_archive": "stage_support/Stage42/Historical_Launchers/Stage42B3_5_Public_Candidate_Preparation.py",
+      "sha256": "df9d04445c2ed98e89cbcd82cacd86a13e544cd14ec8d5257b90a68a829d500d",
+      "bytes": 17184
+    }
+  ],
+  "execution_note": "Main-stage copies retain the original execution paths and dependencies. Historical scripts and manifests are unchanged; this is a naming and integrity index, not a new runtime validation.",
+  "early_stage_status": "No separate Stage42A, B1, B2 or B3.1 launcher was found in the supplied file listing; evidence must be assessed separately."
+}

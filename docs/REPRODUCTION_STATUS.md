@@ -41,3 +41,7 @@ The author-approved reporting overlay `20261209T091731_490693Z` supplies the cur
 The author replaced the earlier raster draft with `submission/figure_1.drawio`. The retired WebP is excluded from the current release. The editable source under research contains exactly the same bytes as the submission copy. Earlier references to the WebP are historical only. A matching final PDF or raster export and distribution authorization remain pending.
 
 Current editable source SHA-256: `193214c416c725d90f62200f1da7b8bd08d721b57dc4873aabe84a0951d04f6e`.
+
+## Stage 42 software verification (December 12)
+
+The independent private candidate passed 44/44 Linux ARM64 runtime checks. The final local gate passed 35 interface checks and 360 browser checks (395/395). See [Stage 42 deployment notes](STAGE42_DEPLOYMENT.md). These counts overlap earlier runs and are not clinical validation. Public hosting, production HTTPS and concurrency testing remain pending.

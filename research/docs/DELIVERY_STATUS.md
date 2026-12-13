@@ -12,3 +12,7 @@
 - Full scientific analysis: independent data-to-model reproduction remains untested. Original entry point checks and required historical input paths are recorded; no fabricated approvals or input substitutions.
 - Manuscript: the current final manuscript, cover letter, author details, and Figure 1 were not supplied here. The combined supplied figure legends are in `FIGURE_LEGENDS.txt`. Integrate them with the final manuscript and check numbering.
 - Publication: choose code license and verify rights/terms for release, author/citation metadata and sharing of survey-derived aggregates before a public push. The package is intended for private reviewer preparation until these items are resolved.
+
+## Current inventory
+
+The preceding December 7 record is historical. Current editable Figure 1 and Word materials, reporting corrections and Stage 42 verification are described in [verification status](../../docs/REPRODUCTION_STATUS.md) and [deployment notes](../../docs/STAGE42_DEPLOYMENT.md).

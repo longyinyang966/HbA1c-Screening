@@ -1,0 +1,82 @@
+{
+  "status": "PRIVATE_SOFTWARE_VALIDATION_PASSED",
+  "public_release": false,
+  "clinical_validation": false,
+  "actual_https_tested": false,
+  "production_concurrency_tested": false,
+  "model_distribution_authorization": "PENDING",
+  "platform": "linux/arm64",
+  "local_runtime": {
+    "passed": 44,
+    "total": 44
+  },
+  "linux_runtime": {
+    "passed": 44,
+    "total": 44
+  },
+  "final_interface": {
+    "passed": 35,
+    "total": 35,
+    "peak_process_rss_mib": 942.0859375,
+    "model_load_seconds": 2.7464555019996624
+  },
+  "final_browser": {
+    "passed": 360,
+    "total": 360,
+    "suites": [
+      {
+        "name": "US_Regression",
+        "passed": 78,
+        "total": 78,
+        "status": "PASS"
+      },
+      {
+        "name": "Research_Offline_Regression",
+        "passed": 166,
+        "total": 166,
+        "status": "PASS"
+      },
+      {
+        "name": "Layout_Regression",
+        "passed": 26,
+        "total": 26,
+        "status": "PASS"
+      },
+      {
+        "name": "Korean_Browser_Regression",
+        "passed": 77,
+        "total": 77,
+        "status": "PASS"
+      },
+      {
+        "name": "Research_Live_Regression",
+        "passed": 13,
+        "total": 13,
+        "status": "PASS"
+      }
+    ]
+  },
+  "final_gate": {
+    "passed": 395,
+    "total": 395
+  },
+  "original_evidence_sha256": {
+    "linux_runtime": "b1dc21f3abfadca5f97b885dfc4deda021845108b8f894c9f791f0b708cc3ebd",
+    "final_gate_summary": "4decffb0574aca04744cec5915da490abab54bd794bbbb46a71852090c04366b",
+    "final_interface_report": "f3e677a10769e09e494ab8d7f3b6222296ce511a6a8732d762766190ee2055d2",
+    "browser_reports": {
+      "US_Regression": "4a1b1b40df87dd485be04ebbf83de22674074c5f5d37e701c0fe4729a823f27d",
+      "Research_Offline_Regression": "2f59acb79f7399e2eaf71cbc2563ef780875c996ac6aaf495a112887ebd10385",
+      "Layout_Regression": "8d5f5c0a770f4d8bc9d86810e8b0180d1ade7c58bd7aa8f337698faf916463f4",
+      "Korean_Browser_Regression": "eda2b8db3b1d5fcf6539ade663af3b9845e3a4cc8c7f610d5c7f778653947937",
+      "Research_Live_Regression": "c324da8f9760f6ef69fbd6b0e3d670b7b05437bf0dfc44e5b4572ff477d1956e"
+    },
+    "candidate_manifest": "ba2ad1fd349a8b3d45c368a91d0f30052480be2c0d725380160f74b1d894c3e0",
+    "candidate_html": "9ec46339436e12a6f394c236fb5a7e38086ec75bdf7d5a08821d010c2b243b6c"
+  },
+  "limitations": [
+    "Local software regression and simulated HTTPS interface checks only.",
+    "No actual production TLS or concurrency test.",
+    "Model and fitted web asset distribution pending authorization."
+  ]
+}

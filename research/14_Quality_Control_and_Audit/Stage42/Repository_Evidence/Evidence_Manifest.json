@@ -1,0 +1,9 @@
+{
+  "scope": "derived summary; raw evidence source-only",
+  "files": {
+    "Software_Validation_Summary.json": {
+      "sha256": "46c457cceae5f0fa95ee9d9426f70c818471e79d89f7879ed0edc25deb3690fa",
+      "bytes": 2559
+    }
+  }
+}

@@ -8,3 +8,9 @@
 - [ ] Publish only the reviewed clean directory, preferably a private GitHub repository first. Do not push the working repository or its historical commits indiscriminately.
 
 No license, author identifiers, DOI or public permission is inferred. The original experiment results are not modified. The full scientific pipeline and live tool are not standalone from this package.
+
+## Stage 42 distribution checks
+
+- [ ] Confirm distribution rights for the selected Stage 42 code and aggregate validation evidence. Fitted assets and private runtime packages are excluded.
+- [ ] Match Figure 7 legend to the final manuscript, and review AI-use disclosures where applicable.
+- [ ] Confirm actual production HTTPS, concurrency checks and model-hosting authorization before advertising a public application.

@@ -30,3 +30,7 @@ The author-local browser interpreter and executable fields were removed from the
 Use `STAGE_INDEX.txt` to locate the original scripts. Consult their command-line documentation and source before invoking them. The current version includes dependent scripts with historical exact path and hash requirements; do not substitute reconstructed files for pinned original evidence. The list `KNOWN_EXTERNAL_DEPENDENCIES.tsv` is a static reference, not a complete dependency solver. Use `Original_Entrypoint_Checks.json` to see the actual first blockers for the original graph/table entry points.
 
 `requirements-figures.txt` is for tested figure and table formatting. Root `requirements.txt` is an original Stage 01 requirements file. `requirements-stage18.txt` and `requirements-tested.txt` have historical scopes; the Python/R snapshots in `environment/` are not confirmed to match the final full runtime. The older root launcher and version manifest were excluded because they did not reflect the current project. Full data-to-model portability needs additional work and access to original inputs; no claim of full reproduction is made here.
+
+## Stage 42 software reproduction
+
+Stage 42 adds historical launcher copies, Linux ARM64 environment records and private-runtime verification evidence. See [deployment notes](../../docs/STAGE42_DEPLOYMENT.md) for tested scope and required private assets. The full original data-to-model workflow still requires authorized inputs.

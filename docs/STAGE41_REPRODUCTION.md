@@ -35,3 +35,7 @@ python tools/prepare_kr_inference_private.py --plan
 To reproduce the private technical replay only, authorized users may run with the original Python environment and explicit `--project-root` and `--repo` paths. The tool writes the candidate and a summary report outside the repository, and does not change the original model files. The candidate models and private input archives are not distributed. Serialized fitted objects may contain training information; the report explicitly records `public_release: false`. No full web service has been tested with the cache-excluded models. The original signed full-runtime loader is unchanged; it requires the original complete inventory. Do not substitute the trimmed files into that directory or weaken its checks. Access to the original local runtime, private web assets and models must be arranged only where authorized by the authors and data-provider terms.
 
 December 9 environment capture: see `../research/environment/2026-12-09/README.md` and the separate Stage41_Web package list (Playwright 1.65.3, Chrome 158.0.8127.108). The original private Korean inference environment is separate. No web test or model inference was rerun for this presentation update.
+
+## Subsequent Stage 42 verification
+
+The later Stage 42 private runtime and browser verification is documented in [Stage 42 deployment notes](STAGE42_DEPLOYMENT.md). The Stage 41 historical checks above retain their original scope and status.

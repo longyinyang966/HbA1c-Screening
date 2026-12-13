@@ -16,3 +16,7 @@ The author-approved reporting overlay `20261209T091731_490693Z` supplies the cur
 The author replaced the earlier raster draft with `submission/figure_1.drawio`. The retired WebP is excluded from the current release. The editable source under research contains exactly the same bytes as the submission copy. Earlier references to the WebP are historical only. A matching final PDF or raster export and distribution authorization remain pending.
 
 Current editable source SHA-256: `193214c416c725d90f62200f1da7b8bd08d721b57dc4873aabe84a0951d04f6e`.
+
+## Current verification
+
+The eleven Word tables and editable Figure 1 source remain unchanged in the Stage 42 documentation update. The final manuscript legend for Figure 7 and a matching final Figure 1 export require author review.
