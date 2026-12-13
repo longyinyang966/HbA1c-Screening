@@ -32,6 +32,7 @@
   "scope": "Eight-cycle clinical screening cascade and survey design; seven-cycle historical preprocessing coverage; six final analytic populations. Historical NHANES positive-weight denominators verified against pinned raw demographic files. Preprocessing coverage is not an operational or final F3 evaluation.",
   "publication_release": "author review required",
   "table_title_legend": "not generated",
+  "panel_C_display": "8 columns; historical exclusions retained in source CSV only",
   "historical_weight_reporting": {
     "2011_2012": {
       "raw_n": 9756,

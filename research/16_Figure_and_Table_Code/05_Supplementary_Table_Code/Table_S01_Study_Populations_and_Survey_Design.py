@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Aggregate-only supplement table builder. Frozen files are read-only; no title/legend added."""
+"""Aggregate-only supplement table builder. Frozen files are read-only; panel C excludes the historical exclusions display column; counts retained in source data."""
 import argparse,csv,hashlib,json,shutil,tempfile,math
 from pathlib import Path
 from docx import Document
@@ -157,11 +157,56 @@ def csvout(folder,name,rows):
 def write(data,folder,hashes,mode):
  folder.mkdir(parents=True,exist_ok=True);blocks=prepare(data);doc(blocks,folder/(NAME+'.docx'))
  for name,rows in blocks.items():csvout(folder,name,rows)
- (folder/(NAME+'_QC_Report.json')).write_text(json.dumps({'status':'PASS','mode':mode,'source_hashes':hashes,'row_counts':{k:len(v) for k,v in blocks.items()},'scope':SCOPE,'publication_release':'author review required','table_title_legend':'not generated','historical_weight_reporting':{key[1]:v for key,v in data['historical_raw_weights'].items()},'historical_weight_scope':'Raw weight counts and occupied design groups verified; reporting correction only. Does not certify Stage38 bootstrap, other stages, actual development weights or global Holm decisions.'},indent=2),encoding='utf-8')
+ (folder/(NAME+'_QC_Report.json')).write_text(json.dumps({'status':'PASS','mode':mode,'source_hashes':hashes,'row_counts':{k:len(v) for k,v in blocks.items()},'scope':SCOPE,'publication_release':'author review required','table_title_legend':'not generated','panel_C_display':'8 columns; historical exclusions retained in source CSV only','historical_weight_reporting':{key[1]:v for key,v in data['historical_raw_weights'].items()},'historical_weight_scope':'Raw weight counts and occupied design groups verified; reporting correction only. Does not certify Stage38 bootstrap, other stages, actual development weights or global Holm decisions.'},indent=2),encoding='utf-8')
  return blocks
 
+AGGREGATE_COUNTS={'Cohort_Flow':88,'Historical_Scoreability':7,'Survey_Design':8,'Final_Populations':6}
+AGGREGATE_FLOATS={}
+def validate_aggregate(b):
+ keys=lambda rows,fields:{tuple(r[f] for f in fields) for r in rows}
+ need(keys(b['Cohort_Flow'],('country','period','step'))=={k+(s,) for k in PER for s in STEPS+['F1','VALID_LAB','COMMON_SAMPLE']},'Cohort flow keys differ')
+ need(keys(b['Historical_Scoreability'],('country','period'))==set(EARLY),'Scoreability cycle keys differ')
+ need(keys(b['Survey_Design'],('country','period'))==set(PER),'Survey design cycle keys differ')
+ need([(int(r['n']),int(r['events'])) for r in b['Final_Populations']]==[(8243,2058),(8202,2593),(4369,1211),(3993,1353),(5887,2125),(4572,1431)],'Final population counts/order differ from frozen expectations')
+
+def aggregate_render(root, args):
+ # Display-only rebuild from existing aggregate CSV exports. No prepare(), raw records,
+ # model execution, or statistical inference. The full pinned-source route is unchanged.
+ import os, io
+ folder=root/OUT/NAME
+ source_dir=args.aggregate_dir.resolve() if args.aggregate_dir else folder
+ need(not args.install,'Install these same-name scripts directly; --install is not supported in aggregate mode')
+ blocks={}; snapshots={}
+ for key, count in AGGREGATE_COUNTS.items():
+  p=source_dir/(NAME+'_'+key+'.csv');need(p.is_file(),f'Missing aggregate CSV: {p}')
+  raw=p.read_bytes();snapshots[p]=hashlib.sha256(raw).hexdigest()
+  reader=csv.DictReader(io.StringIO(raw.decode('utf-8-sig')));rows=list(reader)
+  need(len(rows)==count and all(None not in r and None not in r.values() for r in rows),f'Unexpected aggregate CSV structure: {p}')
+  for r in rows:
+   for field in AGGREGATE_FLOATS.get(key,()):
+    r[field]=float(r[field]);need(math.isfinite(r[field]),f'Nonfinite display field: {p}/{field}')
+  if key=="Survey_Design":
+   for r in rows:r["excluded_invalid_historical_weights"]=int(r["excluded_invalid_historical_weights"])
+  blocks[key]=rows
+  print('[AGGREGATE SHA256]',p.name,snapshots[p])
+ validate_aggregate(blocks)
+ if args.check:
+  print('[PASS] Aggregate input check; no files changed.');return
+ target=folder/(NAME+'.docx');need(args.replace or not target.exists(),'Existing DOCX; use --replace')
+ need(not target.is_symlink(),'Refusing symlink output')
+ folder.mkdir(parents=True,exist_ok=True)
+ with tempfile.TemporaryDirectory(prefix='.aggregate_render_',dir=folder) as tmp:
+  p=Path(tmp)/target.name;doc(blocks,p)
+  need(bool(Document(p).tables),'Missing generated Word tables')
+  need(all(hashlib.sha256(q.read_bytes()).hexdigest()==h for q,h in snapshots.items()),'Aggregate source changed during build')
+  os.replace(p,target)
+ print('[PASS]',target,'; aggregate CSVs unchanged; original pinned evidence not independently verified in this mode')
+
+
 def main():
- p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path.cwd());p.add_argument('--check',action='store_true');p.add_argument('--replace',action='store_true');p.add_argument('--install',action='store_true');a=p.parse_args();root=a.root.resolve();data,h=read(root);blocks=prepare(data);print('[PASS]',NAME,{k:len(v) for k,v in blocks.items()});[print('[SOURCE]',k,v) for k,v in h.items()]
+ p=argparse.ArgumentParser();p.add_argument('--root',type=Path,default=Path.cwd());p.add_argument('--check',action='store_true');p.add_argument('--replace',action='store_true');p.add_argument('--install',action='store_true');p.add_argument('--aggregate-only',action='store_true');p.add_argument('--aggregate-dir',type=Path);a=p.parse_args();root=a.root.resolve()
+ if a.aggregate_only:return aggregate_render(root,a)
+ need(a.aggregate_dir is None,'--aggregate-dir requires --aggregate-only');data,h=read(root);blocks=prepare(data);print('[PASS]',NAME,{k:len(v) for k,v in blocks.items()});[print('[SOURCE]',k,v) for k,v in h.items()]
  if a.check:print('[PASS] Read-only check; no files changed.');return
  dest=root/OUT/NAME
  with tempfile.TemporaryDirectory(prefix='.supp_table_',dir=root) as td:
@@ -231,7 +276,8 @@ def doc(b,path):
  for step,label in [('F1','Clinical candidates (F1)'),('VALID_LAB','Valid HbA1c measurement'),('COMMON_SAMPLE','Final common sample')]:vals.append([label]+[ix[k+(step,)]['remaining_n'] for k in PER])
  table(d,'A   Cohort selection (unweighted counts)',labels,vals,[2.55]+[1.00]*8,9,group_rows=(1,),indent_rows=range(2,9))
  gap(d);c=b['Historical_Scoreability'];table(d,'B   Historical scoreability in development and pre-2024 survey cycles', ['Survey cycle','Clinical n','Clinical I5','Clinical I7','Clinical I9','Clinical I10','Measured n','Measured I5','Measured I7','Measured I10'],[[LABEL[r['country'],r['period']]]+[r[k] for k in ['clinical_n','clinical_I5','clinical_I7','clinical_I9','clinical_I10','lab_n','measured_I5','measured_I7','measured_I10']] for r in c],[1.77]+[.97]*9,8.8)
- d.add_page_break();table(d,'C   Survey design by cycle',['Survey cycle','Role','Evaluation weight','Positive full frame','Strata','PSUs','Design df','Common sample','Historical frame exclusions'],[[LABEL[r['country'],r['period']],r['role'],r['evaluation_weight'],r['positive_full_n'],r['full_strata'],r['full_psus'],r['df'],r['common_n'],r['excluded_invalid_historical_weights']] for r in b['Survey_Design']],[1.85,1.12,1.38,1.25,.7,.7,.8,1.15,1.5],9.2)
+ d.add_page_break();table(d,'C   Survey design by cycle',['Survey cycle','Role','Evaluation weight','Positive full frame','Strata','PSUs','Design df','Common sample'],[[LABEL[r['country'],r['period']],r['role'],r['evaluation_weight'],r['positive_full_n'],r['full_strata'],r['full_psus'],r['df'],r['common_n']] for r in b['Survey_Design']],[2.10,1.30,1.55,1.50,.85,.85,.90,1.50],9.2)
+ need([num(r,'excluded_invalid_historical_weights') for r in b['Survey_Design']]==[0,0,0,418,362,427,1260,449],'Historical weight exclusion counts mismatch')
  gap(d);table(d,'D   Final analytic populations',['Population','Role','Participants, n','HbA1c ≥5.7%, n'],[[r['population'].replace('United States ', 'US '),r['role'],r['n'],r['events']] for r in b['Final_Populations']],[4.2,2.2,2,2.15],9.8);save(d,path)
 
 if __name__=="__main__":
